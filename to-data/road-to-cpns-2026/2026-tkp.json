@@ -1,0 +1,2027 @@
+[
+  {
+    "nomor": 66,
+    "ke": 1,
+    "dari": 45,
+    "soal": "Anda adalah seorang petugas layanan publik di kantor kecamatan. Suatu hari, datang seorang lansia yang kesulitan mengurus dokumen karena tidak memahami prosedur daring. Antrean sedang panjang dan rekan kerja Anda sedang istirahat. Lansia tersebut tampak sangat kebingungan dan frustrasi. Bagaimana sikap terbaik Anda dalam menghadapi situasi ini?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta lansia tersebut untuk bersabar menunggu hingga rekan Anda kembali, sambil menjelaskan secara singkat bahwa prosedur harus dilakukan secara daring dan tidak bisa dibantu secara manual karena aturan berlaku.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengutamakan antrean yang sudah menunggu terlebih dahulu, setelah selesai baru menawarkan bantuan kepada lansia tersebut dengan bantuan seadanya agar tidak mengganggu alur pelayanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Segera membantu lansia tersebut mengurus dokumennya secara manual atau mendampingi proses daring hingga selesai, meskipun harus mengesampingkan sebentar antrean lain yang ada dan menjelaskan bahwa bantuan ini diberikan karena pertimbangan kemanusiaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengarahkan lansia ke bagian informasi untuk mendapatkan panduan lebih jelas, kemudian kembali melayani antrean lainnya sesuai urutan yang ada, karena setiap warga harus dilayani sesuai prosedur yang telah ditetapkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mempersilakan lansia untuk duduk dan memberikan nomor antrean khusus, lalu sesekali menanyakan apakah sudah mengerti sambil terus memantau layanan daringnya, sembari tetap melayani antrean lain dengan cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Opsi C mendapat skor tertinggi karena langsung mendampingi lansia yang terhambat layanan digital; bantuan tetap perlu diberikan dengan menjaga alur antrean dan prosedur."
+  },
+  {
+    "nomor": 67,
+    "ke": 2,
+    "dari": 45,
+    "soal": "Kantor Anda baru saja meluncurkan sistem pelayanan terpadu yang sangat canggih dan diklaim mempermudah masyarakat. Namun, beberapa hari setelah peluncuran, Anda mendapati bahwa banyak warga yang masih bingung dan bahkan merasa dipersulit oleh sistem baru ini karena kurangnya sosialisasi dan pendampingan. Sebagai petugas, apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tetap melayani masyarakat sesuai prosedur baru yang ada, sambil mencatat setiap keluhan yang masuk untuk disampaikan kepada atasan saat rapat evaluasi, karena tugas Anda hanya melayani dan mencatat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Secara proaktif berinisiatif membuat panduan sederhana dalam bentuk infografis yang mudah dipahami, lalu menempatkannya di ruang tunggu, sekaligus menawarkan diri untuk memberikan pendampingan singkat kepada warga yang terlihat bingung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengumpulkan semua keluhan dari masyarakat dan langsung melaporkannya kepada atasan, menyarankan untuk mengembalikan sistem lama sambil menunggu sosialisasi yang lebih masif, agar tidak menimbulkan keresahan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan-rekan kerja untuk berdiskusi dan berkoordinasi mencari solusi sementara, seperti membuka loket khusus untuk membantu warga yang kesulitan, dan segera membuat laporan resmi tentang masalah ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengabaikan keluhan karena masyarakat pasti akan terbiasa seiring berjalannya waktu, dan fokus pada pelayanan yang sudah dikuasai agar tidak ada kesalahan dalam proses kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Panduan sederhana dan pendampingan langsung menangani dua penyebab kebingungan sekaligus, sehingga warga terbantu dan akses layanan lebih jelas."
+  },
+  {
+    "nomor": 68,
+    "ke": 3,
+    "dari": 45,
+    "soal": "Seorang warga datang ke kantor Anda dengan membawa kue dan ucapan terima kasih karena telah dibantu dalam mengurus izin usaha kecilnya dengan cepat. Padahal, sesuai dengan aturan kantor, Anda tidak diperbolehkan menerima gratifikasi dalam bentuk apa pun, sekecil apa pun nilainya. Apa tindakan yang paling tepat?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menerima kue tersebut dengan sopan agar tidak menyinggung perasaan warga, lalu membagikannya kepada seluruh rekan kerja, dan segera melaporkan kejadian ini kepada atasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Menolak dengan tegas sambil menjelaskan aturan yang berlaku di kantor, namun tetap menyampaikan rasa terima kasih atas niat baik warga, sambil memastikan warga tersebut tidak tersinggung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menerima kue tersebut dan langsung mengembalikannya kepada warga sambil menjelaskan bahwa ini adalah bentuk gratifikasi yang dilarang, lalu membuat surat pernyataan tidak akan mengulangi perbuatannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mempersilakan warga untuk meninggalkan kue di pos keamanan atau di pantry kantor agar bisa dinikmati bersama, tetapi tidak secara langsung diterima oleh Anda sebagai petugas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menolak kue tersebut dengan alasan sedang berpuasa atau tidak menyukai kue, agar tidak menyinggung perasaan warga dan tidak perlu menjelaskan aturan tentang gratifikasi yang sensitif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Menolak gratifikasi sesuai aturan menjaga integritas, sementara penjelasan yang sopan mempertahankan hubungan baik dengan warga."
+  },
+  {
+    "nomor": 69,
+    "ke": 4,
+    "dari": 45,
+    "soal": "Anda sedang melayani seorang warga yang mendatangi loket Anda dengan keluhan. Warga tersebut berbicara dengan nada tinggi dan emosi karena merasa pelayanannya lambat, meskipun pada kenyataannya Anda sudah bekerja secepat mungkin. Bagaimana cara Anda merespons?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta warga tersebut untuk tenang dan berbicara dengan sopan, sambil menjelaskan bahwa Anda sudah bekerja semaksimal mungkin dan mohon bersabar karena ada prosedur yang harus dilalui.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Tetap mendengarkan keluhan warga dengan tenang dan empati, lalu memberikan penjelasan yang jelas, singkat, dan terperinci mengenai alasan di balik proses yang ada, tanpa ikut terbawa emosi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Segera memanggil petugas keamanan atau atasan untuk membantu menenangkan warga yang emosi agar tidak mengganggu pelayanan yang lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menyampaikan bahwa Anda memahami perasaannya, dan menawarkan solusi alternatif yang mungkin bisa mempercepat prosesnya, sambil tetap menunjukkan sikap profesional dan tidak terprovokasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menawarkan minuman atau tempat duduk agar warga tersebut bisa menenangkan diri, dan baru melanjutkan proses pelayanan setelah kondisinya lebih stabil.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Mendengarkan dengan tenang meredakan situasi; penjelasan jelas membantu warga memahami proses tanpa memperkeruh interaksi."
+  },
+  {
+    "nomor": 70,
+    "ke": 5,
+    "dari": 45,
+    "soal": "Di tengah kesibukan melayani, Anda menerima laporan dari seorang ibu bahwa anaknya yang masih kecil hilang di area kantor. Ibu tersebut panik dan meminta bantuan Anda, namun di saat yang sama, antrean loket Anda masih sangat panjang. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tetap menyelesaikan satu per satu antrean yang ada, sambil mengumumkan melalui pengeras suara tentang anak yang hilang, dan meminta bantuan dari petugas keamanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Menyuruh ibu tersebut untuk melapor ke pos keamanan, dan Anda akan melanjutkan pelayanan agar tidak ada antrean yang merasa dirugikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Segera mengumumkan melalui pengeras suara bahwa ada anak hilang dan meminta perhatian semua orang, lalu berkoordinasi dengan petugas keamanan dan rekan kerja untuk membantu pencarian, dan meminta rekan kerja yang lain untuk meng-handle antrean Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mempersilakan ibu tersebut untuk duduk dan tetap tenang, lalu Anda akan mencoba mencari bantuan dari atasan atau petugas lain secara diam-diam tanpa mengganggu alur pelayanan yang sudah berjalan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Langsung meninggalkan loket dan membantu ibu tersebut mencari anaknya, sambil meminta maaf kepada warga yang ada di antrean.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Anak hilang adalah risiko keselamatan mendesak; pengumuman, koordinasi keamanan, dan pembagian tugas mempercepat pencarian tanpa membiarkan antrean terbengkalai."
+  },
+  {
+    "nomor": 71,
+    "ke": 6,
+    "dari": 45,
+    "soal": "Seorang warga miskin datang ke kantor Anda dan menceritakan bahwa ia kesulitan mengurus bantuan sosial karena data di sistem tidak sinkron dengan data di lapangan. Anda menemukan bahwa kesalahan tersebut disebabkan oleh kelalaian petugas di masa lalu, namun bukan tanggung jawab langsung Anda. Bagaimana Anda menanggapi hal ini?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengajukan perbaikan data kepada atasan, menjelaskan masalah yang dihadapi warga, dan memastikan data tersebut diperbaiki agar warga dapat menerima haknya secepat mungkin.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan kepada warga bahwa kesalahan bukan ada pada Anda, melainkan petugas yang lain, dan menyarankan warga untuk kembali keesokan harinya agar bisa dibantu oleh petugas yang bersangkutan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menyerahkan masalah ini kepada petugas bagian data dan meminta mereka untuk segera menyelesaikannya tanpa harus berinteraksi langsung dengan warga tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Memberikan solusi sementara seperti membantu warga mengajukan permohonan ulang secara manual, sambil menindaklanjuti perbaikan data dengan petugas yang lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menenangkan warga dan meyakinkan bahwa masalah ini akan ditangani, meskipun Anda tidak bisa berjanji kapan akan selesai karena sistem yang rumit.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Perbaikan data memulihkan hak warga meski kesalahan dibuat petugas lain; koordinasi atasan menjaga koreksi tetap tercatat dan sesuai kewenangan."
+  },
+  {
+    "nomor": 72,
+    "ke": 7,
+    "dari": 45,
+    "soal": "Anda diminta untuk membuat laporan evaluasi kinerja pelayanan publik di kantor Anda. Anda menemukan beberapa data yang menunjukkan adanya penurunan kepuasan masyarakat terhadap pelayanan, padahal pimpinan selalu menekankan bahwa kepuasan harus dijaga. Apa yang akan Anda tulis di laporan tersebut?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyajikan data secara objektif dan jujur, lengkap dengan analisis penyebab penurunan kepuasan dan menyertakan rekomendasi perbaikan yang konkret dan realistis.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Menyajikan data yang lebih baik dengan menyembunyikan sebagian data penurunan, dan fokus pada data positif agar laporan terlihat bagus di mata pimpinan dan tidak menimbulkan kekhawatiran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menyajikan data penurunan kepuasan, namun menyalahkan faktor eksternal seperti kurangnya dukungan dari masyarakat atau ketidakpahaman mereka terhadap prosedur yang ada.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menyajikan data yang jujur, namun tanpa analisis yang mendalam, dan membiarkan pimpinan sendiri yang mencari tahu penyebabnya, karena tugas Anda hanya mengumpulkan data.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menyajikan data yang jujur, tetapi menekankan bahwa masalah ini adalah tanggung jawab bersama dan tidak hanya kesalahan dari satu pihak, termasuk Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Laporan jujur menjaga akuntabilitas, sedangkan analisis dan rekomendasi konkret memberi dasar untuk memperbaiki layanan."
+  },
+  {
+    "nomor": 73,
+    "ke": 8,
+    "dari": 45,
+    "soal": "Dalam sebuah rapat koordinasi antar-instansi, Anda menemukan fakta bahwa instansi lain masih menggunakan prosedur pelayanan yang rumit dan tidak efisien, padahal instansi Anda sudah menerapkan sistem yang lebih cepat dan transparan. Instansi tersebut juga menghadapi banyak keluhan dari masyarakat. Apa yang Anda lakukan dalam situasi ini?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan kepada atasan Anda tentang temuan tersebut dan menyarankan agar instansi Anda menjadi percontohan bagi instansi lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mendiskusikan temuan ini dengan rekan kerja Anda di instansi lain secara informal, untuk melihat apakah ada cara untuk membantu mereka memperbaiki sistemnya, karena Anda merasa bertanggung jawab.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Meminta izin kepada pimpinan Anda untuk mengadakan presentasi dan berbagi praktik terbaik (best practices) tentang sistem pelayanan yang ada di instansi Anda, sebagai wujud kolaborasi antar-instansi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengungkapkan ketidaksetujuan Anda terhadap sistem yang rumit di instansi lain saat rapat, dan menuntut mereka untuk segera melakukan perbaikan demi pelayanan yang lebih baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengabaikan hal tersebut karena setiap instansi memiliki wewenang dan kebijakan masing-masing, dan fokus pada tugas Anda untuk memberikan yang terbaik di instansi Anda sendiri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Berbagi praktik baik dengan izin pimpinan mendukung kolaborasi antar-instansi dan memberi solusi berdasarkan pengalaman yang sudah berjalan."
+  },
+  {
+    "nomor": 74,
+    "ke": 9,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS di kementerian yang sedang menginisiasi proyek baru untuk meningkatkan efisiensi layanan. Proyek ini sangat strategis tetapi membutuhkan dukungan dari beberapa instansi lain yang selama ini dikenal sulit diajak bekerja sama. Bagaimana langkah awal yang paling efektif untuk membangun jejaring kerja dengan mereka?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengirimkan surat resmi kepada pimpinan instansi terkait, meminta dukungan dan partisipasi mereka dalam proyek, serta melampirkan proposal proyek secara lengkap dan terperinci.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengidentifikasi staf kunci di setiap instansi dan mulai menjalin komunikasi informal melalui pesan singkat atau email untuk membangun hubungan personal sebelum membicarakan proyek secara formal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengundang perwakilan dari instansi-instansi tersebut dalam sebuah forum diskusi atau lokakarya untuk menyamakan persepsi dan membangun visi bersama terkait pentingnya proyek ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengumpulkan data dan laporan tentang keberhasilan proyek serupa di instansi lain sebagai bukti bahwa kolaborasi adalah kunci keberhasilan, lalu mempresentasikannya kepada pimpinan instansi terkait.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Meminta atasan Anda untuk langsung berkoordinasi dengan pimpinan instansi lain secara pribadi agar dukungan lebih mudah didapatkan karena relasi yang sudah terbangun.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Mengenali pemangku kepentingan dan membangun komunikasi awal membuat kebutuhan kerja sama lebih mudah dibahas secara formal."
+  },
+  {
+    "nomor": 75,
+    "ke": 10,
+    "dari": 45,
+    "soal": "Anda diundang untuk menghadiri seminar nasional yang membahas isu-isu krusial di bidang kerja Anda. Acara tersebut dihadiri oleh banyak ahli dan pejabat dari berbagai daerah. Anda berencana memanfaatkan kesempatan ini untuk memperluas jejaring profesional Anda. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyiapkan kartu nama dan materi presentasi singkat tentang proyek-proyek Anda, lalu menyebarkannya kepada semua peserta yang duduk di dekat Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengikuti seluruh sesi dengan saksama dan aktif bertanya, lalu saat istirahat, mendekati pembicara dan ahli untuk berdiskusi lebih lanjut dan bertukar kontak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Berfokus pada seminar dan menyerap ilmu sebanyak-banyaknya, namun kurang aktif berinteraksi karena Anda merasa tidak nyaman jika harus memulai percakapan dengan orang baru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan kerja Anda untuk berkelompok agar bisa lebih mudah berdiskusi tentang seminar dan hanya berinteraksi dengan orang yang sudah Anda kenal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengamati siapa saja tokoh penting yang hadir dan hanya mencoba mendekati mereka yang memiliki jabatan tinggi, karena menurut Anda, mereka yang paling berpengaruh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Mengikuti materi dengan aktif lalu berdiskusi dengan narasumber membangun jejaring yang relevan sekaligus memperkaya pengetahuan kerja."
+  },
+  {
+    "nomor": 76,
+    "ke": 11,
+    "dari": 45,
+    "soal": "Anda mendapatkan tawaran untuk menghadiri pertemuan informal dari komunitas profesi yang relevan dengan pekerjaan Anda. Komunitas tersebut terdiri dari para praktisi dan profesional di berbagai instansi. Anda merasa pertemuan ini akan sangat bermanfaat. Namun, waktu pertemuan bersamaan dengan acara keluarga yang sudah Anda jadwalkan. Apa yang sebaiknya Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menghadiri acara keluarga karena sudah dijanjikan, sambil mencari informasi kontak dari komunitas tersebut untuk menjalin hubungan di kemudian hari melalui email atau media sosial.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Meminta maaf kepada pihak keluarga dan menjelaskan pentingnya pertemuan tersebut bagi pengembangan karier dan profesionalisme Anda, lalu meminta izin untuk hadir di acara komunitas tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Membatalkan semua janji dan memastikan Anda hadir di acara komunitas tersebut dari awal hingga akhir agar tidak kehilangan kesempatan emas, karena jejaring kerja adalah prioritas utama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengatur waktu agar bisa menghadiri kedua acara tersebut, datang ke acara keluarga sebentar lalu beranjak ke acara komunitas, meskipun Anda hanya bisa hadir dalam waktu yang sangat terbatas di keduanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengkomunikasikan secara proaktif kepada penyelenggara bahwa Anda tidak dapat hadir tetapi sangat tertarik, dan menawarkan diri untuk bertemu di lain kesempatan secara personal, sekaligus meminta ringkasan materi yang dibahas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Mengabari penyelenggara lebih awal menghormati komitmen keluarga dan menjaga hubungan profesional melalui tindak lanjut yang jelas."
+  },
+  {
+    "nomor": 77,
+    "ke": 12,
+    "dari": 45,
+    "soal": "Rekan kerja Anda meminta bantuan Anda untuk menghubungkannya dengan salah satu kontak penting yang Anda miliki di instansi lain. Kontak tersebut sangat dibutuhkan untuk memuluskan proyek rekan Anda. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Langsung memberikan nomor telepon kontak tersebut kepada rekan kerja Anda dan memintanya untuk menghubungi sendiri, karena Anda tidak ingin terlibat lebih jauh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menolak permintaan tersebut secara halus karena Anda takut hubungan Anda dengan kontak penting tersebut terganggu jika rekan kerja Anda tidak profesional.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memberikan kontak tersebut setelah Anda menginformasikan terlebih dahulu kepada kontak Anda bahwa ada rekan kerja yang akan menghubunginya, sehingga ada persetujuan dari kedua belah pihak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menjadi jembatan dengan menawarkan diri untuk memperkenalkan rekan kerja Anda kepada kontak tersebut secara langsung atau melalui pesan, memastikan komunikasi awal berjalan dengan baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Meminta rekan kerja Anda untuk menjelaskan detail proyeknya terlebih dahulu, lalu Anda akan mempertimbangkan apakah akan menghubungkan mereka atau tidak, sesuai dengan kepentingan Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Memperkenalkan rekan secara langsung membantu kolaborasi sekaligus memberi konteks awal kepada kontak, bukan sekadar membagikan akses."
+  },
+  {
+    "nomor": 78,
+    "ke": 13,
+    "dari": 45,
+    "soal": "Anda sedang berinteraksi dengan seorang senior yang sangat berpengaruh dalam bidang Anda. Dia tertarik dengan ide-ide Anda dan menawarkan kesempatan untuk berkolaborasi dalam sebuah proyek besar. Namun, proyek tersebut berada di luar tanggung jawab kerja utama Anda saat ini. Apa respons Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Langsung menerima tawaran tersebut dengan antusias, karena ini adalah kesempatan emas, dan Anda yakin akan bisa mengatur waktu untuk menyelesaikannya meskipun harus bekerja lembur.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Menyampaikan rasa terima kasih atas tawaran tersebut, lalu menawarkan diri untuk mendiskusikan ide-ide tersebut secara informal, tetapi menolak secara halus karena tidak ingin mengambil pekerjaan di luar tugas utama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menerima tawaran tersebut, tetapi dengan syarat bahwa Anda akan melakukannya hanya jika proyek tersebut dapat dimasukkan ke dalam Rencana Kerja Tahunan Anda dan mendapatkan persetujuan dari atasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menolak tawaran tersebut dan menjelaskan bahwa Anda sudah memiliki banyak pekerjaan yang harus diselesaikan, agar tidak membebani diri Anda dengan tanggung jawab tambahan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menerima tawaran tersebut, tetapi meminta senior tersebut untuk menghubungi atasan Anda secara langsung agar semua proses menjadi lebih resmi dan terstruktur.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Kesediaan berkolaborasi disertai kesesuaian rencana kerja dan persetujuan atasan menjaga prioritas serta batas kewenangan."
+  },
+  {
+    "nomor": 79,
+    "ke": 14,
+    "dari": 45,
+    "soal": "Anda baru saja pindah ke unit kerja baru. Unit tersebut memiliki budaya kerja yang sangat kaku dan terisolasi dari unit lain. Untuk memperlancar pekerjaan, Anda menyadari pentingnya membangun komunikasi dan koordinasi dengan unit lain. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta atasan Anda untuk membuat forum komunikasi formal antarunit agar semua staf dapat saling mengenal dan berkoordinasi dengan lebih baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Berinisiatif untuk mengunjungi unit lain di waktu istirahat, memperkenalkan diri secara personal, dan menawarkan bantuan jika mereka membutuhkan informasi dari unit Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membuat grup obrolan di media sosial yang mengundang perwakilan dari setiap unit agar komunikasi bisa lebih cair dan tidak terlalu formal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengambil alih tugas-tugas yang membutuhkan kolaborasi dengan unit lain, dan menggunakan kesempatan itu untuk membangun hubungan pribadi yang kuat dengan staf di unit tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengabaikan hal tersebut karena Anda merasa budaya kerja yang sudah ada tidak bisa diubah dengan mudah, dan fokus saja pada tugas yang diberikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Perkenalan dan tawaran bantuan membuka komunikasi lintas unit secara proaktif dan relevan dengan kelancaran pekerjaan."
+  },
+  {
+    "nomor": 80,
+    "ke": 15,
+    "dari": 45,
+    "soal": "Anda melihat di media sosial bahwa seorang mantan rekan kerja Anda kini menduduki posisi strategis di instansi lain yang memiliki kaitan erat dengan pekerjaan Anda saat ini. Anda merasa ini adalah kesempatan untuk memperkuat jejaring kerja. Apa langkah Anda selanjutnya?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Langsung mengirimkan pesan ucapan selamat dan menanyakan apakah Anda bisa bertemu untuk membicarakan potensi kolaborasi, karena jejaring kerja harus segera dimanfaatkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan ucapan selamat secara tulus dan mendoakan kesuksesannya tanpa menyinggung masalah pekerjaan, agar kesan yang Anda berikan bukan karena ada \"maunya.\"",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengabaikan hal tersebut karena Anda merasa tidak sopan jika harus menghubungi kembali hanya karena dia sudah menduduki posisi penting.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menghubungi mantan rekan kerja tersebut dan bertanya apakah ia bisa memberikan rekomendasi untuk posisi strategis di instansi yang ia pimpin.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Meminta atasan Anda untuk menjadwalkan pertemuan formal dengan mantan rekan kerja Anda tersebut, dan Anda akan ikut dalam pertemuan tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Ucapan selamat yang tulus membangun hubungan profesional tanpa menjadikan relasi sebagai alat untuk kepentingan pribadi."
+  },
+  {
+    "nomor": 81,
+    "ke": 16,
+    "dari": 45,
+    "soal": "Anda ditugaskan untuk memimpin sebuah tim gabungan dari berbagai unit kerja. Tim ini memiliki anggota dengan latar belakang dan gaya kerja yang sangat beragam, sehingga sulit untuk mencapai kesepakatan. Anda menyadari bahwa soliditas tim adalah kunci keberhasilan proyek. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengadakan pertemuan rutin dan mendiskusikan tugas-tugas secara mendetail, memastikan semua orang memahami peran dan tanggung jawab masing-masing agar tidak ada salah paham.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Membuat tim kecil berdasarkan kesamaan latar belakang dan mengkoordinasikan pekerjaan di antara mereka, agar proses pengambilan keputusan bisa lebih cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Mengadakan kegiatan di luar kantor seperti makan siang bersama atau olahraga ringan untuk membangun kebersamaan dan komunikasi non-formal di antara anggota tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menjelaskan kepada atasan tentang masalah yang dihadapi, dan meminta atasan untuk memberikan arahan yang tegas kepada setiap anggota tim agar mereka bisa lebih kompak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mendorong setiap anggota tim untuk lebih terbuka dan menyampaikan ide atau keberatan mereka, sambil menjelaskan bahwa perbedaan adalah hal yang lumrah dan harus disikapi secara dewasa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Kegiatan bersama dapat membangun rasa saling percaya dan komunikasi yang membantu anggota beragam bekerja sebagai tim."
+  },
+  {
+    "nomor": 82,
+    "ke": 17,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS dari daerah Jawa yang ditugaskan di sebuah wilayah di Papua. Di sana, Anda menemukan bahwa budaya kerja masyarakat setempat sangat menghargai kebersamaan dan hubungan kekerabatan, yang terkadang membuat pekerjaan formal menjadi lambat karena harus diselingi dengan acara adat atau kegiatan sosial. Bagaimana sikap Anda yang paling tepat?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjelaskan dengan tegas bahwa budaya kerja di tempat asal Anda lebih efisien dan mendesak rekan kerja untuk memprioritaskan pekerjaan formal sesuai target.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Beradaptasi dengan ritme kerja yang ada, tetapi secara bertahap dan perlahan-lahan memperkenalkan metode kerja yang lebih terstruktur dan efisien tanpa mengesampingkan nilai-nilai kebersamaan yang sudah ada.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengusulkan kepada atasan untuk membuat peraturan baru yang lebih ketat mengenai jam kerja dan target, agar produktivitas tim dapat meningkat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan perbedaan budaya kerja tersebut dan tetap bekerja sesuai ritme Anda sendiri, karena Anda yakin bahwa yang terpenting adalah hasil akhir pekerjaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak rekan-rekan kerja untuk berdiskusi tentang cara kerja yang berbeda, dan mencari titik tengah yang bisa mengakomodasi nilai-nilai budaya lokal sekaligus mencapai target pekerjaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Beradaptasi sambil memperbaiki proses secara bertahap menghormati kebiasaan setempat sekaligus tetap mendorong efisiensi."
+  },
+  {
+    "nomor": 83,
+    "ke": 18,
+    "dari": 45,
+    "soal": "Kantor Anda mengadakan acara peringatan hari besar nasional. Dalam acara tersebut, panitia memutuskan untuk menampilkan tarian dari satu daerah saja. Sebagian rekan kerja mengeluhkan keputusan tersebut karena dianggap kurang merepresentasikan kekayaan budaya Indonesia yang beragam. Apa respons terbaik Anda sebagai salah satu panitia?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjelaskan kepada rekan kerja yang mengeluh bahwa keterbatasan anggaran dan waktu membuat panitia hanya bisa menampilkan satu pertunjukan saja, dan meminta mereka untuk memaklumi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada panitia untuk menambahkan pertunjukan dari daerah lain atau menyajikan pertunjukan kolaborasi dari beberapa daerah agar semua budaya terwakili di acara berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak rekan kerja yang mengeluh untuk berpartisipasi lebih aktif dalam kepanitiaan di acara berikutnya agar mereka bisa menyampaikan ide dan masukan mereka sejak awal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan keluhan tersebut karena Anda merasa sudah bekerja keras dalam menyusun acara, dan tidak mungkin menyenangkan semua pihak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menyampaikan kepada rekan kerja bahwa pemilihan tarian dari satu daerah itu merupakan sebuah keunikan, dan mengajak mereka untuk tetap menikmati acara tersebut dengan sukacita.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Menambah atau menggabungkan pertunjukan daerah memberi representasi budaya yang lebih inklusif pada acara berikutnya."
+  },
+  {
+    "nomor": 84,
+    "ke": 19,
+    "dari": 45,
+    "soal": "Dalam sebuah pertemuan informal dengan rekan kerja dari berbagai latar belakang suku dan agama, ada salah satu rekan yang seringkali melontarkan lelucon atau candaan yang sensitif dan menyinggung isu-isu budaya dan agama. Sebagian rekan kerja tampak tidak nyaman, tetapi tidak ada yang berani menegur. Bagaimana sikap Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan saja karena itu hanya lelucon dan Anda tidak ingin merusak suasana, karena yang terpenting adalah menjaga hubungan baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menyampaikan kepada rekan tersebut secara pribadi setelah pertemuan selesai bahwa candaan tersebut kurang pantas dan menyinggung, sambil menjelaskan alasannya dengan sopan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membela rekan kerja yang tersinggung di depan umum dan meminta si pembuat lelucon untuk meminta maaf agar suasana menjadi jelas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mencoba mengalihkan pembicaraan setiap kali topik sensitif muncul, dan mengajak rekan-rekan lain untuk membahas hal-hal yang lebih netral.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menunggu hingga pertemuan selesai, lalu berdiskusi dengan rekan kerja lain yang merasa tidak nyaman untuk mencari cara terbaik dalam menghadapi situasi tersebut di lain waktu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Teguran pribadi yang sopan menetapkan batas terhadap candaan yang melukai tanpa mempermalukan rekan di depan umum."
+  },
+  {
+    "nomor": 85,
+    "ke": 20,
+    "dari": 45,
+    "soal": "Unit kerja Anda akan mengadakan acara syukuran di kantor. Ada usulan untuk mengundang seniman lokal dari suku terpencil di daerah setempat untuk menampilkan kesenian tradisional mereka. Namun, sebagian anggota tim khawatir hal itu akan menimbulkan perbedaan pendapat karena kesenian tersebut kurang umum di kalangan perkotaan dan khawatir akan menyinggung. Apa tindakan Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan kepada tim untuk membatalkan rencana tersebut dan mencari seniman yang lebih populer dan umum agar tidak ada pihak yang tersinggung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mendorong tim untuk tetap pada rencana awal, sambil memberikan edukasi dan penjelasan singkat tentang nilai-nilai budaya yang terkandung dalam kesenian tersebut, agar semua orang bisa menghargai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menyerahkan keputusan sepenuhnya kepada atasan, karena Anda tidak ingin menjadi pihak yang disalahkan jika ada yang tidak suka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengadakan survei internal untuk melihat apakah mayoritas anggota tim setuju dengan rencana tersebut, dan mengikuti hasilnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak seniman lokal tersebut untuk berkolaborasi dengan seniman dari daerah lain dan menampilkan pertunjukan campuran yang lebih modern, agar dapat diterima oleh semua kalangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Edukasi tentang nilai kesenian membantu tim menghargai budaya lokal dan mencegah kekhawatiran yang muncul karena kurang pemahaman."
+  },
+  {
+    "nomor": 86,
+    "ke": 21,
+    "dari": 45,
+    "soal": "Sebagai seorang aparatur sipil negara, Anda ditugaskan untuk mengurus program bantuan sosial bagi masyarakat yang berasal dari berbagai latar belakang budaya. Anda menemukan bahwa ada beberapa warga dari suku tertentu yang enggan mengambil bantuan karena merasa tidak nyaman dengan prosedur yang dianggap terlalu birokratis dan tidak sesuai dengan budaya musyawarah mereka. Apa langkah yang paling efektif?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjelaskan kepada warga bahwa prosedur ini sudah menjadi aturan dari pusat dan harus ditaati, serta mendesak mereka untuk mengikuti prosedur demi mendapatkan bantuan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada atasan untuk mencari solusi alternatif, seperti menjemput bola ke rumah-rumah warga dan melakukan musyawarah informal untuk menjelaskan prosedur, demi memastikan bantuan tepat sasaran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengumpulkan data keluhan dari warga tersebut dan membuat laporan resmi kepada atasan, dengan harapan pihak berwenang dapat meninjau ulang prosedur yang ada.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan keluhan tersebut karena Anda yakin bahwa jika mereka benar-benar membutuhkan, mereka pasti akan datang dan mengikuti prosedur yang berlaku.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menugaskan staf lokal yang berasal dari suku yang sama untuk menjelaskan prosedur dan membantu mereka, karena mereka akan lebih mudah diterima oleh warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Penjemputan bola dan musyawarah menyesuaikan pendekatan dengan warga, mengurangi hambatan, dan membantu bantuan tepat sasaran."
+  },
+  {
+    "nomor": 87,
+    "ke": 22,
+    "dari": 45,
+    "soal": "Anda menjadi bagian dari sebuah tim proyek yang terdiri dari orang-orang dengan rentang usia yang sangat beragam. Tim Anda memiliki senior yang cenderung konservatif dan seringkali menolak ide-ide baru, sementara tim junior sangat progresif dan ingin menerapkan teknologi terbaru. Hal ini menyebabkan ketegangan dan lambatnya pengambilan keputusan. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Berpihak kepada tim junior dan membantu mereka meyakinkan para senior bahwa teknologi adalah masa depan dan harus diterapkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengadakan sesi diskusi terstruktur di mana setiap anggota tim, baik senior maupun junior, diberikan kesempatan yang sama untuk menyampaikan ide dan kekhawatiran mereka, lalu mencari solusi yang menguntungkan semua pihak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menyampaikan kepada atasan tentang masalah yang terjadi di dalam tim dan meminta atasan untuk menjadi mediator, agar tidak ada konflik yang berkelanjutan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan perbedaan pendapat tersebut dan fokus pada tugas Anda sendiri, karena Anda tidak ingin terlibat dalam konflik internal tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengambil peran sebagai penengah, mendengarkan kedua belah pihak secara pribadi, dan mencoba menyatukan ide-ide mereka menjadi sebuah gagasan yang lebih komprehensif dan dapat diterima bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Diskusi terstruktur memberi ruang setara bagi senior dan junior untuk menjelaskan kebutuhan lalu mencari solusi bersama."
+  },
+  {
+    "nomor": 88,
+    "ke": 23,
+    "dari": 45,
+    "soal": "Anda ditugaskan menjadi moderator dalam sebuah forum diskusi yang dihadiri oleh perwakilan dari berbagai lembaga swadaya masyarakat (LSM) dengan ideologi yang berbeda. Suasana diskusi menjadi sangat panas ketika ada perwakilan yang menyinggung isu-isu sensitif. Apa respons Anda sebagai moderator?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menghentikan diskusi dan meminta semua pihak untuk menahan diri, sambil mengingatkan mereka tentang pentingnya menjaga etika.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan teguran tegas kepada perwakilan yang menyinggung isu sensitif dan memintanya untuk fokus pada topik yang sudah ditentukan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengambil alih jalannya diskusi, mengarahkan kembali pembicaraan ke topik utama, dan mencoba menjembatani perbedaan pendapat dengan mencari kesamaan visi yang bisa disepakati bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menghentikan forum diskusi dan menyarankan agar pertemuan ditunda sampai semua pihak bisa lebih tenang dan bersikap profesional.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mempersilakan perwakilan tersebut untuk terus berbicara, dengan harapan ia akan berhenti sendiri, karena Anda tidak ingin terlihat menghalangi pendapat orang lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Moderator menjaga diskusi tetap aman dan produktif dengan mengembalikan fokus ke tujuan serta menemukan titik temu."
+  },
+  {
+    "nomor": 89,
+    "ke": 24,
+    "dari": 45,
+    "soal": "Di kantor Anda, sebagian besar rekan kerja menganut kepercayaan yang berbeda dengan Anda. Suatu hari, mereka mengajak Anda untuk bergabung dalam sebuah kegiatan sosial keagamaan yang merupakan bagian dari tradisi mereka, dengan tujuan untuk mempererat tali persaudaraan. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menolak dengan sopan karena Anda merasa tidak nyaman dan takut tidak bisa mengikuti ritualnya dengan baik, dan hanya memberikan sumbangan seadanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan bahwa Anda tidak bisa ikut karena kepercayaan yang berbeda, dan menyarankan mereka untuk mencari orang lain yang seiman dengan mereka untuk ikut serta.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menerima ajakan tersebut, tetapi hanya datang untuk acara ramah tamah atau bagian yang umum saja, sambil menyampaikan kepada mereka bahwa Anda sangat menghargai niat baik mereka untuk mengajak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menerima ajakan tersebut dan ikut serta di seluruh rangkaian acara, meskipun Anda tidak tahu apa yang harus dilakukan, demi menghargai niat baik mereka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Memberikan sumbangan finansial yang besar dan menyampaikan bahwa Anda tidak bisa ikut, tetapi tetap mendukung kegiatan tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Mengikuti bagian sosial yang sesuai menunjukkan penghormatan dan menjaga batas keyakinan pribadi."
+  },
+  {
+    "nomor": 90,
+    "ke": 25,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS senior yang sudah lama bekerja di instansi. Pimpinan Anda mengumumkan bahwa mulai bulan depan, semua laporan harus diserahkan melalui sistem e-office yang baru diluncurkan. Anda merasa sistem ini rumit dan lebih menyukai metode manual yang sudah Anda kuasai. Bagaimana sikap Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta atasan untuk mengizinkan Anda tetap menggunakan metode manual karena sudah terbiasa, sambil menunggu sampai sistem baru ini benar-benar stabil dan tidak ada masalah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengikuti pelatihan yang disediakan, dan jika masih kesulitan, Anda akan bertanya kepada rekan kerja yang lebih muda yang lebih mahir menggunakan teknologi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Berinisiatif untuk mempelajari sistem baru secara mandiri, mencoba fitur-fitur yang ada, dan jika menemukan kendala, Anda akan mencatatnya untuk kemudian didiskusikan dengan tim TIK.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan-rekan senior lain untuk membuat petisi agar penggunaan sistem baru ini ditunda sampai ada sosialisasi yang lebih intensif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menggunakan sistem baru tersebut, tetapi hanya fitur dasar yang Anda butuhkan, sambil berharap ada rekan kerja lain yang bisa membantu jika ada fitur lain yang diperlukan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Belajar mandiri menunjukkan kesiapan beradaptasi; mencatat kendala untuk dibahas dengan tim TIK membantu perbaikan berbasis fakta."
+  },
+  {
+    "nomor": 91,
+    "ke": 26,
+    "dari": 45,
+    "soal": "Kantor Anda memutuskan untuk menggunakan platform video conference baru untuk semua rapat online. Platform ini memiliki fitur kolaborasi yang canggih. Namun, banyak rekan kerja Anda yang mengeluh karena sering mengalami lag dan kesulitan dalam menggunakan fitur-fitur tersebut, padahal menurut Anda platform ini sangat membantu pekerjaan. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan kepada rekan kerja bahwa mereka harus lebih sabar dan terus mencoba menggunakan platform tersebut agar terbiasa, karena ini adalah kebijakan baru dari kantor.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Secara proaktif membuat tutorial singkat atau panduan berupa infografis yang mudah dipahami tentang fitur-fitur penting platform, lalu membagikannya ke seluruh rekan kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak rekan kerja yang lebih mahir untuk mengadakan sesi berbagi tips dan trik penggunaan platform ini di waktu luang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan kepada atasan untuk kembali menggunakan platform lama yang lebih sederhana, karena banyak rekan kerja yang merasa kesulitan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mencoba membantu satu per satu rekan kerja yang mengalami kesulitan saat rapat berlangsung, meskipun hal ini bisa mengganggu jalannya rapat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Tutorial praktis membantu rekan mengatasi kesulitan penggunaan dan membuat pemanfaatan platform lebih merata."
+  },
+  {
+    "nomor": 92,
+    "ke": 27,
+    "dari": 45,
+    "soal": "Anda adalah seorang pegawai yang bertanggung jawab atas pengelolaan data sensitif. Anda menemukan bahwa beberapa rekan kerja seringkali menggunakan akun pribadi atau cloud service yang tidak resmi untuk berbagi dokumen kerja, padahal kantor sudah menyediakan platform yang aman dan terenkripsi. Apa tindakan Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan hal tersebut karena Anda tidak ingin dianggap terlalu kaku dan mengganggu alur kerja rekan Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Memberi tahu rekan kerja secara pribadi bahwa tindakan mereka berpotensi melanggar keamanan data, dan menjelaskan bahwa kantor sudah menyediakan platform yang aman.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Melaporkan tindakan mereka kepada atasan, agar pimpinan dapat mengambil tindakan yang lebih tegas dan memberikan sanksi bagi yang melanggar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Berinisiatif untuk membuat sosialisasi atau briefing singkat tentang pentingnya keamanan data dan risiko menggunakan platform tidak resmi, dan menyampaikannya di forum rapat tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menyimpan semua data sensitif di perangkat Anda sendiri dan menolak untuk berbagi data tersebut melalui platform apa pun yang digunakan rekan kerja Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Mengingatkan rekan dan mengarahkan ke platform resmi mengurangi risiko kebocoran data tanpa menyebarkan dokumen lebih jauh."
+  },
+  {
+    "nomor": 93,
+    "ke": 28,
+    "dari": 45,
+    "soal": "Dalam rangka meningkatkan pelayanan, pimpinan Anda meminta setiap pegawai untuk menguasai setidaknya satu bahasa pemrograman sederhana. Anda merasa ini adalah hal yang baru dan menantang. Apa respons Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mencari kursus online gratis yang relevan dan mulai mempelajarinya di luar jam kerja, serta mencoba mengaplikasikannya dalam pekerjaan sehari-hari.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada atasan untuk diadakan pelatihan formal yang dibiayai oleh kantor, karena Anda merasa ini adalah tanggung jawab instansi untuk meningkatkan kompetensi pegawai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menolak dengan halus permintaan tersebut karena Anda merasa bahasa pemrograman tidak relevan dengan tugas utama Anda saat ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Meminta rekan kerja Anda yang sudah mahir untuk mengajari Anda di sela-sela jam kerja, sambil berharap dapat menguasainya dengan cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menunggu sampai ada penugasan khusus yang memang membutuhkan keahlian tersebut, lalu mempelajarinya saat itu juga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Kursus terarah dan penerapan dalam tugas mengubah kebutuhan belajar menjadi peningkatan kompetensi yang bisa dipakai."
+  },
+  {
+    "nomor": 94,
+    "ke": 29,
+    "dari": 45,
+    "soal": "Kantor Anda baru saja meluncurkan aplikasi pelayanan publik berbasis mobile. Anda menemukan bahwa banyak masyarakat dari kalangan lansia atau yang tinggal di daerah pedesaan kesulitan mengakses aplikasi tersebut karena keterbatasan perangkat atau jaringan internet. Bagaimana sikap Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan kepada atasan bahwa aplikasi tersebut tidak efektif dan harus segera dihentikan karena tidak bisa menjangkau semua kalangan masyarakat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Melaporkan masalah tersebut kepada tim pengembang aplikasi dan menyarankan untuk menyediakan fitur mode offline atau versi yang lebih ringan agar mudah diakses.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membuat laporan keluhan masyarakat dan menyampaikannya kepada atasan, berharap akan ada solusi dari pihak yang berwenang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Berinisiatif untuk membuat posko atau loket khusus yang dilengkapi dengan perangkat dan jaringan internet, agar masyarakat yang kesulitan bisa datang dan dibantu oleh petugas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menjelaskan kepada masyarakat bahwa keterbatasan yang ada adalah hal yang wajar dan meminta mereka untuk bersabar sambil menunggu infrastruktur membaik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Mode offline atau aplikasi ringan mengatasi kendala jaringan dan perangkat agar layanan lebih mudah diakses kelompok terdampak."
+  },
+  {
+    "nomor": 95,
+    "ke": 30,
+    "dari": 45,
+    "soal": "Anda adalah seorang petugas yang ditugaskan untuk mengelola media sosial resmi instansi. Anda menemukan bahwa banyak sekali komentar negatif dari masyarakat terkait lambatnya pelayanan. Rekan kerja Anda menyarankan agar komentar-komentar tersebut dihapus saja agar tidak merusak citra instansi. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan komentar tersebut dan tidak mengambil tindakan apa pun, karena Anda merasa tidak bertanggung jawab atas isi komentar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menghapus komentar negatif tersebut dan memblokir akun-akun yang memberikan komentar, agar citra instansi tetap terjaga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menanggapi setiap komentar negatif tersebut dengan penjelasan yang panjang dan rinci tentang prosedur yang ada, agar masyarakat memahami alur kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengumpulkan semua masukan dan keluhan dari komentar tersebut, lalu mengomunikasikannya kepada tim manajemen dan memberikan usulan perbaikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Membalas komentar negatif tersebut dengan sopan dan meminta maaf atas ketidaknyamanan yang terjadi, serta berjanji akan menindaklanjuti keluhan mereka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Keluhan publik adalah masukan untuk perbaikan; merangkum dan meneruskannya lebih akuntabel daripada menghapus kritik."
+  },
+  {
+    "nomor": 96,
+    "ke": 31,
+    "dari": 45,
+    "soal": "Anda melihat di unit kerja Anda, sebagian besar pekerjaan masih menggunakan arsip kertas yang menumpuk. Anda menyadari bahwa hal ini tidak efisien, berisiko hilang, dan memakan banyak ruang. Anda ingin mengusulkan digitalisasi arsip, tetapi Anda tahu bahwa hal ini akan membutuhkan banyak waktu dan tenaga. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menunggu instruksi dari atasan untuk memulai proyek digitalisasi, karena Anda tidak ingin mengambil inisiatif yang besar tanpa persetujuan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Secara proaktif membuat proposal proyek digitalisasi arsip yang berisi rencana, anggaran, dan manfaat yang akan didapatkan, lalu mengajukannya kepada pimpinan Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengabaikan hal tersebut karena Anda merasa ini adalah pekerjaan yang sangat besar dan bukan tanggung jawab Anda secara langsung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan-rekan kerja untuk mendiskusikan masalah arsip ini, berharap ada di antara mereka yang mau mengambil inisiatif untuk memulai digitalisasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mulai mendigitalisasi arsip yang menjadi tanggung jawab Anda saja, sambil berharap hal ini akan menjadi contoh bagi rekan kerja lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Proposal dengan rencana, anggaran, dan manfaat memberi pimpinan dasar konkret untuk menilai serta menyetujui digitalisasi."
+  },
+  {
+    "nomor": 97,
+    "ke": 32,
+    "dari": 45,
+    "soal": "Anda menghadiri webinar tentang implementasi big data untuk peningkatan pelayanan publik. Anda merasa topik ini sangat menarik dan relevan untuk instansi Anda, tetapi Anda tahu bahwa instansi Anda saat ini belum memiliki sumber daya manusia dan infrastruktur yang memadai. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menulis ringkasan dari webinar tersebut dan membagikannya kepada rekan kerja, berharap mereka juga tertarik dengan topik yang sama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada atasan untuk membentuk tim khusus yang ditugaskan untuk melakukan kajian mendalam tentang potensi implementasi big data di instansi Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengabaikan topik tersebut karena Anda merasa ini terlalu maju dan tidak realistis untuk diterapkan di instansi Anda saat ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mengajukan diri untuk menjadi pelopor dalam mempelajari big data secara mandiri, dan menawarkan diri untuk memberikan presentasi singkat kepada tim Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Berdiskusi dengan rekan kerja lain dan mencari tahu apakah ada di antara mereka yang sudah memiliki keahlian di bidang tersebut, dan membentuk tim belajar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Kajian kelayakan lebih tepat daripada langsung menerapkan big data saat SDM dan infrastruktur belum siap."
+  },
+  {
+    "nomor": 98,
+    "ke": 33,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS di sebuah dinas yang dikenal memiliki prosedur kerja yang sangat birokratis dan memakan waktu lama. Anda menyadari bahwa hal ini menghambat pelayanan kepada masyarakat. Anda memiliki ide untuk menyederhanakan beberapa prosedur dengan memanfaatkan teknologi, tetapi Anda tahu bahwa senior di instansi Anda cenderung menolak perubahan. Bagaimana sikap Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan ide Anda secara informal kepada rekan kerja yang seumuran, berharap mereka dapat mendukung dan menyampaikannya kepada atasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengabaikan ide tersebut karena Anda menyadari bahwa perubahan di birokrasi sangat sulit dilakukan, dan fokus saja pada tugas yang ada.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Membuat proposal yang terperinci tentang rencana penyederhanaan prosedur, lengkap dengan analisis manfaat dan potensi masalah, lalu mengajukannya secara resmi kepada pimpinan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Berinisiatif untuk melakukan perubahan kecil pada prosedur yang menjadi tanggung jawab Anda, tanpa perlu meminta izin kepada atasan, agar terlihat bahwa Anda proaktif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak senior di instansi untuk berdiskusi tentang bagaimana meningkatkan efisiensi kerja, dan secara perlahan menyisipkan ide-ide baru Anda di dalam diskusi tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Proposal resmi berbasis manfaat dan risiko memungkinkan perubahan dinilai secara terukur serta mengikuti jalur kewenangan."
+  },
+  {
+    "nomor": 99,
+    "ke": 34,
+    "dari": 45,
+    "soal": "Anda dan tim Anda diberi target kerja yang sangat ambisius dan sulit dicapai dalam waktu yang ditentukan. Tim Anda merasa pesimis dan mulai mengurangi semangat kerja. Sebagai bagian dari tim, apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tetap bekerja seperti biasa, dan jika target tidak tercapai, Anda akan menyalahkan manajemen yang memberikan target tidak realistis.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada pimpinan untuk meninjau ulang target yang diberikan, sambil menjelaskan secara rinci tentang kendala yang dihadapi oleh tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak tim untuk berdiskusi, mengidentifikasi tantangan satu per satu, dan membuat rencana aksi yang lebih terukur untuk mencapai target tersebut secara bertahap.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan keluhan rekan kerja dan fokus pada menyelesaikan bagian pekerjaan Anda sendiri secepat mungkin, karena yang penting adalah kinerja pribadi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Memberi semangat kepada tim dan meyakinkan bahwa mereka bisa mencapai target, meskipun Anda sendiri tidak terlalu yakin, agar motivasi tim tetap terjaga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Diskusi dan rencana aksi bertahap mengubah target besar menjadi kendala dan langkah kerja yang dapat ditindaklanjuti tim."
+  },
+  {
+    "nomor": 100,
+    "ke": 35,
+    "dari": 45,
+    "soal": "Seorang atasan Anda memberikan tugas yang dianggap bertentangan dengan etika profesionalisme dan prosedur kerja yang berlaku di instansi Anda. Tugas tersebut dapat menguntungkan atasan secara pribadi tetapi merugikan masyarakat dalam jangka panjang. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengerjakan tugas tersebut karena atasan adalah pimpinan Anda, dan Anda tidak ingin kehilangan jabatannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan kepada atasan secara sopan bahwa tugas tersebut bertentangan dengan etika dan prosedur, serta menawarkan solusi alternatif yang lebih sesuai dengan aturan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengerjakan sebagian tugas yang tidak melanggar etika dan menolak mengerjakan bagian yang melanggar, tanpa menjelaskan alasan Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Melaporkan atasan Anda kepada pihak yang berwenang, karena ini adalah bentuk pelanggaran serius yang harus ditindaklanjuti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menolak mengerjakan tugas tersebut secara halus, dan memberikan alasan bahwa Anda sedang sibuk dengan tugas lain, agar tidak menyinggung perasaan atasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Menolak tugas yang melanggar etika lalu menawarkan alternatif melindungi kepentingan publik dan tetap mengikuti prosedur."
+  },
+  {
+    "nomor": 101,
+    "ke": 36,
+    "dari": 45,
+    "soal": "Anda mendapatkan data rahasia proyek instansi yang sangat penting. Salah satu rekan kerja Anda meminta data tersebut dengan alasan ingin mempelajarinya lebih lanjut, padahal ia tidak memiliki wewenang untuk mengakses data tersebut. Bagaimana respons Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memberikan data tersebut kepada rekan kerja Anda, karena Anda merasa tidak ada salahnya jika ia ingin belajar, dan Anda percaya kepadanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan kepada rekan kerja Anda bahwa data tersebut adalah rahasia, dan menawarkan untuk memberikan ringkasan data yang tidak mengandung informasi rahasia.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menolak dengan tegas sambil menjelaskan bahwa data tersebut dilindungi oleh undang-undang kerahasiaan, dan Anda tidak akan memberikannya kepada siapa pun yang tidak berwenang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menjelaskan bahwa Anda tidak bisa memberikan data tersebut, dan menyarankan ia untuk meminta izin secara resmi kepada atasan untuk mengakses data tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengabaikan permintaan tersebut dan tidak memberikan respons apa pun, karena Anda tidak ingin terlibat dalam masalah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Menolak permintaan dari pihak tanpa wewenang menjaga kerahasiaan dan membatasi akses sesuai aturan."
+  },
+  {
+    "nomor": 102,
+    "ke": 37,
+    "dari": 45,
+    "soal": "Tim Anda memiliki anggota baru yang memiliki ide-ide inovatif, tetapi cara penyampaiannya seringkali kurang sopan dan terkesan meremehkan cara kerja yang sudah ada. Hal ini membuat anggota tim lain merasa tidak nyaman dan sulit menerima gagasannya. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membiarkan saja karena ide-ide yang ia sampaikan memang bagus, dan yang terpenting adalah hasil kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengajak anggota baru tersebut berbicara empat mata, dan memberikan masukan tentang cara berkomunikasi yang lebih baik dan dapat diterima oleh tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membela anggota tim lain dan menegur anggota baru tersebut di depan umum, agar ia menyadari kesalahannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak anggota tim untuk mendiskusikan masalah ini dalam forum khusus, dan mencoba mencari cara terbaik untuk berkolaborasi dengan anggota baru tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menyampaikan kepada atasan tentang masalah yang terjadi, dan meminta atasan untuk menjadi penengah dan memberikan nasihat kepada anggota baru tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Umpan balik empat mata membantu anggota baru memperbaiki cara komunikasi tanpa mempermalukannya dan tetap membuka ruang bagi idenya."
+  },
+  {
+    "nomor": 103,
+    "ke": 38,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS muda yang aktif di media sosial. Anda menemukan bahwa salah satu rekan kerja Anda seringkali menyebarkan konten yang berisi narasi intoleransi dan ujaran kebencian terhadap kelompok tertentu dengan mengatasnamakan keyakinan. Beberapa rekan kerja lain terlihat mendukung konten tersebut. Bagaimana sikap Anda?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan hal tersebut karena Anda tidak ingin terlibat dalam urusan pribadi rekan kerja Anda, dan fokus saja pada pekerjaan Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menegur rekan kerja Anda di media sosial secara terbuka agar ia menyadari kesalahannya, dan berharap hal itu dapat menjadi pelajaran bagi rekan-rekan lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Melaporkan konten tersebut kepada pihak berwenang atau tim IT instansi, karena penyebaran narasi radikal merupakan pelanggaran etika dan disiplin PNS.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan kerja Anda untuk berdiskusi secara pribadi, dan mencoba menjelaskan kepadanya bahwa konten tersebut berpotensi memecah belah dan melanggar etika seorang ASN.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Berdiskusi dengan rekan kerja lain yang merasa tidak nyaman dengan konten tersebut, dan mencari cara bersama untuk mengatasi masalah ini tanpa menimbulkan konflik terbuka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Pelaporan melalui kanal yang berwenang menangani ujaran kebencian sebagai dugaan pelanggaran tanpa membalas atau menyebarkannya."
+  },
+  {
+    "nomor": 104,
+    "ke": 39,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS yang ditugaskan di sebuah daerah dengan mayoritas penduduk menganut kepercayaan yang berbeda dengan Anda. Suatu hari, Anda mendengar ada sekelompok orang yang menyebarkan paham bahwa hanya kelompok mereka yang berhak memimpin pemerintahan, dan yang lain harus disingkirkan. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menanggapi informasi tersebut dengan bijak, dan mencoba memvalidasi kebenarannya terlebih dahulu sebelum mengambil tindakan, agar tidak terjadi fitnah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Mengambil peran sebagai mediator dan mencoba berbicara dengan tokoh masyarakat di daerah tersebut, serta mengingatkan mereka tentang pentingnya toleransi dan persatuan bangsa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Berkoordinasi dengan petugas keamanan setempat dan melaporkan informasi tersebut, karena Anda merasa ini adalah ancaman serius bagi keutuhan bangsa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengabaikan hal tersebut karena Anda merasa itu bukan tugas Anda sebagai PNS, dan yang terpenting adalah melaksanakan tugas teknis Anda dengan baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak beberapa rekan kerja yang seumuran untuk melakukan sosialisasi secara informal kepada masyarakat, dan menjelaskan bahaya radikalisme.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Melibatkan tokoh masyarakat untuk mediasi mendorong toleransi dan persatuan dengan pendekatan yang sesuai konteks lokal."
+  },
+  {
+    "nomor": 105,
+    "ke": 40,
+    "dari": 45,
+    "soal": "Dalam sebuah sesi sharing di kantor, ada seorang rekan kerja yang berpendapat bahwa Pancasila sudah tidak relevan lagi dengan perkembangan zaman dan harus diganti dengan ideologi lain yang dianggapnya lebih baik. Beberapa rekan lain terlihat mengangguk setuju. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan pendapat tersebut dan tetap mendengarkan dengan seksama, karena Anda tidak ingin menimbulkan perdebatan yang tidak perlu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menanggapi pendapat tersebut dengan data dan fakta yang kuat, sambil menjelaskan pentingnya Pancasila sebagai ideologi yang mempersatukan bangsa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menegur rekan kerja tersebut secara tegas dan meminta ia untuk tidak menyampaikan hal-hal yang dapat mengancam ideologi negara di forum resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mencoba mengalihkan pembicaraan ke topik lain yang lebih netral, agar tidak terjadi ketegangan dan perdebatan yang tidak produktif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Diam saja dan menunggu atasan untuk mengambil tindakan, karena Anda merasa tidak berhak untuk menegur rekan kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Tanggapan berbasis data menjaga diskusi tetap rasional dan menjelaskan peran Pancasila sebagai pemersatu."
+  },
+  {
+    "nomor": 106,
+    "ke": 41,
+    "dari": 45,
+    "soal": "Anda bekerja di sebuah instansi yang memiliki banyak pegawai dari berbagai latar belakang suku, agama, dan budaya. Suatu hari, Anda melihat ada sekelompok pegawai yang secara eksklusif hanya berinteraksi dengan orang-orang dari kelompoknya, dan menghindari interaksi dengan kelompok lain. Hal ini berpotensi menimbulkan sekat-sekat sosial di lingkungan kerja. Apa yang akan Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan hal tersebut karena Anda merasa itu adalah hak setiap individu untuk berinteraksi dengan siapa pun yang mereka sukai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Berinisiatif untuk membuat acara-acara informal di kantor, seperti acara makan siang bersama atau kegiatan olahraga, yang dapat diikuti oleh semua pegawai tanpa memandang latar belakang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Melaporkan masalah tersebut kepada atasan, dan meminta atasan untuk memberikan teguran kepada kelompok-kelompok yang eksklusif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak anggota kelompok tersebut berbicara secara pribadi, dan mencoba menjelaskan bahwa tindakan mereka berpotensi merusak hubungan kerja di kantor.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Bergabung dengan salah satu kelompok tersebut agar Anda juga bisa merasa nyaman, dan tidak merasa terasingkan di lingkungan kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Kegiatan yang terbuka bagi semua pegawai menciptakan kesempatan berinteraksi lintas kelompok secara alami."
+  },
+  {
+    "nomor": 107,
+    "ke": 42,
+    "dari": 45,
+    "soal": "Kantor Anda mengadakan briefing pagi yang diisi dengan ceramah dari seorang tokoh agama. Namun, dalam ceramahnya, tokoh tersebut seringkali menyisipkan narasi yang menyudutkan kelompok lain yang tidak seiman dengannya. Anda tahu bahwa hal ini bisa menimbulkan perpecahan. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tetap mendengarkan ceramah sampai selesai, dan jika ada kesempatan, Anda akan mencoba bertanya atau berdiskusi dengan tokoh tersebut setelah acara selesai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan kepada pimpinan bahwa untuk acara briefing selanjutnya, materi yang disampaikan harus lebih universal dan tidak menyinggung isu-isu sensitif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengabaikan ceramah tersebut dan fokus pada pekerjaan Anda, karena Anda merasa ceramah itu tidak relevan dengan tugas dan fungsi Anda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Langsung menyampaikan keberatan Anda di depan umum saat ceramah berlangsung, agar tokoh tersebut menghentikan narasi yang berpotensi memecah belah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Berdiskusi dengan rekan kerja lain dan mencoba membuat petisi agar instansi lebih selektif dalam mengundang penceramah di acara-acara kantor.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Standar materi yang inklusif mengurangi narasi yang menyudutkan kelompok lain dan mencegah perpecahan di tempat kerja."
+  },
+  {
+    "nomor": 108,
+    "ke": 43,
+    "dari": 45,
+    "soal": "Anda adalah seorang PNS yang ditugaskan untuk menyelenggarakan program edukasi di sebuah pesantren. Anda menemukan bahwa ada beberapa santri yang memiliki pemahaman agama yang sangat ekstrem dan cenderung menolak pemahaman yang berbeda. Mereka bahkan menganggap pemerintahan yang sah saat ini sebagai thaghut atau tidak sah. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Berkoordinasi dengan tokoh masyarakat dan ulama setempat yang memiliki pengaruh besar, dan meminta mereka untuk membantu meluruskan pemahaman para santri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Menghindari interaksi dengan santri yang memiliki pemahaman ekstrem tersebut, dan fokus pada santri lain yang lebih terbuka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Memanggil santri yang memiliki pemahaman ekstrem dan memberikan teguran keras, serta menjelaskan bahwa pemahaman mereka bertentangan dengan hukum negara.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Melaporkan masalah ini kepada pimpinan Anda, dan meminta mereka untuk mengambil tindakan yang lebih tegas, seperti membatalkan program di pesantren tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak para santri untuk berdiskusi dan berdebat secara terbuka tentang pemahaman agama dan ideologi negara, dan mencoba meyakinkan mereka bahwa pemahaman yang moderat lebih baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Tokoh masyarakat dan ulama setempat dapat membantu meluruskan pemahaman secara kontekstual dan dipercaya peserta."
+  },
+  {
+    "nomor": 109,
+    "ke": 44,
+    "dari": 45,
+    "soal": "Anda sedang berdiskusi dengan rekan kerja tentang isu-isu aktual yang sedang terjadi di dunia. Salah satu rekan kerja Anda berpendapat bahwa negara ini terlalu lemah dalam menghadapi intervensi asing, dan satu-satunya cara untuk melawan adalah dengan menggunakan kekerasan. Anda merasa pendapat ini sangat berbahaya. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengubah topik pembicaraan agar diskusi tidak mengarah ke arah yang sensitif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan kepada rekan kerja Anda bahwa kekerasan tidak akan menyelesaikan masalah, dan satu-satunya jalan adalah dengan diplomasi dan memperkuat ketahanan nasional dari dalam.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Melaporkan rekan kerja Anda kepada atasan, karena Anda merasa ia memiliki pemahaman yang radikal dan berbahaya bagi lingkungan kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak rekan kerja Anda untuk berdiskusi dengan orang lain yang memiliki pemahaman yang berbeda, agar ia bisa melihat masalah dari sudut pandang yang berbeda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengatakan kepada rekan kerja Anda bahwa Anda tidak setuju dengan pendapatnya, tetapi Anda menghargai kebebasan berpendapat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Menolak kekerasan dan mengarahkan pada diplomasi serta ketahanan nasional menawarkan cara yang sah dan damai untuk menjaga kedaulatan."
+  },
+  {
+    "nomor": 110,
+    "ke": 45,
+    "dari": 45,
+    "soal": "Di instansi Anda, ada sekelompok kecil pegawai yang sering mengadakan kegiatan pengajian atau kajian yang tertutup dan eksklusif. Anda mendengar bahwa dalam kajian tersebut, seringkali disampaikan ceramah yang berisi doktrin yang tidak sesuai dengan nilai-nilai Pancasila dan berpotensi menimbulkan kebencian. Apa yang Anda lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengabaikan hal tersebut karena Anda tidak ingin mencampuri urusan keagamaan orang lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mencoba untuk bergabung dalam kegiatan tersebut, dan mencoba berdiskusi dengan mereka secara personal untuk meluruskan pemahaman.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak atasan dan rekan kerja untuk mengadakan kegiatan keagamaan yang lebih terbuka dan universal, yang dapat diikuti oleh semua pegawai tanpa memandang latar belakang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Melaporkan kegiatan tersebut kepada pimpinan dan tim keamanan instansi, karena Anda merasa itu adalah kegiatan yang berpotensi membahayakan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Meminta atasan untuk membuat aturan baru yang melarang kegiatan keagamaan yang tidak resmi di lingkungan instansi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Kegiatan yang terbuka memperluas interaksi lintas latar belakang dan mengurangi ruang bagi doktrin eksklusif yang memicu kebencian."
+  }
+]

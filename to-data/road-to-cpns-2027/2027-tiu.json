@@ -1,0 +1,1416 @@
+[
+  {
+    "nomor": 31,
+    "ke": 1,
+    "dari": 35,
+    "soal": "Pemerintah kota menyimpulkan bahwa penggantian seluruh lampu penerangan jalan dengan lampu tenaga surya akan menurunkan total anggaran penerangan jalan karena lampu tersebut tidak lagi menggunakan listrik dari jaringan PLN.\n\nPernyataan manakah yang paling MEMPERLEMAH kesimpulan tersebut?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Panel surya yang akan dipasang memiliki garansi produsen selama sepuluh tahun.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Lampu tenaga surya dapat dipasang di ruas jalan yang belum terjangkau jaringan listrik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Sebagian ruas jalan kota sudah menggunakan lampu LED yang hemat energi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Biaya penggantian baterai lampu tenaga surya setiap tiga tahun melebihi tagihan listrik yang berhasil dihemat pada periode yang sama.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Intensitas penyinaran matahari di kota tersebut tergolong tinggi sepanjang tahun.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Penghematan listrik tidak otomatis menurunkan total biaya; baterai yang diganti berkala dapat lebih mahal daripada listrik yang dihemat, sehingga kesimpulan anggaran melemah."
+  },
+  {
+    "nomor": 32,
+    "ke": 2,
+    "dari": 35,
+    "soal": "Argumen 1: Pelatihan daring memperluas jangkauan pelatihan ASN hingga ke daerah terpencil.\n\nArgumen 2: Efektivitas pelatihan ditentukan oleh intensitas praktik langsung yang dilakukan peserta.\n\nFakta: Peserta pelatihan daring yang mengikuti sesi simulasi praktik memperoleh nilai uji kompetensi setara dengan peserta tatap muka, sedangkan peserta daring yang hanya menonton materi memperoleh nilai jauh lebih rendah.\n\nFakta tersebut paling tepat ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memperkuat Argumen 2 karena perbedaan nilai ditentukan oleh ada atau tidaknya praktik.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memperlemah Argumen 1 karena sebagian peserta daring memperoleh nilai rendah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperkuat kedua argumen dengan bobot yang sama.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memperkuat Argumen 1 karena peserta daring dapat mencapai nilai yang setara dengan tatap muka.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tidak berkaitan dengan kedua argumen karena fakta hanya membandingkan metode pelatihan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Nilai peserta daring setara dengan tatap muka ketika ada simulasi praktik. Perbedaan ini mendukung bahwa praktik langsung memengaruhi efektivitas."
+  },
+  {
+    "nomor": 33,
+    "ke": 3,
+    "dari": 35,
+    "soal": "Semua auditor bersertifikat menguasai analisis risiko. Tidak ada pegawai magang yang menguasai analisis risiko. Sebagian peserta rapat evaluasi adalah pegawai magang.\n\nPerhatikan kesimpulan berikut:\n(1) Sebagian peserta rapat evaluasi bukan auditor bersertifikat.\n(2) Tidak ada auditor bersertifikat yang merupakan pegawai magang.\n(3) Sebagian peserta rapat evaluasi menguasai analisis risiko.\n\nManakah kesimpulan yang tepat?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Hanya kesimpulan (1) yang tepat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Hanya kesimpulan (2) yang tepat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kesimpulan (1) dan (2) yang tepat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Kesimpulan (2) dan (3) yang tepat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kesimpulan (1), (2), dan (3) semuanya tepat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Peserta magang tidak menguasai analisis risiko, sedangkan semua auditor bersertifikat menguasainya; jadi peserta magang bukan auditor dan tidak ada auditor yang magang. Pernyataan (3) tidak dijamin."
+  },
+  {
+    "nomor": 34,
+    "ke": 4,
+    "dari": 35,
+    "soal": "AKREDITASI : MUTU LEMBAGA = ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Evaluasi : laporan kegiatan",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Sertifikasi : kompetensi profesi",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Inspeksi : inspektur",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Ijazah : sekolah",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Lisensi : biaya pendaftaran",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Akreditasi menilai mutu lembaga; sertifikasi menilai kompetensi profesi. Keduanya memasangkan proses penilaian dengan hal yang dinilai."
+  },
+  {
+    "nomor": 35,
+    "ke": 5,
+    "dari": 35,
+    "soal": "Sekring berfungsi memutus aliran listrik saat terjadi arus berlebih untuk melindungi rangkaian. Hubungan fungsi yang paling sepadan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Katup pengaman berfungsi melepaskan tekanan berlebih untuk melindungi tangki dari ledakan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Regulator berfungsi menaikkan tekanan gas di dalam tabung.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Stabilizer berfungsi mengubah arus searah menjadi arus bolak-balik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Dinamo berfungsi menyimpan energi listrik dalam waktu lama.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Termostat berfungsi menghasilkan panas pada setrika listrik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Sekring memutus arus berlebih untuk melindungi rangkaian; katup pengaman melepas tekanan berlebih untuk melindungi tangki."
+  },
+  {
+    "nomor": 36,
+    "ke": 6,
+    "dari": 35,
+    "soal": "Seismograf digunakan untuk mencatat getaran gempa bumi. Hubungan alat dan besaran yang paling setara adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Altimeter digunakan untuk mengukur kedalaman laut.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Spidometer digunakan untuk mengukur jarak tempuh kendaraan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Hidrometer digunakan untuk mengukur kelembapan udara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Ohmmeter digunakan untuk mengukur kuat arus listrik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Ombrometer digunakan untuk mengukur curah hujan.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Seismograf mencatat getaran gempa, sedangkan ombrometer mengukur curah hujan; keduanya memasangkan alat dengan gejala alam yang diukur."
+  },
+  {
+    "nomor": 37,
+    "ke": 7,
+    "dari": 35,
+    "soal": "Penerjemah mengalihbahasakan teks sumber untuk menghasilkan teks sasaran. Hubungan profesi, proses, dan hasil kerja yang paling sepadan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Notulis mencatat jalannya rapat untuk menghasilkan notula.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Apoteker mendiagnosis penyakit untuk menghasilkan rekam medis.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Penjilid menyusun naskah untuk menghasilkan buku cetak.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Juru kamera menyunting film untuk menghasilkan skenario.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Sutradara menggubah lagu untuk menghasilkan film.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Penerjemah melakukan proses alih bahasa dan menghasilkan teks sasaran; notulis mencatat rapat dan menghasilkan notula."
+  },
+  {
+    "nomor": 38,
+    "ke": 8,
+    "dari": 35,
+    "soal": "Dengan penaksiran cepat, hasil dari (1.596 ÷ 38) × 47 paling dekat dengan nilai ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "2.050",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.900",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "1.950",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "2.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "2.100",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "1596÷38 ≈ 42; 42×47 = 1974, sehingga hasil yang paling dekat adalah sekitar 1.950."
+  },
+  {
+    "nomor": 39,
+    "ke": 9,
+    "dari": 35,
+    "soal": "Dari pasangan operasi berikut, pasangan yang kedua hasil baginya sama persis adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "2.394 ÷ 63 dan 2.664 ÷ 72",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.634 ÷ 43 dan 1.554 ÷ 42",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "2.926 ÷ 77 dan 1.748 ÷ 46",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "2.738 ÷ 74 dan 1.435 ÷ 41",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "3.108 ÷ 84 dan 2.394 ÷ 63",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "2926÷77 = 38 dan 1748÷46 = 38, jadi kedua hasil pembagian sama persis."
+  },
+  {
+    "nomor": 40,
+    "ke": 10,
+    "dari": 35,
+    "soal": "Sebuah perusahaan logistik mengatur pengiriman barang ke sejumlah kendaraan dengan kapasitas muatan yang berbeda. Setiap kendaraan harus memperoleh jumlah barang yang sama agar distribusi berjalan seimbang. Kombinasi pembagian yang menghasilkan jumlah barang per kendaraan sama adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1.260 ÷ 28 sama dengan 1.440 ÷ 30",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.350 ÷ 30 sama dengan 1.620 ÷ 36",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "1.480 ÷ 32 sama dengan 1.620 ÷ 35",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "1.575 ÷ 35 sama dengan 1.800 ÷ 42",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "1.680 ÷ 40 sama dengan 1.890 ÷ 42",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "1350÷30 = 45 dan 1620÷36 = 45; jumlah barang per kendaraan sama."
+  },
+  {
+    "nomor": 41,
+    "ke": 11,
+    "dari": 35,
+    "soal": "Dalam sebuah kompetisi matematika, peserta diminta mencocokkan dua kartu yang memiliki operasi hitung berbeda, tetapi menghasilkan nilai akhir yang sama. Pasangan kartu yang menghasilkan nilai yang sama adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "16 × 45 sama dengan 18 × 38",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.080 ÷ 27 sama dengan 1.200 ÷ 32",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "28 × 45 sama dengan 1.260 ÷ 1",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "1.260 ÷ 28 sama dengan 1.440 ÷ 30",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "24 × 32 sama dengan 27 × 28",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "28×45 = 1260 dan 1260÷1 = 1260, jadi kedua kartu menghasilkan nilai yang sama."
+  },
+  {
+    "nomor": 42,
+    "ke": 12,
+    "dari": 35,
+    "soal": "Sebuah dinas akan memberangkatkan 200 peserta kegiatan bimbingan teknis ke lokasi pelatihan. Tersedia tiga jenis kendaraan sewaan berikut.\n\nJenis Kendaraan\tKapasitas\tBiaya Sewa per Unit\nBus Besar\t45 orang\tRp2.100.000\nBus Sedang\t32 orang\tRp1.500.000\nElf\t16 orang\tRp780.000\n\nPengemudi yang tersedia hanya 5 orang, dan setiap kendaraan wajib dikemudikan oleh satu pengemudi. Jika seluruh peserta harus terangkut dalam satu kali keberangkatan, kombinasi kendaraan manakah yang menghasilkan biaya sewa paling hemat?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "3 Bus Besar dan 2 Bus Sedang",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "2 Bus Besar, 3 Bus Sedang, dan 1 Elf",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "4 Bus Besar dan 1 Bus Sedang",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "5 Bus Besar",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "2 Bus Besar dan 4 Bus Sedang",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Empat bus besar dan satu bus sedang menyediakan 4×45+32 = 212 kursi dengan lima pengemudi; dibanding kombinasi yang memenuhi kapasitas, biayanya paling rendah."
+  },
+  {
+    "nomor": 43,
+    "ke": 13,
+    "dari": 35,
+    "soal": "Diketahui p2 = 49 dan q3 = −343.\n\nP = p\nQ = q\n\nHubungan yang tepat antara P dan Q adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "P > Q",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "P < Q",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "P = Q",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "P ≥ Q",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Dari p²=49, p bernilai −7 atau 7; dari q³=−343, q=−7. Pada kedua kemungkinan, P≥Q."
+  },
+  {
+    "nomor": 44,
+    "ke": 14,
+    "dari": 35,
+    "soal": "Sebuah puskesmas membutuhkan sedikitnya 265 liter cairan disinfektan. Distributor menawarkan tiga ukuran kemasan berikut.\n\nUkuran Jeriken\tHarga per Jeriken\n20 liter\tRp185.000\n10 liter\tRp97.000\n5 liter\tRp52.000\n\nDistributor juga memberikan promo: setiap pembelian 4 jeriken 20 liter mendapat gratis 1 jeriken 5 liter (berlaku kelipatan). Pembelian manakah yang paling hemat dan tetap memenuhi kebutuhan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "12 jeriken 20 liter",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "13 jeriken 20 liter",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "12 jeriken 20 liter dan 2 jeriken 5 liter",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "11 jeriken 20 liter, 3 jeriken 10 liter, dan 1 jeriken 5 liter",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "12 jeriken 20 liter dan 1 jeriken 10 liter",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Dua belas jeriken 20 L mendapat tiga bonus jeriken 5 L, lalu ditambah satu jeriken 10 L: total 265 L. Biayanya Rp2.317.000 dan memenuhi kebutuhan."
+  },
+  {
+    "nomor": 45,
+    "ke": 15,
+    "dari": 35,
+    "soal": "Perhatikan data kapasitas mesin cetak berikut.\n\nMesin\tJumlah Unit\tOutput per Unit per Jam\tJam Operasi\nP1\t4\t35 lembar\t6 jam\nP2\t6\t22 lembar\t7 jam\nP3\t5\t30 lembar\t6 jam\nP4\t3\t48 lembar\t6,5 jam\nP5\t7\t18 lembar\t7,5 jam\n\nMesin manakah yang menghasilkan jumlah cetakan paling banyak dalam satu hari?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mesin P1",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mesin P2",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mesin P3",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mesin P4",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mesin P5",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Output harian adalah unit×lembar per jam×jam operasi. P5 menghasilkan 7×18×7,5 = 945 lembar, paling banyak di antara mesin."
+  },
+  {
+    "nomor": 46,
+    "ke": 16,
+    "dari": 35,
+    "soal": "Diketahui x dan y merupakan bilangan positif. Berapakah nilai x ÷ y?\n\nPernyataan:\n(1) x2 = 4y2\n(2) 2x − 4y = 0\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Kedua pernyataan bersama-sama tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pernyataan (1), dengan x dan y positif, memberi x=2y; pernyataan (2) juga menyederhana menjadi x=2y. Masing-masing menentukan x÷y=2."
+  },
+  {
+    "nomor": 47,
+    "ke": 17,
+    "dari": 35,
+    "soal": "Sebuah penyedia pelatihan menjual tiga jenis paket dengan potongan harga seperti pada tabel berikut.\n\nJenis Paket\tHarga Normal\tJumlah Terjual\tPotongan Harga\nBasic\tRp45.000\t40\t0%\nPlus\tRp70.000\t30\t10%\nPro\tRp95.000\t20\t20%\n\nBerapakah total pendapatan dari ketiga paket tersebut?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Rp5.170.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Rp5.800.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Rp5.210.000",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Rp5.330.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Rp5.250.000",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pendapatan Basic Rp1.800.000, Plus Rp1.890.000 setelah diskon, dan Pro Rp1.520.000 setelah diskon. Totalnya Rp5.210.000."
+  },
+  {
+    "nomor": 48,
+    "ke": 18,
+    "dari": 35,
+    "soal": "Sebuah konser menjual tiket Reguler seharga Rp120.000 dan tiket VIP seharga Rp300.000. Apakah total pendapatan penjualan tiket lebih dari Rp9.000.000?\n\nPernyataan:\n(1) Jumlah seluruh tiket yang terjual adalah 50 lembar.\n(2) Tiket VIP yang terjual paling sedikit 15 lembar.\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kedua pernyataan bersama-sama tidak cukup.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Jumlah total 50 dan VIP minimal 15 belum menentukan apakah VIP lebih dari 16⅔; total pendapatan bisa di bawah atau di atas Rp9 juta."
+  },
+  {
+    "nomor": 49,
+    "ke": 19,
+    "dari": 35,
+    "soal": "Sebuah bidang berbentuk persegi panjang. Apakah luas bidang tersebut lebih dari 90 cm2?\n\nPernyataan:\n(1) Keliling bidang tersebut adalah 40 cm.\n(2) Selisih panjang dan lebarnya adalah 4 cm.\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kedua pernyataan bersama-sama tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Keliling 40 memberi p+l=20, sedangkan selisih 4 memberi p−l=4. Bersama-sama diperoleh sisi 12 dan 8, luas 96 cm²; masing-masing info sendiri belum cukup."
+  },
+  {
+    "nomor": 50,
+    "ke": 20,
+    "dari": 35,
+    "soal": "Perhatikan data perjalanan lima truk berikut.\n\nKendaraan\tWaktu Tempuh\tKecepatan Rata-rata\nTruk P\t150 menit\t64 km/jam\nTruk Q\t135 menit\t72 km/jam\nTruk R\t1 jam 45 menit\t90 km/jam\nTruk S\t160 menit\t60 km/jam\nTruk T\t2 jam\t79 km/jam\n\nTruk manakah yang menempuh jarak paling jauh?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Truk P",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Truk Q",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Truk R",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Truk P dan Truk S",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Truk T",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Ubah waktu menjadi jam lalu hitung jarak: P=160 km, Q=162 km, R=157,5 km, S=160 km, T=158 km. Truk Q paling jauh."
+  },
+  {
+    "nomor": 51,
+    "ke": 21,
+    "dari": 35,
+    "soal": "Sebuah laboratorium mencampur tiga batch larutan dengan komposisi berikut ke dalam satu wadah.\n\nBatch\tVolume Larutan\tKadar Konsentrat\nA\t600 ml\t10%\nB\t900 ml\t20%\nC\t500 ml\t16%\n\nBerapakah kadar konsentrat larutan hasil pencampuran?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "15%",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "15,5%",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "16,5%",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "16%",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "17%",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Konsentrat total = 600×10% + 900×20% + 500×16% = 320 ml dari 2.000 ml, sehingga kadarnya 16%."
+  },
+  {
+    "nomor": 52,
+    "ke": 22,
+    "dari": 35,
+    "soal": "Perhatikan pola bilangan berikut.\n\nUrutan ke-\tNilai\n3\t20\n4\t29\n5\t40\n6\t53\n\nBerapakah nilai pada urutan ke-10?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "119",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "125",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "121",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "128",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "131",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Selisih bertambah dengan bilangan ganjil berurutan: +9, +11, +13, +15, +17, +19, +21. Nilai urutan ke-10 adalah 125."
+  },
+  {
+    "nomor": 53,
+    "ke": 23,
+    "dari": 35,
+    "soal": "Perhatikan tabel pola bilangan berikut.\n\nSuku ke-\tNilai\n1\t3\n2\t7\n3\t15\n4\t31\n\nBerapakah selisih suku ke-7 dan suku ke-5?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "192",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "160",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "128",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "224",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "256",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pola tiap suku adalah dikali 2 lalu tambah 1: 3, 7, 15, 31, 63, 127, 255. Selisih suku ke-7 dan ke-5 adalah 192."
+  },
+  {
+    "nomor": 54,
+    "ke": 24,
+    "dari": 35,
+    "soal": "Cermati pola hubungan tiga bilangan dalam tabel berikut.\n\nBilangan pertama\tBilangan kedua\tHasil\n2\t3\t13\n3\t4\t25\n4\t5\t41\n5\t6\t?\n\nBilangan yang tepat untuk mengganti tanda tanya adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "55",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "59",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "61",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "63",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "65",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hasil merupakan jumlah kuadrat dua bilangan: 2²+3²=13, 3²+4²=25, dan seterusnya. Maka 5²+6²=61."
+  },
+  {
+    "nomor": 55,
+    "ke": 25,
+    "dari": 35,
+    "soal": "Enam peserta—Putra, Qori, Rani, Sinta, Tomi, dan Umar—melakukan presentasi satu per satu pada urutan 1 sampai 6 dengan ketentuan berikut:\n\n• Sinta tampil sebelum Putra.\n• Putra tampil sebelum Qori.\n• Rani tampil tepat setelah Qori.\n• Umar tampil pada urutan ke-3.\n• Tomi tidak tampil pada urutan pertama.\n\nPernyataan manakah yang pasti benar?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Putra tampil pada urutan ke-2.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Tomi tampil pada urutan terakhir.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Sinta tampil pada urutan pertama.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Qori tampil pada urutan ke-5.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Rani tampil pada urutan ke-6.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Sinta harus sebelum Putra, Putra sebelum Qori, dan Rani tepat sesudah Qori. Karena Umar sudah di urutan ketiga, Sinta harus mulai di urutan pertama agar semua ketentuan terpenuhi."
+  },
+  {
+    "nomor": 56,
+    "ke": 26,
+    "dari": 35,
+    "soal": "Enam berkas—A, B, C, D, E, dan F—diverifikasi satu per satu dengan ketentuan: berkas B diverifikasi sebelum D, berkas D sebelum F, berkas C diverifikasi tepat sebelum D, dan berkas A diverifikasi setelah B tetapi sebelum E.\n\nKelompok berkas manakah yang pasti diverifikasi sebelum berkas F?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "B dan D saja.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B, C, dan D.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "A, B, C, dan D.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "C dan D saja.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Semua berkas selain F.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "B harus sebelum D, D sebelum F, dan C tepat sebelum D; karena itu B, C, dan D pasti muncul sebelum F."
+  },
+  {
+    "nomor": 57,
+    "ke": 27,
+    "dari": 35,
+    "soal": "Sebuah paket data dikirim dari Server S menuju Server Z melalui jaringan berikut:\n\n• Dari S, paket dapat menuju A, B, atau C.\n• Dari A, paket dapat menuju D atau E.\n• Dari B, paket hanya dapat menuju D.\n• Dari C, paket dapat menuju E atau F.\n• Dari D, paket dapat menuju G atau langsung ke Z.\n• Dari E, paket hanya dapat menuju G.\n• Dari F dan G, paket langsung menuju Z.\n\nBerapa banyak rute berbeda dari S ke Z yang wajib melewati Server G?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "3 rute",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "4 rute",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "5 rute",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "6 rute",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "7 rute",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Rute yang melewati G adalah S-A-D-G-Z, S-A-E-G-Z, S-B-D-G-Z, dan S-C-E-G-Z, total empat rute."
+  },
+  {
+    "nomor": 58,
+    "ke": 28,
+    "dari": 35,
+    "soal": "Tabel berikut memuat nilai lima peserta pada dua tahap simulasi.\n\nPeserta\tTahap I\tTahap II\nKiran\t60\t75\nLesti\t72\t88\nNanda\t50\t64\nOki\t80\t96\nPrita\t64\t79\n\nPeserta manakah yang mengalami persentase peningkatan nilai paling tinggi?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Nanda",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Lesti",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kiran",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Oki",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Prita",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Persentase peningkatan: Kiran 25%, Lesti sekitar 22,2%, Nanda 28%, Oki 20%, Prita sekitar 23,4%. Nanda tertinggi."
+  },
+  {
+    "nomor": 59,
+    "ke": 29,
+    "dari": 35,
+    "soal": "Gambar Yang Berbeda Adalah",
+    "gambarSoal": [
+      "img/2027-tiu-59-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar 1",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar 2",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar 3",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Gambar 4",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Gambar 5",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Gambar 3 menjadi pengecualian karena susunan dan arah kelompok bentuknya tidak mengikuti konfigurasi yang sama dengan gambar lainnya."
+  },
+  {
+    "nomor": 60,
+    "ke": 30,
+    "dari": 35,
+    "soal": "Gambar Yang Berbeda Adalah",
+    "gambarSoal": [
+      "img/2027-tiu-60-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar 1",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar 2",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar 3",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar 4",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Gambar 5",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Gambar 4 menjadi pengecualian; konfigurasi posisi dan arah bentuknya berbeda dari pola bersama pada gambar lainnya."
+  },
+  {
+    "nomor": 61,
+    "ke": 31,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2027-tiu-61-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Gambar E",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Bentuk dan warnanya berputar berulang. Opsi E menjaga urutan posisi tiap bentuk dan siklus warna pada tahap yang hilang."
+  },
+  {
+    "nomor": 62,
+    "ke": 32,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2027-tiu-62-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar D",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Gambar E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Opsi D menerapkan pemetaan posisi dan perubahan isian/bentuk yang sama seperti pasangan gambar di sebelah kiri."
+  },
+  {
+    "nomor": 63,
+    "ke": 33,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2027-tiu-63-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar D",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Gambar E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pada kotak tengah, jumlah bintang mengikuti 1, 2, 3 per baris; opsi D juga mempertahankan pola bentuk dan isian pada matriks."
+  },
+  {
+    "nomor": 64,
+    "ke": 34,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2027-tiu-64-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar A",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Gambar B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Gambar C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Gambar E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kotak kanan pada tiap baris menggabungkan simbol dari dua kotak sebelumnya. Opsi A memuat keempat simbol pada baris terakhir."
+  },
+  {
+    "nomor": 65,
+    "ke": 35,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2027-tiu-65-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Gambar A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Gambar B",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Gambar C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gambar D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Gambar E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jumlah bentuk pada kolom/baris terakhir harus empat untuk baris tengah, di antara tiga pada baris atas dan lima pada baris bawah. Opsi D memiliki empat bentuk."
+  }
+]

@@ -1,0 +1,1416 @@
+[
+  {
+    "nomor": 31,
+    "ke": 1,
+    "dari": 35,
+    "soal": "Limbah : Industri =...:...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Lampu: Cahaya",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Bau: Sampah",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Olahraga: Bugar",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Sampah : Bau",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Belajar: Pintar",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hubungannya adalah bahan atau sumber yang menghasilkan sesuatu: industri menghasilkan limbah, sedangkan sampah menimbulkan bau."
+  },
+  {
+    "nomor": 32,
+    "ke": 2,
+    "dari": 35,
+    "soal": "Roro Jongrang : Yogyakarta=",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Sunda: Sangkuriang",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "India: Ganga",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Oedipus: Yunani",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Tensing: Tibet",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "India: Mahabarata",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Roro Jonggrang adalah tokoh legenda yang dikaitkan dengan Yogyakarta; Oedipus adalah tokoh mitologi yang dikaitkan dengan Yunani."
+  },
+  {
+    "nomor": 33,
+    "ke": 3,
+    "dari": 35,
+    "soal": "Wortel: Orange=Kesumba:..",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kuning",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Merah",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Jingga",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Hitam",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Ungu",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Wortel diasosiasikan dengan warna oranye, sedangkan kesumba menghasilkan warna merah."
+  },
+  {
+    "nomor": 34,
+    "ke": 4,
+    "dari": 35,
+    "soal": "Suatu perguruan silat memberikan enam program latihan yang dapat ditempuh oleh para murid untuk memberikan hasil yang optimal dalam latihan yakni P,Q,R,S,T dan V masing-masing program latihan yang merupakan kelanjutan dari program lainnya walaupun tidak semua. Untuk itu, diaturlah ketentuan pengambilan program pelatihan sebagai berikut: S harus ditempuh tepat setelah murid menempuh program Q T boleh ditempuh sebelum P, tetapi tidak boleh sebelum R Program Latihan V harus diambil pada urutan kedua dari seluruh program\nUrutan pengambilan program latihan dari awal adalah..",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "P,Q,R,S,T,V",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "R,T,Q,V,S,P",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "R,V,P,Q,S,T",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "P,V,S,Q,T,R",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Q,V,S,T,R,P",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Urutan R, V, P, Q, S, T memenuhi semua aturan: V di urutan kedua, R sebelum T, dan S tepat setelah Q."
+  },
+  {
+    "nomor": 35,
+    "ke": 5,
+    "dari": 35,
+    "soal": "Suatu perguruan silat memberikan enam program latihan yang dapat ditempuh oleh para murid untuk memberikan hasil yang optimal dalam latihan yakni P,Q,R,S,T dan V masing-masing program latihan yang merupakan kelanjutan dari program lainnya walaupun tidak semua. Untuk itu, diaturlah ketentuan pengambilan program pelatihan sebagai berikut: S harus ditempuh tepat setelah murid menempuh program Q T boleh ditempuh sebelum P, tetapi tidak boleh sebelum R Program Latihan V harus diambil pada urutan kedua dari seluruh program. Bila T ditempuh di urutan kelima maka...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "R ada di urutan keenam",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "S ada diurutan kedua",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "P ada di urutan keempat",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "P ada di urutan keenam",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Q ada diurutan pertama",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jika T berada di urutan kelima, R harus lebih dahulu dan V tetap di urutan kedua; susunan yang memenuhi aturan menempatkan P di urutan keenam."
+  },
+  {
+    "nomor": 36,
+    "ke": 6,
+    "dari": 35,
+    "soal": "Semua pegawai baru memiliki mobil pribadi. Sebagian pegawai baru memakai kemeja hitam.",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Ada pegawai baru memakai kemeja hitam yang memiliki mobil pribadi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Semua yang memakai kemeja hitam tidak mempunyai mobil .",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Ada pegawai baru memakai kemeja hitam yang tidak memiliki mobil pribadi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Semua pegawai baru yang memakai kemeja hitam pasti memiliki mobil pribadi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Semua pegawai baru memakai kemeja hitam.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kelompok pegawai baru yang memakai kemeja hitam tetap termasuk pegawai baru; karena semua pegawai baru memiliki mobil, mereka juga memiliki mobil."
+  },
+  {
+    "nomor": 37,
+    "ke": 7,
+    "dari": 35,
+    "soal": "Jika 42=16, maka 30=1. Jika 30=1, maka 4·2=8. Kesimpulan yang tepat adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Jika 4·2≥8, maka 42<16",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Jika 42>16, maka 4·2>12",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Jika 42<16, maka 4·2>12",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Jika 42=16, maka 4·2=8",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Semua jawaban salah",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dari p → q dan q → r, aturan silogisme menghasilkan p → r: jika 4² = 16, maka 4 × 2 = 8."
+  },
+  {
+    "nomor": 38,
+    "ke": 8,
+    "dari": 35,
+    "soal": "Jika bilangan X tidak habis dibagi dua, maka bilangan X adalah bilangan ganjil.\n\nBilangan X bukan ganjil\n\nKesimpulan yang tepat adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Bilangan X tidak habis dibagi dua",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Bilangan X adalah bilangan habis dibagi satu",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Bilangan X adalah bilangan ganjil",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Bilangan X habis dibagi dua",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Bilangan X adalah bilangan prima",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Ini modus tollens: jika tidak habis dibagi dua maka ganjil; karena X bukan ganjil, X harus habis dibagi dua."
+  },
+  {
+    "nomor": 39,
+    "ke": 9,
+    "dari": 35,
+    "soal": "Diberikan premis sebagai berikut :\n1 : Jika Berat Badan Anita naik lima kilogram, maka Anita mengalami Kegemukan\n2 : Jika Anita mengalami Kegemukan, maka tubuh Anita tidak sehat\nIngkaran dari kesimpulan di atas adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Berat Badan Anita tidak naik lima kilogram.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Jika berat badan Anita naik lima kilogram, maka tubuh Anita tidak sehat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Berat Badan Anita naik lima kilogram atau tubuh Anita sehat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Jika tubuh Anita tidak sehat, maka berat badan Anita naik lima kilogram.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Berat Badan Anita naik lima kilogram dan tubuh Anita sehat.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Kesimpulannya berat Anita naik lima kilogram → tubuhnya tidak sehat. Ingkaran implikasi p → q adalah p dan bukan q: berat naik dan tubuh sehat."
+  },
+  {
+    "nomor": 40,
+    "ke": 10,
+    "dari": 35,
+    "soal": "A, A, B, C, E, H, M, …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "V",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "W",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "U",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Z",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "N",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Posisi huruf membentuk bilangan Fibonacci: 1, 1, 2, 3, 5, 8, 13; berikutnya 21, yaitu U."
+  },
+  {
+    "nomor": 41,
+    "ke": 11,
+    "dari": 35,
+    "soal": "2, 3, 4, 6, 8, 12, 16, 24, 32, ..., 64, 96, ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "44,127",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "44,128",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "47,128",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "48,128",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "48,129",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pisahkan dua deret selang-seling: 2, 4, 8, 16, 32, 64 dan 3, 6, 12, 24, 48, 96; masing-masing dikali dua."
+  },
+  {
+    "nomor": 42,
+    "ke": 12,
+    "dari": 35,
+    "soal": "1, 26, 51, 76, x, y . Maka nilai x+y adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "327",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "127",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "227",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "229",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "330",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Deret bertambah 25 setiap langkah. Jadi x = 101 dan y = 126, sehingga x + y = 227."
+  },
+  {
+    "nomor": 43,
+    "ke": 13,
+    "dari": 35,
+    "soal": "32, 243, 64, 729, 128, 2187, 256, n. Maka nilai dari \nn\n\n\n3\n adalah",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "3188",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "2188",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "3187",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "2187",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "2087",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dua deret berselang-seling: 32, 64, 128, 256 (dikali 2) dan 243, 729, 2187, n (dikali 3). Maka n = 6561 dan n/3 = 2187."
+  },
+  {
+    "nomor": 44,
+    "ke": 14,
+    "dari": 35,
+    "soal": "170,105, 65, 40, 25, ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "10",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "20",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "15",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "5",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "25",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Setiap angka merupakan selisih dua angka sebelumnya: 170−105=65, 105−65=40, 65−40=25, lalu 40−25=15."
+  },
+  {
+    "nomor": 45,
+    "ke": 15,
+    "dari": 35,
+    "soal": "1\n\n\n(4(12)-1)\n+\n1\n\n\n(4(22)-1)\n+\n1\n\n\n(4(32)-1)\n+\n1\n\n\n(4(42)-1)\n=...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1\n\n\n2",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "4\n\n\n9",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "6\n\n\n11",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "8\n\n\n3",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Penyebutnya menjadi 3, 15, 35, dan 63; jumlah 1/3 + 1/15 + 1/35 + 1/63 disederhanakan menjadi 4/9."
+  },
+  {
+    "nomor": 46,
+    "ke": 16,
+    "dari": 35,
+    "soal": "Jika 5*4=10 dan 6*2=6, maka nilai dari (2*4)*10=",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "8",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "12",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "16",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "18",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "20",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Operasi khususnya adalah setengah dari hasil kali: 5×4/2=10 dan 6×2/2=6. Maka (2*4)=4, lalu 4*10=20."
+  },
+  {
+    "nomor": 47,
+    "ke": 17,
+    "dari": 35,
+    "soal": "Lala dapat mengisi kolam ikan dalam waktu 30 menit. Lulu dapat melakukan hal yang sama dalam waktu 45 menit. Sedangkan Lili baru bisa menyelesaikan kegiatan serupa dalam waktu dua kali lama waktu Blok A selesai. Jika mereka bertiga bekerja sama mengisi kolam tersebut, maka kolam akan penuh dalam waktu.. menit",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "12",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "15",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "17",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "21",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "23",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Perlu ditinjau ulang: soal menyebut “dua kali lama waktu Blok A” tanpa menjelaskan Blok A, sehingga laju Lili dan kunci 15 tidak dapat dipastikan dari teks ini."
+  },
+  {
+    "nomor": 48,
+    "ke": 18,
+    "dari": 35,
+    "soal": "Sebuah keluarga besar terdiri dari 10 orang akan mengadakan pertemuan dan duduk mengelilingi sebuah meja. Banyak cara warga tersebut dapat duduk diatur pada sekeliling meja tersebut ada... cara",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "20",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "100",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "3628",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "36880",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "362880",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Susunan melingkar menganggap rotasi seluruh meja sebagai susunan yang sama, jadi banyaknya cara adalah (10−1)! = 9! = 362880."
+  },
+  {
+    "nomor": 49,
+    "ke": 19,
+    "dari": 35,
+    "soal": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 20 Km/Jam dan kembali dengan kecepatan rata-rata 80 km/jam. Jika jarak dari kota P ke kota Q adalah 160 km , berapa kecepatan rata-rata untuk seluruh perjalanan ... km/jam",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "40",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "38",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "32",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "30",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "24",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jarak pergi-pulang sama, sehingga kecepatan rata-rata = total jarak/total waktu = 320/(160/20 + 160/80) = 32 km/jam."
+  },
+  {
+    "nomor": 50,
+    "ke": 20,
+    "dari": 35,
+    "soal": "Berapa hasil dari (0,4 x 1/2) + 0,75 + 20% ?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1,05",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1,10",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "1,15",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "1,20",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "1,25",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hitung tiap bagian: 0,4×1/2=0,2 dan 20%=0,2; jadi 0,2+0,75+0,2=1,15."
+  },
+  {
+    "nomor": 51,
+    "ke": 21,
+    "dari": 35,
+    "soal": "7\n1\n\n\n5\n dari \n5\n\n\n6\n = \n4\n\n\n7\n dari ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "11\n\n\n2",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "21\n\n\n4",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "11\n\n\n4",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "21\n\n\n2",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "21\n\n\n11",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "7 1/5 dari 5/6 bernilai 6. Jika 4/7 dari suatu bilangan = 6, bilangan itu 6×7/4 = 21/2."
+  },
+  {
+    "nomor": 52,
+    "ke": 22,
+    "dari": 35,
+    "soal": "Dua tahun yang lalu selisih umur Rina dan adiknya adalah 6 tahun. Jika perbandingan umur Rina dan adiknya 4 tahun yang akan datang adalah 6 banding 5, berapakah selisih umur mereka...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "8",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "7",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "6",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "5",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "4",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Selisih umur tidak berubah seiring waktu. Selisih dua tahun lalu tetap 6 tahun empat tahun kemudian."
+  },
+  {
+    "nomor": 53,
+    "ke": 23,
+    "dari": 35,
+    "soal": "Jika \na\n\n\n8a\n+\n3c\n\n\n12a\n=15 dan \nd\n\n\n3b\n+\n4c\n\n\n6a\n=3, maka 3\na\n\n\nd\n=...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "3\n\n\n40",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "40\n\n\n3",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "40",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "80\n\n\n3",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "80\n\n\n9",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Perlu ditinjau ulang dari sumber: susunan pembilang dan penyebut pada teks hasil scrape tidak jelas, jadi hubungan aljabarnya belum dapat dipastikan."
+  },
+  {
+    "nomor": 54,
+    "ke": 24,
+    "dari": 35,
+    "soal": "Berapa nilai rata rata barisan aritmatika kelipatan lima mulai dari 20 sampai 60...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "54",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "50",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "48",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "45",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "40",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Barisan kelipatan lima dari 20 sampai 60 adalah aritmetika; rata-ratanya sama dengan rata-rata suku pertama dan terakhir: (20+60)/2 = 40."
+  },
+  {
+    "nomor": 55,
+    "ke": 25,
+    "dari": 35,
+    "soal": "Santi menyalakan lampu dan kipas angin di ruang tamu.\nHubungan ini sama dengan…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Wawan mematikan televisi dan AC di kamar tidur.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Rina membeli lampu dan kipas angin di toko elektronik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Ayah memasang lemari dan sofa di ruang keluarga.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Budi menyalakan oven dan kompor di dapur.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Dita mengamati tanaman dan bunga di kebun belakang.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Keduanya menyatakan tindakan menyalakan dua peralatan di satu ruangan; opsi D mempertahankan hubungan tindakan dan konteksnya."
+  },
+  {
+    "nomor": 56,
+    "ke": 26,
+    "dari": 35,
+    "soal": "Lima orang pekerja dapat menyelesaikan pembangunan sebuah pagar dalam waktu 12 hari. Jika pekerjanya ditambah menjadi 8 orang, dalam berapa hari pagar itu bisa diselesaikan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "6 hari",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "7,5 hari",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "8 hari",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "9 hari",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "10 hari",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jumlah pekerjaan tetap, maka pekerja×hari tetap: 5×12 = 8×t, sehingga t = 7,5 hari."
+  },
+  {
+    "nomor": 57,
+    "ke": 27,
+    "dari": 35,
+    "soal": "6, 9, 18, 21, 42, 45, ...., ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "90 dan 93",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "84 dan 90",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "24 dan 36",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "16 dan 22",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "72 dan 86",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pola bergantian +3 dan ×2: 45×2=90, lalu 90+3=93."
+  },
+  {
+    "nomor": 58,
+    "ke": 28,
+    "dari": 35,
+    "soal": "Doni membeli sebuah sepeda motor bekas seharga Rp 12.000.000. Ia menjual kembali sepeda motor tersebut dan memperoleh keuntungan sebesar 30%. Berapakah harga jual sepeda motor itu?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Rp 15.000.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Rp 15.300.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Rp 15.600.000",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Rp 15.900.000",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Rp 16.000.000",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Harga jual = harga beli + 30% keuntungan = Rp12.000.000×1,3 = Rp15.600.000."
+  },
+  {
+    "nomor": 59,
+    "ke": 29,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-59-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Opsi D menerapkan transformasi bentuk, posisi, dan isian yang sama seperti perubahan pada pasangan gambar contoh."
+  },
+  {
+    "nomor": 60,
+    "ke": 30,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-60-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Opsi E paling sesuai karena mempertahankan pola perubahan posisi dan isian bentuk yang ditunjukkan oleh pasangan contoh."
+  },
+  {
+    "nomor": 61,
+    "ke": 31,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-61-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Dengan menerapkan perubahan bentuk dan posisi dari pasangan contoh pada susunan berikutnya, opsi E menjadi pasangan yang konsisten."
+  },
+  {
+    "nomor": 62,
+    "ke": 32,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-62-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Opsi C melanjutkan aturan perubahan bentuk, posisi, dan warna yang tampak pada pasangan gambar."
+  },
+  {
+    "nomor": 63,
+    "ke": 33,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-63-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Opsi D memenuhi pola visual pada gambar contoh dengan menempatkan kombinasi bentuk dan isian yang sesuai."
+  },
+  {
+    "nomor": 64,
+    "ke": 34,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-64-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Opsi E melengkapi matriks dengan meneruskan perubahan simbol pada baris dan kolom yang terlihat."
+  },
+  {
+    "nomor": 65,
+    "ke": 35,
+    "dari": 35,
+    "soal": "",
+    "gambarSoal": [
+      "img/2026-tiu-65-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "A",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "B",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "C",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "D",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "E",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Opsi B memenuhi pola jumlah dan posisi kotak serta lingkaran pada baris dan kolom matriks."
+  }
+]

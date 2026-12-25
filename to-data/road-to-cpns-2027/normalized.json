@@ -1,0 +1,4537 @@
+{
+  "slug": "road-to-cpns-2027",
+  "title": "Road to CPNS 2027",
+  "durationMinutes": 100,
+  "counts": {
+    "TWK": 30,
+    "TIU": 35,
+    "TKP": 45,
+    "total": 110
+  },
+  "questions": [
+    {
+      "number": 1,
+      "subtest": "TWK",
+      "orderInSubtest": 1,
+      "text": "Sebuah pemerintah daerah memperluas pembayaran nontunai di pasar tradisional. Penyedia asing menawarkan sistem lengkap berbiaya rendah, sedangkan pengembang lokal memiliki aplikasi yang belum teruji luas tetapi bersedia membuka kode sumbernya. Pemerintah daerah harus menjaga kelancaran transaksi pedagang sekaligus memperkuat kemampuan teknologi keuangan dalam negeri. Langkah yang paling mencerminkan nasionalisme adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjalankan uji coba bertahap di beberapa pasar dengan standar interoperabilitas nasional, sistem cadangan, dan pendampingan pengembang lokal.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Menetapkan penyedia berbiaya layanan terendah sebagai mitra utama agar pedagang segera menikmati efisiensi transaksi nontunai di seluruh pasar.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Menghimpun masukan pedagang dan pembeli tentang aplikasi yang paling disukai sebelum menentukan sistem pembayaran yang diterapkan di pasar.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Mengampanyekan penggunaan produk keuangan buatan dalam negeri melalui promosi dan penghargaan bagi pedagang yang bersedia beralih.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyelenggarakan pelatihan literasi keuangan digital bagi pedagang agar terbiasa memakai berbagai aplikasi pembayaran yang tersedia di pasar.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Uji coba bertahap menyeimbangkan kelancaran layanan dengan pengembangan kemampuan lokal; interoperabilitas dan sistem cadangan mengurangi risiko layanan."
+    },
+    {
+      "number": 2,
+      "subtest": "TWK",
+      "orderInSubtest": 2,
+      "text": "Sebuah kabupaten pesisir selama ini menjual rumput laut kering ke luar daerah dengan harga rendah. Pemerintah daerah menimbang dua pilihan: membangun pabrik pengolah karagenan berskala besar yang cepat menyerap panen tetapi bergantung pada mesin impor, atau membangun unit pengolahan bertahap yang melibatkan kelompok pembudidaya dan politeknik perikanan. Langkah yang paling kuat untuk memperkokoh kemandirian ekonomi nasional jangka panjang adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memberi subsidi bibit dan sarana budi daya agar produksi bahan baku meningkat dan pendapatan keluarga pembudidaya segera membaik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menggelar pameran produk olahan laut di tingkat provinsi agar merek rumput laut daerah dikenal pembeli dan calon investor.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Membangun pabrik berkapasitas besar lebih dahulu agar serapan panen segera meningkat dan harga di tingkat pembudidaya menjadi stabil.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Membangun unit pengolahan bertahap dengan alih keterampilan, pemasok lokal, dan kemitraan pemasaran agar nilai tambah menetap di daerah.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Menjalin kontrak jangka panjang dengan pembeli luar negeri agar kepastian harga dan volume penjualan rumput laut terjaga beberapa tahun.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Pengolahan bertahap dengan alih keterampilan dan pemasok lokal menambah nilai rumput laut sekaligus membangun kemandirian produksi jangka panjang."
+    },
+    {
+      "number": 3,
+      "subtest": "TWK",
+      "orderInSubtest": 3,
+      "text": "Panitia pekan seni nasional menerima usulan agar pembukaan acara menampilkan satu tarian daerah yang paling dikenal luas. Perwakilan beberapa daerah kecil meminta kesempatan yang sama, dan warganet ramai memperdebatkan daerah mana yang paling pantas tampil. Sikap panitia yang paling mencerminkan Bhinneka Tunggal Ika adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyusun pertunjukan kolaboratif yang merangkai ragam seni daerah dalam satu cerita persatuan dengan kurasi yang diumumkan terbuka.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengundang tokoh budaya untuk menjelaskan makna tarian terpilih dalam sesi diskusi agar perdebatan publik mereda dan saling memahami.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Menampilkan tarian yang paling dikenal luas karena daya tariknya dapat meningkatkan jumlah penonton dan mengangkat citra budaya Indonesia.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Memberi giliran tampil bergantian setiap hari pekan seni menurut urutan undian agar seluruh daerah memperoleh kesempatan yang setara.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyediakan ruang pameran khusus bagi daerah kecil di luar panggung utama supaya karya mereka tetap dapat dinikmati pengunjung.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Kolaborasi seni memberi ruang bagi daerah yang beragam dalam satu pertunjukan dan mengutamakan persatuan, bukan persaingan popularitas."
+    },
+    {
+      "number": 4,
+      "subtest": "TWK",
+      "orderInSubtest": 4,
+      "text": "Sebuah desa menyusun prioritas pembangunan melalui musyawarah. Peserta yang hadir didominasi tokoh masyarakat dan laki-laki, sementara penyandang disabilitas dan perempuan kepala keluarga jarang bersuara padahal paling bergantung pada layanan dasar. Langkah yang paling mencerminkan sila keempat Pancasila adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menetapkan prioritas berdasarkan usulan yang paling banyak didukung peserta agar keputusan mencerminkan suara mayoritas yang hadir.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Memfasilitasi forum khusus agar kelompok rentan bersuara, lalu memadukan usulannya melalui permusyawaratan dengan hikmat kebijaksanaan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Meminta kepala desa mengambil keputusan akhir berdasarkan pengalamannya agar proses perencanaan berjalan cepat dan terarah.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Membagikan angket tertulis kepada seluruh keluarga setelah rapat agar usulan warga tercatat sebagai bahan laporan perencanaan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyisihkan sebagian anggaran khusus bagi kelompok rentan agar kebutuhan mereka segera terpenuhi pada tahun berjalan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Forum khusus memastikan kelompok yang jarang terdengar ikut menyampaikan kebutuhan, lalu keputusan tetap dipadukan lewat musyawarah."
+    },
+    {
+      "number": 5,
+      "subtest": "TWK",
+      "orderInSubtest": 5,
+      "text": "Di sebuah kelurahan, sejumlah remaja dan orang tua terjerat pinjaman daring ilegal setelah tergiur tawaran proses cepat melalui pesan berantai. Aparat telah menutup beberapa aplikasi, tetapi tawaran baru terus bermunculan. Program berbasis masyarakat yang paling kuat untuk menjaga ketahanan karakter bangsa adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menggelar ceramah rutin tokoh agama dan tokoh masyarakat tentang bahaya utang konsumtif bagi masa depan keluarga dan lingkungan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menyediakan akses pinjaman koperasi berbunga ringan bagi warga yang membutuhkan dana mendesak agar beralih dari pinjaman daring.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Membentuk kelompok warga pendamping yang memadukan literasi keuangan, kanal pengaduan, dan penguatan nilai tanggung jawab di keluarga.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mengadakan lomba kreatif remaja bertema bijak mengelola uang untuk menumbuhkan kesadaran pelajar terhadap tawaran pinjaman instan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyebarkan poster dan pesan peringatan tentang ciri aplikasi pinjaman ilegal di sekolah, pos ronda, dan grup percakapan warga setempat.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Literasi keuangan, kanal pengaduan, dan tanggung jawab keluarga menangani risiko pinjaman ilegal dari sisi pengetahuan dan dukungan sosial."
+    },
+    {
+      "number": 6,
+      "subtest": "TWK",
+      "orderInSubtest": 6,
+      "text": "Sebuah desa sering kekurangan stok bahan pokok pada musim paceklik karena hasil panen dijual seluruhnya kepada tengkulak. Warga memiliki lahan pekarangan, kelompok wanita tani, dan gudang balai desa yang jarang dipakai. Pendekatan yang paling tepat agar ketahanan pangan desa terjaga secara berkelanjutan adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengajak warga menanam sayuran di pekarangan masing-masing agar kebutuhan gizi keluarga lebih mudah dipenuhi dari kebun sendiri.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menjalin kerja sama dengan pedagang besar agar hasil panen dibeli pada harga yang disepakati sebelum musim tanam dimulai.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Meminta pemerintah kabupaten mengirim bantuan beras secara berkala pada musim paceklik agar kebutuhan pokok warga tercukupi.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Mengaktifkan lumbung pangan desa yang dikelola bersama, dengan simpanan panen, pemanfaatan pekarangan, dan aturan pinjam-kembali yang disepakati.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Mengadakan pelatihan pengolahan pangan lokal bagi kelompok wanita tani agar nilai jual hasil kebun meningkat dan pendapatan bertambah.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Lumbung pangan, pekarangan, dan aturan simpan-pinjam yang disepakati membantu warga menjaga stok saat paceklik secara berkelanjutan."
+    },
+    {
+      "number": 7,
+      "subtest": "TWK",
+      "orderInSubtest": 7,
+      "text": "Anda anggota tim pengadaan sebuah dinas. Atasan meminta pekerjaan renovasi gedung bernilai besar dipecah menjadi beberapa paket kecil agar dapat ditunjuk langsung dengan alasan waktu mendesak. Pekerjaan memang perlu segera selesai dan rekanan yang diusulkan dikenal berkualitas. Sikap yang paling mencerminkan integritas adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengusulkan agar kualitas rekanan dinilai melalui riwayat pekerjaan sebelumnya sehingga hasil renovasi dapat dipertanggungjawabkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menyampaikan keberatan secara tertulis dan mengusulkan percepatan melalui mekanisme yang sah dan terdokumentasi sesuai ketentuan pengadaan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Melaksanakan arahan atasan sambil mencatat alasan teknis pemecahan paket agar proses tetap berjalan sesuai tenggat waktu yang ditetapkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Meminta rekanan menyiapkan penawaran lengkap lebih awal agar seluruh paket dapat diselesaikan dalam batas waktu yang telah ditentukan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Berdiskusi dengan rekan satu tim untuk memperoleh kesepakatan bersama sebelum memutuskan sikap terhadap arahan atasan tersebut.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Keberatan tertulis menjaga jejak akuntabilitas; percepatan harus memakai mekanisme pengadaan yang sah, bukan pemecahan paket untuk menghindari aturan."
+    },
+    {
+      "number": 8,
+      "subtest": "TWK",
+      "orderInSubtest": 8,
+      "text": "Sebagai kepala unit layanan perizinan, Anda menerima laporan bahwa petugas loket kerap menerima uang terima kasih dari pemohon yang ingin berkasnya cepat diproses. Petugas menyebutnya pemberian sukarela dan pemohon merasa terbantu. Unit Anda sedang menuju predikat zona integritas. Tindakan pimpinan yang paling tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membenahi alur layanan dengan standar waktu yang diumumkan, kanal pengaduan, dan sanksi bertahap, disertai pembinaan petugas.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengumpulkan seluruh petugas untuk memberi arahan agar menolak setiap pemberian dari pemohon dalam bentuk apa pun juga.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Memasang pengumuman di ruang tunggu bahwa layanan bebas biaya tambahan dan pemohon dapat melapor jika diminta imbalan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Merotasi petugas loket secara berkala agar hubungan akrab antara petugas dan pemohon tertentu sulit terbentuk dalam jangka lama.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan temuan kepada inspektorat dan menyerahkan penanganan sepenuhnya kepada pengawas internal instansi yang berwenang.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Standar waktu, pengaduan, dan sanksi menutup celah pungli sekaligus memberi pengawasan dan pembinaan yang bisa dijalankan."
+    },
+    {
+      "number": 9,
+      "subtest": "TWK",
+      "orderInSubtest": 9,
+      "text": "Seorang pejabat pengelola program menerima kiriman bingkisan bernilai tinggi dari mitra kerja menjelang hari raya. Kiriman datang tanpa permintaan, dan mitra menyatakan itu semata-mata ungkapan terima kasih atas kerja sama yang berjalan baik. Langkah yang paling menunjukkan akuntabilitas adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membagikan isi bingkisan kepada seluruh pegawai unit agar manfaatnya dirasakan bersama oleh rekan sekantor.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Mencatat penerimaan dalam buku harian kerja dan menyampaikannya kepada atasan secara lisan pada rapat pimpinan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Menyimpan bingkisan di kantor sambil menilai apakah pemberian itu memengaruhi keputusan terkait mitra tersebut.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Mengembalikan bingkisan kepada mitra disertai surat ucapan terima kasih agar hubungan kerja tetap terjaga dengan baik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan penerimaan itu kepada unit pengendalian gratifikasi tepat waktu dan menyerahkan bingkisan untuk ditetapkan statusnya.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Pelaporan tepat waktu melalui unit gratifikasi memungkinkan status bingkisan dinilai resmi dan mencegah konflik kepentingan."
+    },
+    {
+      "number": 10,
+      "subtest": "TWK",
+      "orderInSubtest": 10,
+      "text": "Anda ditunjuk sebagai panitia seleksi relawan program pendampingan desa. Salah satu pelamar adalah sepupu Anda dengan nilai tes cukup baik dan pengalaman memadai. Anggota panitia lain mengetahui hubungan itu tetapi menyatakan tidak keberatan. Keputusan prosedural yang paling tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyatakan hubungan kekerabatan secara tertulis dan mengundurkan diri dari penilaian pelamar tersebut, sementara penilaian dilanjutkan anggota lain.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Menyampaikan hubungan kekerabatan secara lisan dalam rapat panitia dan meminta persetujuan seluruh anggota untuk melanjutkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mencatat hubungan itu dalam berita acara seleksi lalu mengikuti seluruh tahapan penilaian sampai pengumuman hasil.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Tetap menilai pelamar itu dengan rubrik tertulis yang sama bagi seluruh peserta agar hasil dapat diperiksa panitia lain.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Meminta anggota panitia lain menilai ulang pelamar tersebut setelah Anda memberi penilaian awal sebagai bahan perbandingan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Mengungkap hubungan keluarga dan tidak ikut menilai mencegah konflik kepentingan, sementara proses seleksi tetap berjalan objektif."
+    },
+    {
+      "number": 11,
+      "subtest": "TWK",
+      "orderInSubtest": 11,
+      "text": "Sebagai perangkat desa, Anda menemukan beberapa keluarga mampu masih tercatat sebagai penerima bantuan sosial, sedangkan keluarga yang baru kehilangan pekerjaan belum terdata. Kepala dusun meminta data dibiarkan karena penyaluran sudah dijadwalkan pekan depan. Peran yang paling akuntabel adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyampaikan temuan kepada kepala dusun dan menunggu arahan lebih lanjut dari pimpinan desa mengenai tindak lanjutnya.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menjalankan penyaluran sesuai jadwal dan menyiapkan usulan perbaikan data untuk periode penyaluran berikutnya setelah proses selesai.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Memverifikasi data bersama perwakilan warga, lalu mengajukan perbaikan melalui mekanisme resmi dan melaporkannya secara terbuka.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mengimbau keluarga mampu agar secara sukarela mengundurkan diri dari daftar penerima demi keadilan bagi warga lain yang membutuhkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyalurkan bantuan tambahan dari dana desa kepada keluarga yang luput dari pendataan sebagai penutup kekurangan untuk sementara waktu.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Verifikasi bersama dan koreksi melalui mekanisme resmi menjaga ketepatan sasaran serta menyediakan pertanggungjawaban terbuka."
+    },
+    {
+      "number": 12,
+      "subtest": "TWK",
+      "orderInSubtest": 12,
+      "text": "Menjelang seleksi aparatur, sebuah tangkapan layar berisi dugaan kunci jawaban beredar di grup percakapan. Seorang rekan yang akan ikut seleksi meminta Anda membagikannya agar semua peserta memiliki peluang yang sama. Anda belum mengetahui keaslian bocoran tersebut. Respons yang paling tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengingatkan anggota grup agar menunggu pengumuman panitia dan menyampaikan bahwa keaslian bocoran perlu dipastikan lebih dahulu.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menghapus pesan tersebut dari grup agar peserta lain tetap fokus belajar dan terhindar dari pengaruh isu menjelang pelaksanaan seleksi.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Menjelaskan kepada rekan tersebut bahwa persiapan terbaik adalah belajar sungguh-sungguh dan menjauhi sumber yang meragukan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menghentikan penyebarannya, mendokumentasikan bukti, dan melaporkannya kepada panitia melalui kanal resmi agar diverifikasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Mengunggah klarifikasi pribadi di media sosial tentang pentingnya kejujuran dalam seleksi agar masyarakat memahami sikap peserta.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Menghentikan penyebaran dan melapor ke panitia membantu menjaga integritas seleksi serta memberi pihak berwenang kesempatan memverifikasi bukti."
+    },
+    {
+      "number": 13,
+      "subtest": "TWK",
+      "orderInSubtest": 13,
+      "text": "Seorang ASN menerima pesan berisi tautan pembaruan data kepegawaian dari akun yang memakai logo instansinya. Pesan serupa beredar di grup pegawai dan sebagian rekan mulai mengisi formulir. Sikap dan tindakan yang paling mencerminkan bela negara di ruang digital adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memverifikasi lewat kanal resmi, menghentikan penyebaran tautan, lalu melaporkan akun itu kepada pengelola keamanan informasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengganti kata sandi akun kepegawaian dan mengaktifkan verifikasi dua langkah untuk melindungi data pribadi dari penyalahgunaan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mengunggah tangkapan layar pesan tersebut di media sosial agar masyarakat luas waspada terhadap modus penipuan yang serupa.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menunggu pengumuman resmi dari pimpinan instansi sebelum mengambil tindakan apa pun terhadap pesan yang beredar tersebut.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Mengingatkan rekan di grup agar berhati-hati mengisi formulir dan memeriksa alamat tautan sebelum memasukkan data pribadi mereka.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Verifikasi kanal resmi dan pelaporan tautan mencurigakan mencegah pencurian data dan penyebaran penipuan di lingkungan kerja."
+    },
+    {
+      "number": 14,
+      "subtest": "TWK",
+      "orderInSubtest": 14,
+      "text": "Kemarau panjang membuat sawah di sebuah kecamatan gagal panen dua musim berturut-turut. Bantuan benih dan pangan sudah disalurkan, tetapi petani kembali menghadapi kesulitan air pada tahun berikutnya. Kontribusi warga yang paling berdampak struktural bagi ketahanan pangan adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengadakan pelatihan budi daya komoditas hemat air bagi petani muda agar sumber pendapatan keluarga lebih beragam.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Mendata lahan terdampak dan menyampaikan usulan bantuan kepada pemerintah daerah secara rutin setiap musim tanam.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mengumpulkan donasi warga untuk membeli benih tahan kering yang dibagikan kepada petani sebelum musim tanam berikutnya.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Membuka dapur umum dan lumbung darurat agar keluarga petani terdampak tetap memperoleh pangan selama masa pemulihan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menggerakkan warga membangun embung dan irigasi desa, disertai pengaturan pola tanam dan air oleh petani.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Embung, irigasi, dan pengaturan air serta pola tanam menangani penyebab berulang gagal panen, bukan hanya dampak musim berjalan."
+    },
+    {
+      "number": 15,
+      "subtest": "TWK",
+      "orderInSubtest": 15,
+      "text": "Di sebuah kelurahan, remaja mudah terpengaruh unggahan provokatif yang menyudutkan kelompok tertentu. Penghapusan konten sudah dilakukan, tetapi remaja mudah terpapar kembali karena belum terbiasa memeriksa informasi dan merasa kurang dilibatkan dalam kegiatan lingkungan. Program penguatan kemampuan awal bela negara secara psikis dan sosial yang paling tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyediakan layanan konsultasi psikologi remaja di balai kelurahan untuk membantu mereka mengelola emosi dan tekanan pergaulan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Mengadakan seminar tentang bahaya hoaks dan intoleransi dengan narasumber dari instansi terkait bagi seluruh remaja kelurahan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Menyelenggarakan pelatihan baris-berbaris dan kedisiplinan untuk membentuk sikap cinta tanah air dan ketangguhan remaja.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Membentuk komunitas remaja lintas latar untuk melatih literasi digital, dialog, dan proyek sosial bersama pendamping.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Memasang spanduk dan poster ajakan memeriksa kebenaran informasi di titik berkumpul remaja agar kebiasaan itu tumbuh.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Komunitas lintas latar melatih pemeriksaan informasi dan dialog sambil memberi remaja kegiatan sosial yang melibatkan mereka."
+    },
+    {
+      "number": 16,
+      "subtest": "TWK",
+      "orderInSubtest": 16,
+      "text": "Industri pertahanan nasional mengembangkan wahana nirawak pengawas perbatasan, tetapi sensor dan perangkat lunaknya masih banyak diimpor. Kampus memiliki kelompok riset sensor, sedangkan tenaga profesional di industri memahami standar pengujian militer. Kontribusi akademisi dan profesional yang paling strategis adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyusun kajian yang membandingkan sensor impor dengan hasil riset kampus untuk menentukan komponen yang layak dikembangkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Membentuk konsorsium riset-industri untuk mengembangkan sensor dan perangkat lunak bertahap dengan pengujian dan alih pengetahuan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menyelenggarakan pelatihan operator wahana nirawak bagi personel dan mahasiswa agar kemampuan pengoperasian dalam negeri meningkat.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menerbitkan hasil riset sensor di jurnal internasional agar kemampuan ilmuwan Indonesia diakui komunitas ilmiah dunia.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menawarkan layanan perawatan komponen impor dari perusahaan nasional agar ketersediaan perangkat tetap terjaga di lapangan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Konsorsium kampus dan industri menggabungkan riset serta pengalaman uji militer untuk mengembangkan teknologi lokal secara terukur."
+    },
+    {
+      "number": 17,
+      "subtest": "TWK",
+      "orderInSubtest": 17,
+      "text": "Abrasi menggerus pesisir sebuah desa nelayan. Penanaman mangrove sudah beberapa kali dilakukan, tetapi bibit sering mati karena pembukaan tambak dan timbunan sampah terus berlangsung. Perwujudan cinta tanah air yang paling berdampak sistemik adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membersihkan pantai secara rutin setiap pekan bersama relawan agar kawasan tanaman muda tetap bersih dari timbunan sampah.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Memasang papan edukasi tentang manfaat mangrove di titik wisata pesisir agar pengunjung ikut menjaga kawasan itu.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mendokumentasikan kondisi pesisir secara berkala dan menyampaikannya kepada pemerintah sebagai dasar pengajuan bantuan pemulihan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menggelar penanaman mangrove massal tahunan dengan melibatkan sekolah dan komunitas agar kesadaran lingkungan tumbuh luas.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Menyusun kesepakatan desa tentang zonasi pesisir, pengelolaan sampah, dan perawatan mangrove, dengan pemantauan dan sanksi sosial.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Zonasi, pengelolaan sampah, dan pemantauan mengatasi penyebab kematian mangrove dan menjaga pesisir dalam jangka panjang."
+    },
+    {
+      "number": 18,
+      "subtest": "TWK",
+      "orderInSubtest": 18,
+      "text": "Banjir bandang membuat ribuan warga mengungsi di beberapa titik. Relawan datang dari berbagai daerah, tetapi data penyintas tercatat ganda, tugas relawan tumpang tindih, dan sebagian kelompok rentan belum mendapat layanan. Upaya yang paling efektif untuk menguatkan peran masyarakat dalam penanggulangan bencana adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyelenggarakan pelatihan kesiapsiagaan bagi warga pada masa tenang agar penanganan pada kejadian berikutnya lebih baik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Membentuk pos komando yang memadukan data penyintas, membagi tugas relawan, dan memprioritaskan kelompok rentan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menugaskan setiap kelompok relawan mengelola satu titik pengungsian secara mandiri agar tanggung jawab terbagi jelas.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menambah jumlah relawan dari daerah sekitar agar seluruh titik pengungsian memperoleh pendampingan yang lebih banyak.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Membuka kanal donasi terpusat dan mengumumkan laporan penggunaannya setiap hari agar warga percaya menyalurkan bantuan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Pos komando menyatukan data dan pembagian tugas, sehingga duplikasi berkurang dan kelompok rentan dapat diprioritaskan."
+    },
+    {
+      "number": 19,
+      "subtest": "TWK",
+      "orderInSubtest": 19,
+      "text": "Sebuah pemerintah kota memasang chatbot layanan publik. Warga lansia dan pengguna bahasa daerah sering mendapat jawaban keliru atau diarahkan berulang tanpa solusi, sehingga mereka enggan memakai layanan itu. Nilai sila yang paling relevan dan langkah yang tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Ketuhanan Yang Maha Esa, melalui penerapan standar etika pengembang agar sistem dirancang dengan nilai moral yang luhur.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Persatuan Indonesia, melalui penyeragaman bahasa layanan agar seluruh warga terbiasa berkomunikasi dengan satu bahasa resmi.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kemanusiaan yang adil dan beradab, melalui pelatihan penggunaan aplikasi bagi warga lansia di setiap kelurahan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Keadilan sosial, melalui penyempurnaan data bahasa, penyediaan jalur bantuan petugas, dan evaluasi berkala bersama pengguna terdampak.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Kerakyatan, melalui penyebaran survei kepuasan daring kepada seluruh pengguna untuk menentukan perbaikan layanan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Jalur petugas, pembaruan data bahasa, dan evaluasi bersama membuat layanan digital lebih adil bagi lansia dan penutur bahasa daerah."
+    },
+    {
+      "number": 20,
+      "subtest": "TWK",
+      "orderInSubtest": 20,
+      "text": "Sebuah daerah memiliki mata air besar yang diminati perusahaan air minum kemasan, sementara sawah dan kebutuhan rumah tangga warga di hilir mulai berkurang pasokannya. Perusahaan menjanjikan lapangan kerja dan pajak daerah. Pendekatan yang paling sejalan dengan Pasal 33 UUD NRI Tahun 1945 adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memberi izin pemanfaatan kepada perusahaan dengan kuota tahunan dan pajak yang tinggi agar pendapatan daerah meningkat untuk pembangunan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menyerahkan pengelolaan mata air sepenuhnya kepada badan usaha milik desa agar manfaatnya langsung dirasakan masyarakat sekitar.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mengatur pemanfaatan air oleh negara dengan prioritas kebutuhan dasar dan pertanian, serta kontribusi perusahaan untuk kemakmuran rakyat.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mendorong perusahaan menjalankan program tanggung jawab sosial yang membantu irigasi dan penyediaan air bersih di desa hilir.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Mengadakan konsultasi publik tahunan agar warga dapat menyampaikan harapan terhadap pemanfaatan mata air oleh perusahaan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Pasal 33 menempatkan pengelolaan sumber daya pada negara untuk kemakmuran rakyat; kebutuhan dasar dan pertanian harus diprioritaskan."
+    },
+    {
+      "number": 21,
+      "subtest": "TWK",
+      "orderInSubtest": 21,
+      "text": "Seorang warga menjadi korban penipuan investasi daring. Kelompok korban mengetahui alamat terduga pelaku dan berencana mendatangi rumahnya untuk menagih sambil menyiarkan langsung kegiatan itu. Aparat sudah menerima laporan dan sedang melakukan penyelidikan. Respons yang paling sejalan dengan prinsip negara hukum adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengumpulkan bukti transaksi dan testimoni korban lalu mengunggahnya terbuka agar masyarakat luas waspada terhadap terduga pelaku.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Menyalurkan tuntutan lewat laporan resmi dan pendampingan hukum, serta menyerahkan pembuktian kesalahan kepada peradilan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Meminta aparat mempercepat penyelidikan melalui audiensi bersama dan mendorong perhatian media terhadap kasus tersebut.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Membentuk paguyuban korban yang saling menguatkan agar proses pemulihan kerugian dan psikologis dapat dihadapi bersama.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Mendatangi terduga pelaku secara tertib bersama perangkat lingkungan agar penagihan berlangsung damai dan terdokumentasi dengan baik.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Laporan resmi dan pendampingan hukum menghormati proses pembuktian serta mencegah tindakan main hakim sendiri."
+    },
+    {
+      "number": 22,
+      "subtest": "TWK",
+      "orderInSubtest": 22,
+      "text": "Pemerintah membangun dermaga, listrik, dan layanan kesehatan di sebuah pulau terluar berpenduduk sedikit yang berbatasan dengan negara lain. Sebagian pihak menilai biaya pembangunan terlalu besar dibanding jumlah penduduknya. Landasan pemikiran yang paling kuat untuk menilai kebijakan tersebut adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Pembangunan pulau terluar dapat dilakukan bertahap menyesuaikan kemampuan fiskal agar keuangan negara tetap sehat dan berkelanjutan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Kerja sama dengan negara tetangga di perbatasan perlu diperkuat agar kawasan itu berkembang melalui hubungan saling menguntungkan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kehadiran negara yang merata di seluruh wilayah menjaga kedaulatan dan keutuhan NKRI serta hak warga terluar.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Pembangunan perlu diarahkan ke wilayah berpenduduk terbanyak agar manfaat anggaran dirasakan oleh lebih banyak warga negara.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Biaya dan manfaat ekonomi setiap proyek perlu dihitung cermat agar anggaran negara digunakan secara efisien dan bertanggung jawab.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Layanan dan infrastruktur di wilayah terluar menegaskan kehadiran negara, menjaga keutuhan wilayah, dan memenuhi hak warga."
+    },
+    {
+      "number": 23,
+      "subtest": "TWK",
+      "orderInSubtest": 23,
+      "text": "Di sebuah perumahan majemuk, sebagian warga akan merayakan hari besar keagamaan yang memerlukan lapangan dan jalan lingkungan pada jam yang sama dengan kegiatan olahraga dan pasar kaget warga lain. Perdebatan muncul di grup warga. Pendekatan yang paling tepat adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyediakan lokasi alternatif di luar perumahan bagi kegiatan yang berbenturan agar semua pihak dapat beraktivitas dengan nyaman.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Memberi prioritas penggunaan ruang bersama kepada kegiatan keagamaan karena menyangkut kebutuhan ibadah dan tradisi komunitas.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Meminta pengurus lingkungan menetapkan jadwal penggunaan lapangan berdasarkan urutan permohonan yang masuk lebih dahulu.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Mengajak seluruh kelompok warga saling mengunjungi dan bersilaturahmi agar hubungan antarwarga lebih akrab dan saling memahami.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Memfasilitasi musyawarah lintas kelompok untuk menyusun jadwal dan pembagian ruang yang saling menghormati sebagai aturan bersama.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Musyawarah lintas kelompok membantu membagi waktu dan ruang secara adil tanpa mengabaikan kegiatan pihak mana pun."
+    },
+    {
+      "number": 24,
+      "subtest": "TWK",
+      "orderInSubtest": 24,
+      "text": "Di sebuah daerah 3T, anak-anak harus berjalan jauh ke sekolah dan guru kerap berganti. Pemerintah pusat menambah anggaran, tetapi warga merasa kebutuhan mereka belum terlihat dalam program yang dijalankan. Kontribusi warga yang paling selaras dengan semangat persatuan dan keadilan sosial adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengumpulkan sumbangan buku dan alat tulis dari warga di perkotaan untuk dikirim ke sekolah di daerah terpencil.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Mengajak mahasiswa dan relawan mengajar beberapa bulan di daerah itu agar anak memperoleh pendampingan belajar tambahan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mendorong orang tua menyekolahkan anak ke kecamatan terdekat yang fasilitasnya lebih lengkap agar mutu belajar meningkat.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Menyusun peta kebutuhan pendidikan bersama tokoh adat, guru, dan orang tua, lalu mengusulkannya untuk perencanaan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Mengadakan perlombaan pelajar antarwilayah agar anak di daerah 3T memiliki kesempatan tampil dan semangat belajar tumbuh.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Peta kebutuhan yang disusun bersama membuat program pendidikan mencerminkan keadaan setempat dan memberi dasar usulan yang jelas."
+    },
+    {
+      "number": 25,
+      "subtest": "TWK",
+      "orderInSubtest": 25,
+      "text": "Bacalah paragraf berikut!\n(1) Antrean panjang di halte pada jam sibuk membuat sebagian warga memilih kendaraan pribadi. (2) Jadwal kedatangan bus yang berubah-ubah menambah keraguan calon penumpang. (3) Padahal, ketepatan jadwal dan informasi yang jelas terbukti meningkatkan rasa percaya pengguna angkutan umum. (4) Karena itu, pengelola perlu memperbaiki ketepatan jadwal dan menyampaikan informasi secara terbuka.\nGagasan pokok yang paling tepat untuk mewakili keseluruhan paragraf tersebut adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Jadwal kedatangan bus yang berubah-ubah menimbulkan keraguan bagi calon penumpang angkutan umum di perkotaan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Pengelola perlu menambah jumlah armada agar waktu tunggu penumpang di halte menjadi lebih singkat pada jam sibuk.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Ketepatan jadwal dan keterbukaan informasi menjadi kunci untuk menumbuhkan kepercayaan warga terhadap angkutan umum.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Peralihan warga ke kendaraan pribadi dipengaruhi oleh kenyamanan dan biaya yang ditawarkan oleh pengelola angkutan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Antrean panjang di halte pada jam sibuk mendorong warga memilih kendaraan pribadi untuk bepergian setiap hari.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Kalimat (4) merangkum masalah dan arah solusi yang dijelaskan kalimat sebelumnya: jadwal tepat dan informasi terbuka membangun kepercayaan."
+    },
+    {
+      "number": 26,
+      "subtest": "TWK",
+      "orderInSubtest": 26,
+      "text": "Perhatikan kalimat berikut!\nKepala seksi meminta stafnya merapikan jadual, melaporkan resiko, dan menyelesaikan ijin kegiatan sebelum rapat evaluasi.\nPerbaikan ketiga kata bercetak tebal tersebut yang sesuai dengan KBBI secara berurutan adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "jadwal, risiko, ijin",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "jadwal, risiko, izin",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "jadual, resiko, ijin",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "jadual, risiko, izin",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "jadwal, resiko, izin",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Bentuk baku menurut kaidah bahasa Indonesia adalah jadwal, risiko, dan izin."
+    },
+    {
+      "number": 27,
+      "subtest": "TWK",
+      "orderInSubtest": 27,
+      "text": "Perhatikan kelima kalimat berikut!\nKalimat manakah yang menerapkan penggunaan huruf kapital secara tepat sesuai kaidah Pedoman Umum Ejaan Bahasa Indonesia?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Wakil Gubernur Jawa Barat meninjau pembangunan jembatan di atas Sungai Citarum.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Jembatan itu diresmikan oleh Bupati bandung pada hari Senin yang lalu.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Seorang Gubernur menghadiri peresmian jembatan di atas Sungai Citarum bersama warga.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Kepala Dinas Perhubungan Kota Bandung memeriksa jembatan di atas sungai Citarum.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Tim dari Dinas perhubungan Kota Bandung memeriksa kondisi jembatan itu kemarin.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Kapital dipakai pada jabatan yang diikuti nama wilayah serta nama geografis resmi: Wakil Gubernur Jawa Barat dan Sungai Citarum."
+    },
+    {
+      "number": 28,
+      "subtest": "TWK",
+      "orderInSubtest": 28,
+      "text": "Dalam menyusun pengumuman layanan, petugas memilih kalimat yang hemat, logis, dan tidak menimbulkan makna ganda.\nKalimat manakah yang paling efektif?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Para pemohon-pemohon wajib membawa berkas persyaratan yang lengkap sebelum masuk ke dalam ruang pelayanan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Agar supaya pelayanan berjalan lancar, pemohon diharapkan datang tepat waktu sesuai dengan jadwal yang telah ditentukan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Buku panduan pegawai yang baru sudah dibagikan di loket pelayanan kepada para pemohon yang hadir pagi ini.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Kepada para pemohon dimohon untuk mengisi formulir secara teliti sebelum diserahkan kepada petugas yang bertugas.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Pemohon mengisi formulir dengan teliti, melampirkan berkas persyaratan, dan menyerahkannya kepada petugas loket.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Kalimat pilihan hemat dan paralel: tiga tindakan pemohon disusun jelas tanpa pengulangan atau makna ganda."
+    },
+    {
+      "number": 29,
+      "subtest": "TWK",
+      "orderInSubtest": 29,
+      "text": "Bacalah paragraf berikut!\n(1) Banyak kantor kelurahan kini menyediakan layanan administrasi melalui aplikasi. (2) Warga dapat mengajukan surat tanpa antre dan memantau prosesnya dari rumah. (3) Namun, sebagian lansia belum terbiasa memakai ponsel pintar sehingga masih mengandalkan loket. (4) Jika loket ditiadakan, kelompok ini berisiko tertinggal dari layanan dasar.\nSimpulan yang paling tepat berdasarkan paragraf tersebut adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Lansia perlu mendapatkan pelatihan penggunaan ponsel pintar agar dapat memanfaatkan layanan digital kelurahan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Kantor kelurahan yang menyediakan aplikasi lebih unggul dibandingkan kantor yang masih mengandalkan layanan loket.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Layanan digital perlu dilengkapi layanan tatap muka agar warga yang belum terbiasa dengan teknologi tetap terlayani.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Kemudahan layanan digital menjadi alasan utama bagi kelurahan untuk mengurangi jumlah petugas yang bertugas di loket.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Aplikasi layanan administrasi sebaiknya segera menggantikan loket karena warga dapat mengurus surat dari rumah.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Paragraf menunjukkan manfaat aplikasi sekaligus risiko mengecualikan lansia; layanan tatap muka melengkapi akses digital."
+    },
+    {
+      "number": 30,
+      "subtest": "TWK",
+      "orderInSubtest": 30,
+      "text": "Bacalah paragraf berikut!\n(1) Setiap pagi, pedagang di pasar tradisional mencatat harga bahan pokok di papan tulis kecil. (2) Catatan itu dibaca pembeli sebelum menawar dan dibandingkan dengan lapak lain. (3) Sebagian pedagang juga mengirim daftar harga melalui grup percakapan kepada pelanggan tetap. (4) Dinas perdagangan memakai catatan harga tersebut untuk memantau pergerakan harga. (5) Dengan demikian, keterbukaan harga membuat pasar tradisional lebih mudah dipantau dan dipercaya pembeli.\nKalimat utama paragraf tersebut ditunjukkan oleh nomor ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "(1)",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "(2)",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "(3)",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "(4)",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "(5)",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Kalimat (5) merangkum fungsi catatan harga pada kalimat sebelumnya dan menyatakan simpulan tentang keterbukaan harga."
+    },
+    {
+      "number": 31,
+      "subtest": "TIU",
+      "orderInSubtest": 1,
+      "text": "Pemerintah kota menyimpulkan bahwa penggantian seluruh lampu penerangan jalan dengan lampu tenaga surya akan menurunkan total anggaran penerangan jalan karena lampu tersebut tidak lagi menggunakan listrik dari jaringan PLN.\n\nPernyataan manakah yang paling MEMPERLEMAH kesimpulan tersebut?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Panel surya yang akan dipasang memiliki garansi produsen selama sepuluh tahun.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Lampu tenaga surya dapat dipasang di ruas jalan yang belum terjangkau jaringan listrik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Sebagian ruas jalan kota sudah menggunakan lampu LED yang hemat energi.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Biaya penggantian baterai lampu tenaga surya setiap tiga tahun melebihi tagihan listrik yang berhasil dihemat pada periode yang sama.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Intensitas penyinaran matahari di kota tersebut tergolong tinggi sepanjang tahun.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Penghematan listrik tidak otomatis menurunkan total biaya; baterai yang diganti berkala dapat lebih mahal daripada listrik yang dihemat, sehingga kesimpulan anggaran melemah."
+    },
+    {
+      "number": 32,
+      "subtest": "TIU",
+      "orderInSubtest": 2,
+      "text": "Argumen 1: Pelatihan daring memperluas jangkauan pelatihan ASN hingga ke daerah terpencil.\n\nArgumen 2: Efektivitas pelatihan ditentukan oleh intensitas praktik langsung yang dilakukan peserta.\n\nFakta: Peserta pelatihan daring yang mengikuti sesi simulasi praktik memperoleh nilai uji kompetensi setara dengan peserta tatap muka, sedangkan peserta daring yang hanya menonton materi memperoleh nilai jauh lebih rendah.\n\nFakta tersebut paling tepat ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memperkuat Argumen 2 karena perbedaan nilai ditentukan oleh ada atau tidaknya praktik.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Memperlemah Argumen 1 karena sebagian peserta daring memperoleh nilai rendah.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Memperkuat kedua argumen dengan bobot yang sama.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Memperkuat Argumen 1 karena peserta daring dapat mencapai nilai yang setara dengan tatap muka.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Tidak berkaitan dengan kedua argumen karena fakta hanya membandingkan metode pelatihan.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Nilai peserta daring setara dengan tatap muka ketika ada simulasi praktik. Perbedaan ini mendukung bahwa praktik langsung memengaruhi efektivitas."
+    },
+    {
+      "number": 33,
+      "subtest": "TIU",
+      "orderInSubtest": 3,
+      "text": "Semua auditor bersertifikat menguasai analisis risiko. Tidak ada pegawai magang yang menguasai analisis risiko. Sebagian peserta rapat evaluasi adalah pegawai magang.\n\nPerhatikan kesimpulan berikut:\n(1) Sebagian peserta rapat evaluasi bukan auditor bersertifikat.\n(2) Tidak ada auditor bersertifikat yang merupakan pegawai magang.\n(3) Sebagian peserta rapat evaluasi menguasai analisis risiko.\n\nManakah kesimpulan yang tepat?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Hanya kesimpulan (1) yang tepat.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Hanya kesimpulan (2) yang tepat.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kesimpulan (1) dan (2) yang tepat.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Kesimpulan (2) dan (3) yang tepat.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Kesimpulan (1), (2), dan (3) semuanya tepat.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Peserta magang tidak menguasai analisis risiko, sedangkan semua auditor bersertifikat menguasainya; jadi peserta magang bukan auditor dan tidak ada auditor yang magang. Pernyataan (3) tidak dijamin."
+    },
+    {
+      "number": 34,
+      "subtest": "TIU",
+      "orderInSubtest": 4,
+      "text": "AKREDITASI : MUTU LEMBAGA = ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Evaluasi : laporan kegiatan",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Sertifikasi : kompetensi profesi",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Inspeksi : inspektur",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Ijazah : sekolah",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Lisensi : biaya pendaftaran",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Akreditasi menilai mutu lembaga; sertifikasi menilai kompetensi profesi. Keduanya memasangkan proses penilaian dengan hal yang dinilai."
+    },
+    {
+      "number": 35,
+      "subtest": "TIU",
+      "orderInSubtest": 5,
+      "text": "Sekring berfungsi memutus aliran listrik saat terjadi arus berlebih untuk melindungi rangkaian. Hubungan fungsi yang paling sepadan adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Katup pengaman berfungsi melepaskan tekanan berlebih untuk melindungi tangki dari ledakan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Regulator berfungsi menaikkan tekanan gas di dalam tabung.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Stabilizer berfungsi mengubah arus searah menjadi arus bolak-balik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Dinamo berfungsi menyimpan energi listrik dalam waktu lama.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Termostat berfungsi menghasilkan panas pada setrika listrik.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Sekring memutus arus berlebih untuk melindungi rangkaian; katup pengaman melepas tekanan berlebih untuk melindungi tangki."
+    },
+    {
+      "number": 36,
+      "subtest": "TIU",
+      "orderInSubtest": 6,
+      "text": "Seismograf digunakan untuk mencatat getaran gempa bumi. Hubungan alat dan besaran yang paling setara adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Altimeter digunakan untuk mengukur kedalaman laut.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Spidometer digunakan untuk mengukur jarak tempuh kendaraan.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Hidrometer digunakan untuk mengukur kelembapan udara.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Ohmmeter digunakan untuk mengukur kuat arus listrik.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Ombrometer digunakan untuk mengukur curah hujan.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Seismograf mencatat getaran gempa, sedangkan ombrometer mengukur curah hujan; keduanya memasangkan alat dengan gejala alam yang diukur."
+    },
+    {
+      "number": 37,
+      "subtest": "TIU",
+      "orderInSubtest": 7,
+      "text": "Penerjemah mengalihbahasakan teks sumber untuk menghasilkan teks sasaran. Hubungan profesi, proses, dan hasil kerja yang paling sepadan adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Notulis mencatat jalannya rapat untuk menghasilkan notula.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Apoteker mendiagnosis penyakit untuk menghasilkan rekam medis.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Penjilid menyusun naskah untuk menghasilkan buku cetak.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Juru kamera menyunting film untuk menghasilkan skenario.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Sutradara menggubah lagu untuk menghasilkan film.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Penerjemah melakukan proses alih bahasa dan menghasilkan teks sasaran; notulis mencatat rapat dan menghasilkan notula."
+    },
+    {
+      "number": 38,
+      "subtest": "TIU",
+      "orderInSubtest": 8,
+      "text": "Dengan penaksiran cepat, hasil dari (1.596 ÷ 38) × 47 paling dekat dengan nilai ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "2.050",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "1.900",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "1.950",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "2.000",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "2.100",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "1596÷38 ≈ 42; 42×47 = 1974, sehingga hasil yang paling dekat adalah sekitar 1.950."
+    },
+    {
+      "number": 39,
+      "subtest": "TIU",
+      "orderInSubtest": 9,
+      "text": "Dari pasangan operasi berikut, pasangan yang kedua hasil baginya sama persis adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "2.394 ÷ 63 dan 2.664 ÷ 72",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "1.634 ÷ 43 dan 1.554 ÷ 42",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "2.926 ÷ 77 dan 1.748 ÷ 46",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "2.738 ÷ 74 dan 1.435 ÷ 41",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "3.108 ÷ 84 dan 2.394 ÷ 63",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "2926÷77 = 38 dan 1748÷46 = 38, jadi kedua hasil pembagian sama persis."
+    },
+    {
+      "number": 40,
+      "subtest": "TIU",
+      "orderInSubtest": 10,
+      "text": "Sebuah perusahaan logistik mengatur pengiriman barang ke sejumlah kendaraan dengan kapasitas muatan yang berbeda. Setiap kendaraan harus memperoleh jumlah barang yang sama agar distribusi berjalan seimbang. Kombinasi pembagian yang menghasilkan jumlah barang per kendaraan sama adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1.260 ÷ 28 sama dengan 1.440 ÷ 30",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "1.350 ÷ 30 sama dengan 1.620 ÷ 36",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "1.480 ÷ 32 sama dengan 1.620 ÷ 35",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "1.575 ÷ 35 sama dengan 1.800 ÷ 42",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "1.680 ÷ 40 sama dengan 1.890 ÷ 42",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "1350÷30 = 45 dan 1620÷36 = 45; jumlah barang per kendaraan sama."
+    },
+    {
+      "number": 41,
+      "subtest": "TIU",
+      "orderInSubtest": 11,
+      "text": "Dalam sebuah kompetisi matematika, peserta diminta mencocokkan dua kartu yang memiliki operasi hitung berbeda, tetapi menghasilkan nilai akhir yang sama. Pasangan kartu yang menghasilkan nilai yang sama adalah ....",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "16 × 45 sama dengan 18 × 38",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "1.080 ÷ 27 sama dengan 1.200 ÷ 32",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "28 × 45 sama dengan 1.260 ÷ 1",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "1.260 ÷ 28 sama dengan 1.440 ÷ 30",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "24 × 32 sama dengan 27 × 28",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "28×45 = 1260 dan 1260÷1 = 1260, jadi kedua kartu menghasilkan nilai yang sama."
+    },
+    {
+      "number": 42,
+      "subtest": "TIU",
+      "orderInSubtest": 12,
+      "text": "Sebuah dinas akan memberangkatkan 200 peserta kegiatan bimbingan teknis ke lokasi pelatihan. Tersedia tiga jenis kendaraan sewaan berikut.\n\nJenis Kendaraan\tKapasitas\tBiaya Sewa per Unit\nBus Besar\t45 orang\tRp2.100.000\nBus Sedang\t32 orang\tRp1.500.000\nElf\t16 orang\tRp780.000\n\nPengemudi yang tersedia hanya 5 orang, dan setiap kendaraan wajib dikemudikan oleh satu pengemudi. Jika seluruh peserta harus terangkut dalam satu kali keberangkatan, kombinasi kendaraan manakah yang menghasilkan biaya sewa paling hemat?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "3 Bus Besar dan 2 Bus Sedang",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "2 Bus Besar, 3 Bus Sedang, dan 1 Elf",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "4 Bus Besar dan 1 Bus Sedang",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "5 Bus Besar",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "2 Bus Besar dan 4 Bus Sedang",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Empat bus besar dan satu bus sedang menyediakan 4×45+32 = 212 kursi dengan lima pengemudi; dibanding kombinasi yang memenuhi kapasitas, biayanya paling rendah."
+    },
+    {
+      "number": 43,
+      "subtest": "TIU",
+      "orderInSubtest": 13,
+      "text": "Diketahui p2 = 49 dan q3 = −343.\n\nP = p\nQ = q\n\nHubungan yang tepat antara P dan Q adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "P > Q",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "P < Q",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "P = Q",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "P ≥ Q",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Dari p²=49, p bernilai −7 atau 7; dari q³=−343, q=−7. Pada kedua kemungkinan, P≥Q."
+    },
+    {
+      "number": 44,
+      "subtest": "TIU",
+      "orderInSubtest": 14,
+      "text": "Sebuah puskesmas membutuhkan sedikitnya 265 liter cairan disinfektan. Distributor menawarkan tiga ukuran kemasan berikut.\n\nUkuran Jeriken\tHarga per Jeriken\n20 liter\tRp185.000\n10 liter\tRp97.000\n5 liter\tRp52.000\n\nDistributor juga memberikan promo: setiap pembelian 4 jeriken 20 liter mendapat gratis 1 jeriken 5 liter (berlaku kelipatan). Pembelian manakah yang paling hemat dan tetap memenuhi kebutuhan?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "12 jeriken 20 liter",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "13 jeriken 20 liter",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "12 jeriken 20 liter dan 2 jeriken 5 liter",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "11 jeriken 20 liter, 3 jeriken 10 liter, dan 1 jeriken 5 liter",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "12 jeriken 20 liter dan 1 jeriken 10 liter",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Dua belas jeriken 20 L mendapat tiga bonus jeriken 5 L, lalu ditambah satu jeriken 10 L: total 265 L. Biayanya Rp2.317.000 dan memenuhi kebutuhan."
+    },
+    {
+      "number": 45,
+      "subtest": "TIU",
+      "orderInSubtest": 15,
+      "text": "Perhatikan data kapasitas mesin cetak berikut.\n\nMesin\tJumlah Unit\tOutput per Unit per Jam\tJam Operasi\nP1\t4\t35 lembar\t6 jam\nP2\t6\t22 lembar\t7 jam\nP3\t5\t30 lembar\t6 jam\nP4\t3\t48 lembar\t6,5 jam\nP5\t7\t18 lembar\t7,5 jam\n\nMesin manakah yang menghasilkan jumlah cetakan paling banyak dalam satu hari?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mesin P1",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Mesin P2",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Mesin P3",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Mesin P4",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Mesin P5",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Output harian adalah unit×lembar per jam×jam operasi. P5 menghasilkan 7×18×7,5 = 945 lembar, paling banyak di antara mesin."
+    },
+    {
+      "number": 46,
+      "subtest": "TIU",
+      "orderInSubtest": 16,
+      "text": "Diketahui x dan y merupakan bilangan positif. Berapakah nilai x ÷ y?\n\nPernyataan:\n(1) x2 = 4y2\n(2) 2x − 4y = 0\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Kedua pernyataan bersama-sama tidak cukup.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Pernyataan (1), dengan x dan y positif, memberi x=2y; pernyataan (2) juga menyederhana menjadi x=2y. Masing-masing menentukan x÷y=2."
+    },
+    {
+      "number": 47,
+      "subtest": "TIU",
+      "orderInSubtest": 17,
+      "text": "Sebuah penyedia pelatihan menjual tiga jenis paket dengan potongan harga seperti pada tabel berikut.\n\nJenis Paket\tHarga Normal\tJumlah Terjual\tPotongan Harga\nBasic\tRp45.000\t40\t0%\nPlus\tRp70.000\t30\t10%\nPro\tRp95.000\t20\t20%\n\nBerapakah total pendapatan dari ketiga paket tersebut?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Rp5.170.000",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Rp5.800.000",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Rp5.210.000",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Rp5.330.000",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Rp5.250.000",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Pendapatan Basic Rp1.800.000, Plus Rp1.890.000 setelah diskon, dan Pro Rp1.520.000 setelah diskon. Totalnya Rp5.210.000."
+    },
+    {
+      "number": 48,
+      "subtest": "TIU",
+      "orderInSubtest": 18,
+      "text": "Sebuah konser menjual tiket Reguler seharga Rp120.000 dan tiket VIP seharga Rp300.000. Apakah total pendapatan penjualan tiket lebih dari Rp9.000.000?\n\nPernyataan:\n(1) Jumlah seluruh tiket yang terjual adalah 50 lembar.\n(2) Tiket VIP yang terjual paling sedikit 15 lembar.\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Kedua pernyataan bersama-sama tidak cukup.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Jumlah total 50 dan VIP minimal 15 belum menentukan apakah VIP lebih dari 16⅔; total pendapatan bisa di bawah atau di atas Rp9 juta."
+    },
+    {
+      "number": 49,
+      "subtest": "TIU",
+      "orderInSubtest": 19,
+      "text": "Sebuah bidang berbentuk persegi panjang. Apakah luas bidang tersebut lebih dari 90 cm2?\n\nPernyataan:\n(1) Keliling bidang tersebut adalah 40 cm.\n(2) Selisih panjang dan lebarnya adalah 4 cm.\n\nPilih informasi yang cukup untuk menjawab pertanyaan.",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Pernyataan (1) saja dan pernyataan (2) saja masing-masing cukup.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Kedua pernyataan bersama-sama tidak cukup.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Keliling 40 memberi p+l=20, sedangkan selisih 4 memberi p−l=4. Bersama-sama diperoleh sisi 12 dan 8, luas 96 cm²; masing-masing info sendiri belum cukup."
+    },
+    {
+      "number": 50,
+      "subtest": "TIU",
+      "orderInSubtest": 20,
+      "text": "Perhatikan data perjalanan lima truk berikut.\n\nKendaraan\tWaktu Tempuh\tKecepatan Rata-rata\nTruk P\t150 menit\t64 km/jam\nTruk Q\t135 menit\t72 km/jam\nTruk R\t1 jam 45 menit\t90 km/jam\nTruk S\t160 menit\t60 km/jam\nTruk T\t2 jam\t79 km/jam\n\nTruk manakah yang menempuh jarak paling jauh?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Truk P",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Truk Q",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Truk R",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Truk P dan Truk S",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Truk T",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Ubah waktu menjadi jam lalu hitung jarak: P=160 km, Q=162 km, R=157,5 km, S=160 km, T=158 km. Truk Q paling jauh."
+    },
+    {
+      "number": 51,
+      "subtest": "TIU",
+      "orderInSubtest": 21,
+      "text": "Sebuah laboratorium mencampur tiga batch larutan dengan komposisi berikut ke dalam satu wadah.\n\nBatch\tVolume Larutan\tKadar Konsentrat\nA\t600 ml\t10%\nB\t900 ml\t20%\nC\t500 ml\t16%\n\nBerapakah kadar konsentrat larutan hasil pencampuran?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "15%",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "15,5%",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "16,5%",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "16%",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "17%",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Konsentrat total = 600×10% + 900×20% + 500×16% = 320 ml dari 2.000 ml, sehingga kadarnya 16%."
+    },
+    {
+      "number": 52,
+      "subtest": "TIU",
+      "orderInSubtest": 22,
+      "text": "Perhatikan pola bilangan berikut.\n\nUrutan ke-\tNilai\n3\t20\n4\t29\n5\t40\n6\t53\n\nBerapakah nilai pada urutan ke-10?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "119",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "125",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "121",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "128",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "131",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Selisih bertambah dengan bilangan ganjil berurutan: +9, +11, +13, +15, +17, +19, +21. Nilai urutan ke-10 adalah 125."
+    },
+    {
+      "number": 53,
+      "subtest": "TIU",
+      "orderInSubtest": 23,
+      "text": "Perhatikan tabel pola bilangan berikut.\n\nSuku ke-\tNilai\n1\t3\n2\t7\n3\t15\n4\t31\n\nBerapakah selisih suku ke-7 dan suku ke-5?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "192",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "160",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "128",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "224",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "256",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Pola tiap suku adalah dikali 2 lalu tambah 1: 3, 7, 15, 31, 63, 127, 255. Selisih suku ke-7 dan ke-5 adalah 192."
+    },
+    {
+      "number": 54,
+      "subtest": "TIU",
+      "orderInSubtest": 24,
+      "text": "Cermati pola hubungan tiga bilangan dalam tabel berikut.\n\nBilangan pertama\tBilangan kedua\tHasil\n2\t3\t13\n3\t4\t25\n4\t5\t41\n5\t6\t?\n\nBilangan yang tepat untuk mengganti tanda tanya adalah ...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "55",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "59",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "61",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "63",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "65",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Hasil merupakan jumlah kuadrat dua bilangan: 2²+3²=13, 3²+4²=25, dan seterusnya. Maka 5²+6²=61."
+    },
+    {
+      "number": 55,
+      "subtest": "TIU",
+      "orderInSubtest": 25,
+      "text": "Enam peserta—Putra, Qori, Rani, Sinta, Tomi, dan Umar—melakukan presentasi satu per satu pada urutan 1 sampai 6 dengan ketentuan berikut:\n\n• Sinta tampil sebelum Putra.\n• Putra tampil sebelum Qori.\n• Rani tampil tepat setelah Qori.\n• Umar tampil pada urutan ke-3.\n• Tomi tidak tampil pada urutan pertama.\n\nPernyataan manakah yang pasti benar?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Putra tampil pada urutan ke-2.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Tomi tampil pada urutan terakhir.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Sinta tampil pada urutan pertama.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Qori tampil pada urutan ke-5.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Rani tampil pada urutan ke-6.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Sinta harus sebelum Putra, Putra sebelum Qori, dan Rani tepat sesudah Qori. Karena Umar sudah di urutan ketiga, Sinta harus mulai di urutan pertama agar semua ketentuan terpenuhi."
+    },
+    {
+      "number": 56,
+      "subtest": "TIU",
+      "orderInSubtest": 26,
+      "text": "Enam berkas—A, B, C, D, E, dan F—diverifikasi satu per satu dengan ketentuan: berkas B diverifikasi sebelum D, berkas D sebelum F, berkas C diverifikasi tepat sebelum D, dan berkas A diverifikasi setelah B tetapi sebelum E.\n\nKelompok berkas manakah yang pasti diverifikasi sebelum berkas F?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "B dan D saja.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "B, C, dan D.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "A, B, C, dan D.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "C dan D saja.",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Semua berkas selain F.",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "B harus sebelum D, D sebelum F, dan C tepat sebelum D; karena itu B, C, dan D pasti muncul sebelum F."
+    },
+    {
+      "number": 57,
+      "subtest": "TIU",
+      "orderInSubtest": 27,
+      "text": "Sebuah paket data dikirim dari Server S menuju Server Z melalui jaringan berikut:\n\n• Dari S, paket dapat menuju A, B, atau C.\n• Dari A, paket dapat menuju D atau E.\n• Dari B, paket hanya dapat menuju D.\n• Dari C, paket dapat menuju E atau F.\n• Dari D, paket dapat menuju G atau langsung ke Z.\n• Dari E, paket hanya dapat menuju G.\n• Dari F dan G, paket langsung menuju Z.\n\nBerapa banyak rute berbeda dari S ke Z yang wajib melewati Server G?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "3 rute",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "4 rute",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "5 rute",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "6 rute",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "7 rute",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Rute yang melewati G adalah S-A-D-G-Z, S-A-E-G-Z, S-B-D-G-Z, dan S-C-E-G-Z, total empat rute."
+    },
+    {
+      "number": 58,
+      "subtest": "TIU",
+      "orderInSubtest": 28,
+      "text": "Tabel berikut memuat nilai lima peserta pada dua tahap simulasi.\n\nPeserta\tTahap I\tTahap II\nKiran\t60\t75\nLesti\t72\t88\nNanda\t50\t64\nOki\t80\t96\nPrita\t64\t79\n\nPeserta manakah yang mengalami persentase peningkatan nilai paling tinggi?",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Nanda",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Lesti",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Kiran",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Oki",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Prita",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Persentase peningkatan: Kiran 25%, Lesti sekitar 22,2%, Nanda 28%, Oki 20%, Prita sekitar 23,4%. Nanda tertinggi."
+    },
+    {
+      "number": 59,
+      "subtest": "TIU",
+      "orderInSubtest": 29,
+      "text": "Gambar Yang Berbeda Adalah",
+      "images": [
+        "img/2027-tiu-59-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar 1",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar 2",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar 3",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Gambar 4",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Gambar 5",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Gambar 3 menjadi pengecualian karena susunan dan arah kelompok bentuknya tidak mengikuti konfigurasi yang sama dengan gambar lainnya."
+    },
+    {
+      "number": 60,
+      "subtest": "TIU",
+      "orderInSubtest": 30,
+      "text": "Gambar Yang Berbeda Adalah",
+      "images": [
+        "img/2027-tiu-60-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar 1",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar 2",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar 3",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar 4",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Gambar 5",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Gambar 4 menjadi pengecualian; konfigurasi posisi dan arah bentuknya berbeda dari pola bersama pada gambar lainnya."
+    },
+    {
+      "number": 61,
+      "subtest": "TIU",
+      "orderInSubtest": 31,
+      "text": "",
+      "images": [
+        "img/2027-tiu-61-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar A",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar B",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar C",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar D",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Gambar E",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Bentuk dan warnanya berputar berulang. Opsi E menjaga urutan posisi tiap bentuk dan siklus warna pada tahap yang hilang."
+    },
+    {
+      "number": 62,
+      "subtest": "TIU",
+      "orderInSubtest": 32,
+      "text": "",
+      "images": [
+        "img/2027-tiu-62-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar A",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar B",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar C",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar D",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Gambar E",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Opsi D menerapkan pemetaan posisi dan perubahan isian/bentuk yang sama seperti pasangan gambar di sebelah kiri."
+    },
+    {
+      "number": 63,
+      "subtest": "TIU",
+      "orderInSubtest": 33,
+      "text": "",
+      "images": [
+        "img/2027-tiu-63-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar A",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar B",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar C",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar D",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Gambar E",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Pada kotak tengah, jumlah bintang mengikuti 1, 2, 3 per baris; opsi D juga mempertahankan pola bentuk dan isian pada matriks."
+    },
+    {
+      "number": 64,
+      "subtest": "TIU",
+      "orderInSubtest": 34,
+      "text": "",
+      "images": [
+        "img/2027-tiu-64-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar A",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Gambar B",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "C",
+          "text": "Gambar C",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar D",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Gambar E",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Kotak kanan pada tiap baris menggabungkan simbol dari dua kotak sebelumnya. Opsi A memuat keempat simbol pada baris terakhir."
+    },
+    {
+      "number": 65,
+      "subtest": "TIU",
+      "orderInSubtest": 35,
+      "text": "",
+      "images": [
+        "img/2027-tiu-65-soal1.png"
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "Gambar A",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "B",
+          "text": "Gambar B",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Gambar C",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "D",
+          "text": "Gambar D",
+          "images": [],
+          "point": 0
+        },
+        {
+          "label": "E",
+          "text": "Gambar E",
+          "images": [],
+          "point": 0
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Jumlah bentuk pada kolom/baris terakhir harus empat untuk baris tengah, di antara tiga pada baris atas dan lima pada baris bawah. Opsi D memiliki empat bentuk."
+    },
+    {
+      "number": 66,
+      "subtest": "TKP",
+      "orderInSubtest": 1,
+      "text": "Anda adalah petugas Disdukcapil di Mal Pelayanan Publik. Pemerintah sedang menggencarkan aktivasi Identitas Kependudukan Digital (IKD) dengan target capaian bulanan yang dipantau langsung oleh pimpinan. Seorang petani paruh baya datang diantar anaknya untuk mencetak ulang KTP-el yang rusak karena besok ia harus mengurus pencairan bantuan di bank. Ia mengaku kurang paham aplikasi, sementara rekan Anda menyarankan agar Anda \"sekalian\" mengaktifkan IKD miliknya demi mengejar target. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memproses cetak ulang KTP-el sesuai kebutuhannya, lalu menjelaskan manfaat IKD secara sederhana dan menawarkan aktivasi apabila ia bersedia.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengarahkannya ke meja khusus IKD agar dibantu aktivasi terlebih dahulu, kemudian kembali ke loket Anda untuk proses cetak ulang KTP-el.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Mengaktifkan IKD menggunakan ponsel anaknya sekaligus memproses cetak ulang KTP-el agar layanan yang diterima keluarga tersebut lebih lengkap.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Memproses cetak ulang KTP-el terlebih dahulu, kemudian memberikan brosur panduan IKD agar ia dapat mempelajarinya di rumah bersama anaknya.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Mengutamakan aktivasi IKD karena termasuk program prioritas nasional, lalu memproses cetak ulang KTP-el setelah aktivasi berhasil.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Layanan cetak ulang tetap dipenuhi, sementara aktivasi IKD ditawarkan tanpa memaksa warga."
+    },
+    {
+      "number": 67,
+      "subtest": "TKP",
+      "orderInSubtest": 2,
+      "text": "Anda adalah staf pengaduan di dinas pendidikan kabupaten. Pagi ini sebuah video yang memperlihatkan menu Makan Bergizi Gratis (MBG) berbau tidak sedap di salah satu SD viral di grup percakapan orang tua. Beberapa orang tua menelepon kantor Anda dengan nada cemas, dan seorang di antaranya menyebut ada dua siswa yang mengeluh sakit perut. Wartawan lokal juga mulai meminta konfirmasi. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membantu orang tua melapor melalui kanal SP4N-LAPOR! agar keluhan diproses sesuai mekanisme resmi.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Menyiapkan pernyataan singkat di media sosial dinas bahwa laporan sedang ditindaklanjuti agar keresahan masyarakat dapat diredam.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menyarankan orang tua menyampaikan keluhan langsung kepada pihak sekolah dan dapur penyedia agar ditangani oleh pihak yang bersangkutan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Mencatat detail laporan, lalu segera berkoordinasi dengan dapur penyedia dan puskesmas serta mengabari pelapor.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Segera berangkat ke sekolah tersebut untuk memeriksa langsung kondisi makanan dan menenangkan orang tua yang berkumpul di sana.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Laporan ditangani cepat dengan koordinasi pihak yang bisa memeriksa keamanan makanan dan dampak kesehatannya."
+    },
+    {
+      "number": 68,
+      "subtest": "TKP",
+      "orderInSubtest": 3,
+      "text": "Anda bertugas sebagai admin media sosial resmi pemerintah kota. Pukul 23.00, seorang warga mengirim pesan disertai foto pengendara motor yang terjatuh akibat lubang besar di jalan protokol yang tergenang air hujan. Ia menulis bahwa sudah tiga pengendara jatuh malam itu dan menuntut respons pemerintah. Unggahan tersebut mulai dibagikan ulang oleh banyak akun. Respons Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membalas dengan empati, meminta titik lokasi, lalu meneruskannya ke kanal darurat dinas terkait serta mengabarkan perkembangan kepada warga.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengunggah imbauan agar pengguna jalan berhati-hati saat melintasi ruas tersebut sambil menunggu penanganan dinas teknis keesokan harinya.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menghubungi atasan malam itu juga untuk meminta arahan mengenai jawaban resmi yang sebaiknya disampaikan kepada warga tersebut.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Menyiapkan jawaban yang komprehensif dan terverifikasi untuk diunggah pada jam kerja agar informasi yang disampaikan benar-benar akurat.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Membalas dengan permohonan maaf dan ucapan terima kasih, kemudian menyusun laporan lengkap untuk dibahas dalam rapat koordinasi pagi bersama dinas teknis.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Informasi lokasi memungkinkan dinas darurat menindaklanjuti, dan warga tetap mendapat kabar."
+    },
+    {
+      "number": 69,
+      "subtest": "TKP",
+      "orderInSubtest": 4,
+      "text": "Anda adalah petugas layanan di dinas sosial. Seorang ibu dari keluarga miskin ekstrem datang membawa anaknya yang putus sekolah dan ingin mendaftarkannya ke Sekolah Rakyat. Saat diperiksa, keluarga tersebut belum tercatat dalam Data Tunggal Sosial Ekonomi Nasional (DTSEN) yang menjadi dasar seleksi. Ibu itu tampak kecewa karena telah menempuh perjalanan jauh dan mengaku tidak pernah didata oleh petugas. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mencatat data keluarga tersebut, lalu berjanji mengabarinya apabila tersedia kuota tambahan atau kebijakan khusus untuk kasus serupa.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Menjelaskan bahwa penerimaan Sekolah Rakyat berpedoman pada DTSEN sehingga keluarganya dapat mengikuti pemutakhiran data pada periode berikutnya.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Membantu mengajukan pemutakhiran data keluarganya melalui jalur resmi, menjelaskan alurnya, dan memantau hingga tuntas.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Menghubungi operator desa tempat ibu tersebut tinggal agar segera melakukan pendataan ulang terhadap keluarganya.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Menyarankan agar anaknya didaftarkan ke sekolah negeri terdekat yang bebas biaya sambil menunggu periode pendataan berikutnya.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Pemutakhiran melalui jalur resmi menyelesaikan hambatan administrasi sekaligus memastikan tindak lanjut."
+    },
+    {
+      "number": 70,
+      "subtest": "TKP",
+      "orderInSubtest": 5,
+      "text": "Anda adalah petugas pendaftaran di puskesmas yang melayani program Cek Kesehatan Gratis (CKG). Kuota pemeriksaan hari ini sudah penuh sejak pagi. Menjelang siang, seorang warga berusia 60 tahun datang setelah menempuh dua jam perjalanan dengan angkutan umum. Ia belum melakukan reservasi melalui aplikasi karena tidak memiliki ponsel pintar, dan ia berharap dapat diperiksa hari itu juga. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjelaskan alur reservasi melalui aplikasi secara rinci agar warga dapat mendaftar secara mandiri untuk kunjungan berikutnya.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Mendaftarkannya untuk jadwal paling awal esok hari dan memberikan nomor kontak puskesmas agar ia dapat memastikan jadwal sebelum berangkat.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menyarankan warga memanfaatkan layanan CKG di puskesmas pembantu dekat rumahnya agar perjalanan berikutnya lebih singkat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Meminta izin kepala puskesmas untuk menambah kuota khusus hari itu bagi warga yang datang dari wilayah yang jauh.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Mendaftarkannya di aplikasi saat itu, mencarikan slot peserta yang batal, atau menjadwalkan slot terdekat bila penuh.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Kebutuhan warga lanjut usia diprioritaskan dengan tetap memakai prosedur dan mencari slot yang tersedia."
+    },
+    {
+      "number": 71,
+      "subtest": "TKP",
+      "orderInSubtest": 6,
+      "text": "Anda adalah petugas helpdesk di Kantor Pelayanan Pajak. Seorang pelaku UMKM datang dengan wajah cemas karena gagal membuat faktur pajak di sistem Coretax, padahal batas waktu pelaporan tinggal dua hari. Ia mengaku sudah mencoba berkali-kali di rumah dan merasa sistem baru ini menyulitkan usaha kecil sepertinya. Antrean helpdesk siang itu cukup panjang. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengarahkannya menghubungi layanan kontak pusat yang beroperasi penuh waktu agar kendalanya ditangani oleh tim spesialis sistem.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Menjelaskan langkah-langkah sesuai buku panduan dan mengundangnya mengikuti kelas edukasi Coretax yang diadakan kantor pada pekan ini.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menyarankannya menggunakan jasa konsultan pajak yang berpengalaman agar urusan administrasi perpajakan usahanya lebih praktis.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Mendampinginya mencoba membuat faktur di komputer layanan, lalu mencatat kendala berulang untuk tim pengelola sistem.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Membantu menginput fakturnya menggunakan akses akun petugas agar kewajiban pelaporannya tetap selesai tepat waktu.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Pendampingan langsung membantu wajib pajak dan pencatatan kendala mendorong perbaikan sistem."
+    },
+    {
+      "number": 72,
+      "subtest": "TKP",
+      "orderInSubtest": 7,
+      "text": "Anda adalah petugas layanan paspor di kantor imigrasi. Seorang calon pekerja migran datang membawa surat panggilan kerja dan tiket keberangkatan empat hari lagi. Seluruh slot antrean daring sudah penuh hingga dua minggu ke depan. Ia memohon agar dibantu karena jika gagal berangkat, kontrak kerjanya akan dibatalkan. Beberapa pemohon lain di ruang tunggu memperhatikan percakapan tersebut. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memeriksa dokumennya, lalu menjelaskan dan membantu proses layanan percepatan resmi apabila ia memenuhi ketentuan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Menyarankannya menghubungi perusahaan penyalur agar menjadwalkan ulang keberangkatan menyesuaikan jadwal layanan paspor.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Mendaftarkannya pada antrean daring sesuai urutan yang berlaku agar asas keadilan dan kesetaraan pelayanan bagi seluruh pemohon tetap terjaga.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Memantau sistem antrean secara berkala untuk mencarikan slot dari pemohon yang membatalkan jadwal, lalu segera mengabarinya.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Mengajukan permohonan pertimbangan kepada kepala seksi agar pemohon dapat dilayani lebih cepat atas dasar kemanusiaan.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Dokumen diverifikasi dahulu, lalu percepatan dibantu hanya jika sesuai ketentuan."
+    },
+    {
+      "number": 73,
+      "subtest": "TKP",
+      "orderInSubtest": 8,
+      "text": "Banjir besar melanda tiga kecamatan di wilayah kerja Anda. Ribuan warga mengungsi dan banyak yang kehilangan dokumen penting seperti KTP-el, Kartu Keluarga, dan akta kelahiran. Dokumen tersebut dibutuhkan untuk menerima bantuan sosial dan mendaftarkan anak sekolah di tempat pengungsian. Sebagai Kepala Seksi Pelayanan Disdukcapil, langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membantu membagikan logistik di posko terlebih dahulu karena kebutuhan dasar lebih mendesak, lalu melayani dokumen setelah kondisi pulih.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Menginformasikan bahwa penerbitan ulang dokumen dapat dilakukan di kantor setelah warga melengkapi surat keterangan kehilangan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Membuka loket khusus korban banjir di kantor Disdukcapil dengan persyaratan yang disederhanakan sesuai arahan pimpinan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Mengusulkan layanan jemput bola di posko pengungsian dengan penerbitan ulang dokumen berbasis verifikasi biometrik.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Mendata warga yang kehilangan dokumen melalui formulir daring yang disebarkan lewat grup percakapan desa.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Layanan jemput bola menjawab kebutuhan korban bencana dengan verifikasi identitas yang tetap terjaga."
+    },
+    {
+      "number": 74,
+      "subtest": "TKP",
+      "orderInSubtest": 9,
+      "text": "Anda adalah pendamping dari dinas koperasi untuk program Koperasi Desa Merah Putih. Di salah satu desa dampingan Anda, pengurus koperasi berencana membuka unit usaha penjualan sembako dan gas elpiji, padahal unit usaha yang sama sudah dijalankan oleh BUMDes. Pengurus BUMDes merasa usahanya akan tersaingi, sementara kepala desa meminta Anda memberikan jalan keluar. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memfasilitasi pertemuan bersama untuk memetakan unit usaha dan menyepakati pembagian peran yang saling melengkapi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengundang narasumber dari dinas koperasi provinsi untuk memberikan sosialisasi regulasi kepada pengurus kedua lembaga.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menyusun kajian perbandingan potensi usaha koperasi dan BUMDes, kemudian menyerahkannya kepada kepala desa sebagai bahan keputusan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Menyarankan koperasi memilih bidang usaha baru yang belum dijalankan BUMDes agar perbedaan pendapat cepat mereda.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan perbedaan pendapat tersebut kepada pimpinan dinas agar diberikan arahan penyelesaian secara resmi.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Pertemuan bersama membantu mencegah persaingan usaha dan menyepakati pembagian peran yang saling mendukung."
+    },
+    {
+      "number": 75,
+      "subtest": "TKP",
+      "orderInSubtest": 10,
+      "text": "Anda adalah perencana di Bappeda yang ditugasi menyusun rencana aksi percepatan penurunan stunting. Anda membutuhkan data balita berisiko dari dinas kesehatan, data akses air bersih dari dinas PU, dan data keluarga miskin dari dinas sosial. Ternyata setiap dinas memiliki format, kode wilayah, dan periode pembaruan yang berbeda, serta pengirimannya kerap terlambat. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memanfaatkan relasi pribadi dengan staf di tiap dinas agar data dapat dikirim lebih cepat sambil menunggu surat resmi.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Mengirimkan surat permintaan resmi disertai templat isian yang seragam beserta tenggat waktu pengisian kepada setiap dinas.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Mengolah sendiri data dari publikasi BPS dan laporan tahunan dinas agar penyusunan rencana aksi tetap sesuai jadwal.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Meminta pimpinan Bappeda menyurati kepala dinas terkait agar pengiriman data diprioritaskan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Mengajak pengelola data tiap dinas menyepakati format dan jadwal pembaruan bersama dalam kerangka Satu Data.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Format dan jadwal bersama membuat data lintas dinas lebih seragam dan dapat diperbarui."
+    },
+    {
+      "number": 76,
+      "subtest": "TKP",
+      "orderInSubtest": 11,
+      "text": "Dinas tempat Anda bekerja menjalin kerja sama dengan sebuah universitas untuk program KKN tematik desa digital. Saat memaparkan rencana, kelompok mahasiswa mengusulkan pembuatan aplikasi pemasaran berbasis kecerdasan buatan. Padahal, hasil pemetaan dinas menunjukkan sebagian besar pelaku usaha desa belum memiliki foto produk dan pencatatan keuangan sederhana. Sebagai pejabat penghubung, sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyampaikan masukan tertulis kepada dosen pembimbing agar rancangan program mahasiswa disesuaikan dengan prioritas desa.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Mengajak mahasiswa berdialog dengan perangkat desa dan pelaku usaha untuk menyelaraskan rancangan program dengan kebutuhan nyata warga.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Memberikan daftar kebutuhan desa yang telah disusun dinas agar mahasiswa memilih salah satu program untuk dijalankan.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Mengusulkan kepada pimpinan agar kerja sama periode berikutnya dilakukan dengan kampus yang memiliki program lebih aplikatif.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Mempersilakan mahasiswa melanjutkan rancangannya sebagai bahan pembelajaran, lalu menyiapkan program pendamping dinas sesuai kebutuhan desa.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Rancangan diselaraskan dengan kebutuhan warga supaya program tepat guna dan bisa diterima."
+    },
+    {
+      "number": 77,
+      "subtest": "TKP",
+      "orderInSubtest": 12,
+      "text": "Anda dikenal sebagai pegawai yang mahir mengolah peta digital berbasis Sistem Informasi Geografis. Kepala bidang lain meminta bantuan Anda selama dua minggu untuk memetakan lokasi rawan longsor yang akan dipaparkan kepada gubernur. Pada saat yang sama, Anda sedang menyelesaikan laporan pemetaan aset daerah yang tenggatnya akhir bulan ini. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membagikan tutorial dan berkas contoh pemetaan agar staf bidang tersebut dapat mengerjakannya secara mandiri.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Merekomendasikan pegawai lain yang juga memahami pemetaan agar bidang tersebut segera mendapatkan bantuan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Membantu bidang tersebut di luar jam kerja agar target pekerjaan unit sendiri tetap terpenuhi.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Menyarankan kepala bidang tersebut mengajukan permintaan resmi melalui pimpinan unit Anda agar penugasan tercatat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Memetakan prioritas, lalu menyepakati jadwal bantuan yang realistis dengan atasan dan bidang peminta.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Prioritas dan jadwal disepakati agar bantuan lintas bidang tetap realistis tanpa mengabaikan tugas utama."
+    },
+    {
+      "number": 78,
+      "subtest": "TKP",
+      "orderInSubtest": 13,
+      "text": "Anda adalah ketua tim lintas instansi penataan kawasan permukiman kumuh yang melibatkan dinas perumahan, dinas sosial, kelurahan, dan perwakilan sebuah BUMN penyalur dana tanggung jawab sosial. Dalam tiga rapat terakhir, perwakilan BUMN selalu berhalangan hadir sehingga beberapa keputusan terkait pendanaan tertunda. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengirimkan notulen dan pembagian tugas setelah setiap rapat agar perwakilan tersebut tetap mengikuti perkembangan tim.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Menemui perwakilan BUMN secara langsung untuk memahami kendalanya dan menyepakati pola koordinasi yang sesuai.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Mengirimkan surat kepada pimpinan BUMN agar menunjuk perwakilan lain yang memiliki waktu lebih longgar.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Menjadwalkan ulang rapat pada waktu yang lebih fleksibel berdasarkan hasil jajak pendapat seluruh anggota tim lintas instansi.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Melanjutkan program bersama anggota yang aktif agar target penataan kawasan tetap tercapai sesuai jadwal.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Pertemuan langsung menggali kendala mitra dan membuka jalan untuk menyepakati koordinasi baru."
+    },
+    {
+      "number": 79,
+      "subtest": "TKP",
+      "orderInSubtest": 14,
+      "text": "Anda adalah panitia festival budaya tahunan dari dinas pariwisata. Dua minggu sebelum acara, perwakilan komunitas seni lokal datang dan menyampaikan kekecewaan karena merasa hanya dijadikan pengisi acara tanpa dilibatkan dalam perencanaan. Mereka mempertimbangkan untuk menarik diri, padahal penampilan mereka menjadi daya tarik utama festival. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyampaikan permohonan maaf, lalu menjelaskan latar belakang perencanaan serta peran yang masih dapat diisi oleh komunitas.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Memberikan stan khusus secara gratis bagi komunitas sebagai bentuk apresiasi atas dukungan mereka selama ini.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Mengundang perwakilan komunitas ke dalam rapat panitia inti dan membuka ruang usulan agar festival menjadi milik bersama.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Meminta tokoh masyarakat setempat menjembatani komunikasi dengan komunitas agar kesalahpahaman segera terurai.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Mencatat masukan komunitas sebagai bahan evaluasi agar keterlibatan mereka direncanakan sejak awal pada festival tahun depan.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Komunitas dilibatkan dalam keputusan sehingga festival mencerminkan kepemilikan bersama."
+    },
+    {
+      "number": 80,
+      "subtest": "TKP",
+      "orderInSubtest": 15,
+      "text": "Anda baru dimutasi ke Biro Kerja Sama dan langsung ditunjuk sebagai penghubung program pengembangan talenta digital bersama sebuah kementerian, dua universitas, dan asosiasi industri. Program akan dimulai sebulan lagi, sementara Anda belum mengenal satu pun pemangku kepentingan tersebut dan pejabat sebelumnya telah memasuki masa pensiun. Langkah awal Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyelenggarakan rapat perdana bersama seluruh mitra sekaligus untuk memperkenalkan diri dan menyampaikan rencana program.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Mempelajari dokumen kerja sama, lalu menghubungi tiap mitra untuk berkenalan dan menyepakati jalur koordinasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Meminta pejabat sebelumnya berbagi informasi tentang karakter dan kebutuhan setiap mitra.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Menyusun rencana program secara rinci terlebih dahulu agar Anda memiliki bahan yang matang ketika pertama kali bertemu para mitra.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Meminta atasan mendampingi Anda pada setiap pertemuan awal dengan mitra hingga Anda memahami pola kerja sama tersebut.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Mempelajari kesepakatan dan membangun jalur komunikasi sejak awal membantu koordinasi lintas mitra."
+    },
+    {
+      "number": 81,
+      "subtest": "TKP",
+      "orderInSubtest": 16,
+      "text": "Anda adalah tenaga gizi di puskesmas. Tingkat kehadiran balita di posyandu wilayah Anda terus menurun, padahal angka stunting masih tinggi. Hasil pengamatan menunjukkan warga lebih percaya pada nasihat tokoh agama dan pengurus PKK dibandingkan petugas kesehatan, serta sebagian ibu bekerja di pabrik pada pagi hari. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengusulkan kepada camat agar kehadiran rutin di posyandu dijadikan salah satu syarat pengurusan layanan administrasi kependudukan tertentu.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Menyediakan hadiah sederhana bagi ibu yang rutin membawa balitanya ke posyandu setiap bulan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menggandeng tokoh agama, pengurus PKK, dan kader dalam gerakan bersama agar pesan gizi disampaikan sosok tepercaya.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mengadakan kunjungan rumah bersama kader posyandu ke keluarga yang memiliki balita berisiko stunting.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Menyebarkan materi edukasi gizi yang menarik melalui media sosial puskesmas, grup percakapan warga, dan papan informasi di balai desa.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Tokoh yang dipercaya warga membantu menyampaikan pesan gizi dan membangun kepercayaan."
+    },
+    {
+      "number": 82,
+      "subtest": "TKP",
+      "orderInSubtest": 17,
+      "text": "Anda adalah petugas dinas kesehatan yang ditempatkan di sebuah kabupaten dengan masyarakat adat yang kuat. Jadwal imunisasi kejar untuk balita telah ditetapkan secara nasional, tetapi ternyata bertepatan dengan upacara adat tahunan selama tiga hari yang wajib diikuti seluruh keluarga. Kepala dinas meminta capaian imunisasi bulan ini tetap memenuhi target. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Meminta arahan dinas provinsi mengenai kemungkinan perubahan jadwal karena target imunisasi telah ditetapkan secara nasional.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Melaksanakan imunisasi sesuai jadwal dengan petugas tambahan agar warga yang selesai mengikuti upacara tetap dapat terlayani.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Membuka pos imunisasi di sekitar lokasi upacara sambil menghadiri upacara sebagai bentuk penghormatan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Berdiskusi dengan tetua adat untuk menentukan waktu yang selaras dan mengajak mereka mendukung imunisasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Menggeser jadwal imunisasi setelah upacara adat selesai dan menginformasikan perubahan tersebut kepada kepala dinas.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Berdialog dengan tetua menghormati adat sekaligus mencari cara agar imunisasi tetap terlaksana."
+    },
+    {
+      "number": 83,
+      "subtest": "TKP",
+      "orderInSubtest": 18,
+      "text": "Anda adalah koordinator piket pelayanan di unit yang beroperasi setiap hari, termasuk saat libur nasional. Tahun ini, hari raya Idulfitri dan Nyepi berdekatan, sementara libur Natal juga akan dijadwalkan pada akhir tahun. Pegawai di unit Anda menganut agama yang beragam dan beberapa di antaranya harus mudik ke luar pulau. Langkah Anda dalam menyusun jadwal piket adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengikuti pola jadwal piket tahun sebelumnya karena sudah disetujui pimpinan dan terbukti berjalan lancar.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Menyusun jadwal bergiliran yang memberi keleluasaan bagi yang merayakan hari besar dan mengumumkannya secara terbuka.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menawarkan diri bertugas piket pada hari besar agama lain sebagai bentuk dukungan kepada rekan yang merayakannya.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Membagi jadwal piket melalui undian agar setiap pegawai memperoleh kesempatan yang sama.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Meminta setiap pegawai mengajukan tanggal piket yang diinginkan, kemudian menyesuaikan jadwal berdasarkan urutan waktu pengajuan yang masuk.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Jadwal bergiliran memberi ruang bagi pegawai merayakan hari besar sambil menjaga layanan tetap berjalan."
+    },
+    {
+      "number": 84,
+      "subtest": "TKP",
+      "orderInSubtest": 19,
+      "text": "Di grup percakapan kantor, seorang rekan membagikan video berdurasi pendek yang menuding pegawai dari suku tertentu sebagai penyebab lambatnya pelayanan di instansi lain. Video tersebut belum jelas sumbernya, tetapi sudah memancing beberapa komentar bernada sinis. Dua rekan Anda yang berasal dari suku tersebut juga merupakan anggota grup. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Melaporkan unggahan tersebut kepada atasan agar diberikan arahan resmi kepada seluruh pegawai.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Mengirimkan tautan situs cek fakta resmi ke grup agar anggota dapat memeriksa kebenaran video secara mandiri.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Mengajak anggota grup menahan diri, membagikan hasil verifikasi resmi, dan meminta pengelola grup menertibkan konten.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Menghubungi pengirim secara pribadi untuk menjelaskan bahwa video tersebut belum terverifikasi dan berpotensi memicu perpecahan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Menyimpan tangkapan layar percakapan sebagai bukti apabila di kemudian hari dibutuhkan untuk proses klarifikasi oleh pihak berwenang.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Menahan penyebaran konten yang belum terverifikasi dan meminta moderasi mencegah prasangka berbasis suku."
+    },
+    {
+      "number": 85,
+      "subtest": "TKP",
+      "orderInSubtest": 20,
+      "text": "Seorang pegawai baru dari luar daerah bergabung di unit Anda. Logat bahasa daerahnya yang kental sering menjadi bahan candaan rekan-rekan saat rapat. Meskipun ia tersenyum, Anda memperhatikan ia mulai jarang berbicara dan memilih makan siang sendirian. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mendekati pegawai baru tersebut secara pribadi untuk memberikan dukungan agar ia lebih nyaman bekerja.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Menyarankan pegawai baru tersebut menggunakan bahasa Indonesia baku selama di kantor agar terhindar dari candaan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Membantu pegawai baru mempelajari istilah bahasa setempat agar komunikasinya dengan rekan kerja lebih lancar.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Mengajak pegawai baru terlibat dalam kegiatan tim sekaligus mengingatkan rekan untuk menghargai keberagaman bahasa.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Mengusulkan kepada atasan agar diadakan kegiatan kebersamaan seperti makan siang bersama atau olahraga rutin bagi seluruh pegawai unit.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Menghargai bahasa dan mengajak pegawai baru berpartisipasi membangun suasana kerja yang inklusif."
+    },
+    {
+      "number": 86,
+      "subtest": "TKP",
+      "orderInSubtest": 21,
+      "text": "Anda adalah kepala asrama di sebuah Sekolah Rakyat yang siswanya berasal dari berbagai daerah dan latar budaya. Suatu malam, terjadi pertengkaran antara dua kelompok siswa yang dipicu saling ejek tentang kebiasaan makan dan bahasa daerah masing-masing. Pertengkaran sempat menarik perhatian siswa lain hingga suasana asrama memanas. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengundang orang tua siswa untuk membicarakan penyelesaian perselisihan secara kekeluargaan.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Memindahkan kamar sebagian siswa agar kedua kelompok memiliki ruang untuk menenangkan diri.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Memberikan pembinaan kepada kedua kelompok dan meminta wali asrama memantau perkembangan hubungan mereka.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Menyusun tata tertib asrama yang lebih rinci mengenai sanksi bagi siswa yang terlibat perselisihan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Mempertemukan siswa yang berselisih untuk berdialog, lalu merancang kegiatan asrama lintas daerah.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Dialog menyelesaikan konflik, sedangkan kegiatan lintas daerah membantu mencegah pengulangan."
+    },
+    {
+      "number": 87,
+      "subtest": "TKP",
+      "orderInSubtest": 22,
+      "text": "Anda adalah pejabat teknis di dinas pekerjaan umum yang ditugasi membangun embung untuk mengatasi kekeringan di sebuah desa. Lahan yang telah ditetapkan ternyata berbatasan dengan hutan kecil yang dianggap keramat oleh masyarakat adat setempat. Para tetua adat menyampaikan keberatan, sementara sebagian warga lain mendesak agar pembangunan segera dimulai. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Berdialog dengan masyarakat adat untuk memahami nilai kawasan dan bersama mencari alternatif lokasi atau desain.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengkaji ulang lokasi bersama tim teknis dan menyiapkan beberapa alternatif sebelum disampaikan kepada masyarakat.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menyampaikan keberatan masyarakat kepada pimpinan proyek agar diputuskan langkah selanjutnya.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Melibatkan tokoh adat dalam ritual peletakan batu pertama sebagai bentuk penghormatan terhadap kearifan lokal.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Menjelaskan kepada masyarakat bahwa status lahan telah sah milik pemerintah dan pembangunan embung memberi manfaat bagi seluruh warga.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Dialog dengan masyarakat adat menghormati nilai setempat dan membuka solusi pembangunan yang dapat diterima."
+    },
+    {
+      "number": 88,
+      "subtest": "TKP",
+      "orderInSubtest": 23,
+      "text": "Tim Anda baru saja kedatangan seorang analis kebijakan penyandang disabilitas netra yang memiliki keahlian kuat di bidang regulasi. Besok, tim akan mengadakan rapat penting yang biasanya menggunakan paparan slide berisi grafik dan tabel. Anda ditunjuk sebagai penanggung jawab penyiapan rapat. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membacakan dan menjelaskan isi grafik secara lisan selama rapat agar rekan tersebut dapat mengikuti pembahasan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Meminta salah satu anggota tim duduk di sebelahnya untuk membisikkan dan menjelaskan isi materi selama rapat berlangsung.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Mengirimkan ringkasan hasil rapat lengkap dengan uraian tabel dan grafik kepada rekan tersebut setelah rapat selesai.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Mengusulkan kepada bagian umum agar instansi mengadakan pelatihan kesadaran disabilitas bagi seluruh pegawai.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Menanyakan langsung dukungan yang ia butuhkan, lalu menyiapkan materi dalam format yang dapat diakses pembaca layar.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Menanyakan kebutuhan langsung dan menyiapkan format aksesibel mendukung partisipasi setara."
+    },
+    {
+      "number": 89,
+      "subtest": "TKP",
+      "orderInSubtest": 24,
+      "text": "Anda adalah penyuluh pertanian di sebuah desa yang menjunjung tinggi tradisi berbagi hasil panen. Setelah panen raya berhasil berkat pendampingan Anda, kelompok tani datang ke kantor membawa beberapa karung beras dan buah-buahan sebagai ungkapan terima kasih. Mereka menyebut pemberian itu sebagai adat desa yang selalu dilakukan kepada orang yang dihormati. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengembalikan pemberian dengan halus sambil menjelaskan bahwa layanan penyuluhan merupakan tugas yang telah dibiayai negara.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Berterima kasih, menjelaskan aturan gratifikasi dengan santun, lalu mengusulkan hasil panen dinikmati bersama kelompok tani.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menerima pemberian tersebut demi menjaga perasaan warga, kemudian melaporkannya kepada unit pengendalian gratifikasi instansi.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Menerima pemberian lalu membagikannya kepada rekan-rekan di kantor agar manfaatnya dirasakan bersama.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Menerima pemberian karena merupakan tradisi masyarakat setempat dan nilainya tergolong kecil.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Menolak gratifikasi dengan santun sambil mengalihkan pemberian ke manfaat bersama menjaga integritas dan hubungan baik."
+    },
+    {
+      "number": 90,
+      "subtest": "TKP",
+      "orderInSubtest": 25,
+      "text": "Anda menerima email berlogo instansi dengan judul \"Pembaruan Wajib Akun Kepegawaian\". Email tersebut meminta Anda mengklik tautan dan memasukkan NIP serta kata sandi paling lambat hari ini agar akun tidak dinonaktifkan. Alamat pengirim mirip dengan domain resmi, tetapi terdapat perbedaan satu huruf. Beberapa rekan mengaku menerima email serupa. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membalas email tersebut untuk menanyakan identitas pengirim, unit kerjanya, dan tujuan permintaan pembaruan data kepegawaian.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Mengingatkan rekan satu ruangan agar berhati-hati terhadap email dengan ciri serupa dan memeriksa alamat pengirim sebelum mengklik tautan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menghapus email tersebut dan segera mengganti kata sandi akun Anda sebagai langkah pengamanan pribadi.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Memverifikasi keaslian email melalui kanal resmi tim TI dan melaporkannya agar seluruh pegawai diperingatkan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Meneruskan email tersebut kepada atasan untuk meminta pertimbangan sebelum mengambil tindakan.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Verifikasi melalui tim TI dan klarifikasi berbukti mencegah disinformasi menyebar."
+    },
+    {
+      "number": 91,
+      "subtest": "TKP",
+      "orderInSubtest": 26,
+      "text": "Anda adalah pengelola sistem aplikasi perizinan daerah. Pagi ini, server aplikasi terkena serangan ransomware sehingga sebagian basis data terenkripsi dan layanan berhenti total. Pelaku meminta tebusan dalam bentuk mata uang kripto dengan imbalan kunci dekripsi. Pimpinan panik karena ratusan pemohon izin menunggu dan media mulai memberitakan gangguan tersebut. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghubungi vendor pengembang aplikasi agar segera datang dan memperbaiki sistem yang terdampak.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Mengusulkan kepada pimpinan untuk membayar tebusan agar layanan segera pulih dan data masyarakat kembali utuh.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Mengisolasi server terdampak, memulihkan layanan dari cadangan terakhir, dan melaporkan insiden kepada BSSN.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mengaktifkan layanan manual sementara di loket perizinan agar masyarakat tetap terlayani selama sistem sedang dipulihkan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan insiden kepada BSSN dan menunggu arahan teknis sebelum melakukan tindakan pemulihan apa pun.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Pendampingan sebaya mengatasi kendala saat ini sekaligus memberi masukan untuk memperbaiki panduan."
+    },
+    {
+      "number": 92,
+      "subtest": "TKP",
+      "orderInSubtest": 27,
+      "text": "Atasan meminta Anda menyusun naskah rekomendasi kebijakan bantuan sosial dalam waktu dua hari. Ia menyarankan Anda memanfaatkan aplikasi kecerdasan buatan generatif agar lebih cepat. Bahan yang tersedia berupa laporan evaluasi dan tabel penerima bantuan yang memuat nama, NIK, dan alamat warga. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Memasukkan seluruh bahan pendukung ke aplikasi AI agar hasil analisis lebih lengkap dan sesuai konteks.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Menyusun naskah secara manual dengan bantuan referensi resmi agar keamanan data dan akurasi isi lebih terjamin.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menggunakan AI untuk menyusun naskah lengkap, lalu meminta rekan kerja memeriksa ulang sebelum diserahkan kepada atasan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Memakai AI untuk kerangka dan bahasa naskah dengan data yang dianonimkan, lalu memverifikasi isinya secara mandiri.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Menanyakan kepada atasan aplikasi AI yang direkomendasikan instansi sebelum mulai bekerja.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Membatasi akses segera melindungi data pribadi, lalu pelaporan memungkinkan penanganan insiden."
+    },
+    {
+      "number": 93,
+      "subtest": "TKP",
+      "orderInSubtest": 28,
+      "text": "Anda bekerja di bagian hubungan masyarakat pemerintah provinsi. Sebuah video yang memperlihatkan gubernur seolah-olah mengajak warga berinvestasi di sebuah platform tertentu viral di media sosial. Tim Anda menduga video tersebut merupakan rekayasa deepfake, sementara sejumlah warga sudah mentransfer dana. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Membalas komentar warganet satu per satu untuk menjelaskan bahwa video tersebut merupakan rekayasa.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Memverifikasi keaslian video bersama tim TI, lalu menerbitkan klarifikasi resmi beserta buktinya di semua kanal.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menyiapkan video pernyataan langsung dari gubernur untuk diunggah secepatnya sebagai bantahan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Memantau perkembangan percakapan warganet dan pemberitaan media terlebih dahulu sebelum menentukan bentuk respons yang tepat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan konten tersebut kepada platform media sosial dan Komdigi agar segera diturunkan sebelum menjangkau lebih banyak warga.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Passphrase adalah kredensial pribadi; proses resmi menjaga keabsahan tanda tangan elektronik."
+    },
+    {
+      "number": 94,
+      "subtest": "TKP",
+      "orderInSubtest": 29,
+      "text": "Instansi Anda menerapkan aplikasi persuratan elektronik SRIKANDI untuk menggantikan surat manual. Sebagian pegawai senior masih kesulitan dan sering meminta Anda, pegawai muda yang mahir teknologi, untuk mengoperasikan aplikasi atas nama mereka. Akibatnya, pekerjaan utama Anda mulai tertunda, sementara pimpinan menargetkan seluruh surat sudah elektronik bulan depan. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengusulkan kepada pimpinan agar diadakan pelatihan resmi secara berkala dengan narasumber dari pengelola aplikasi SRIKANDI.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Membantu mengoperasikan aplikasi untuk rekan senior yang kesulitan agar pekerjaan unit tetap lancar.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Menyusun panduan bergambar yang mudah dipahami dan membagikannya kepada seluruh rekan kerja.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Mengusulkan agar penggunaan aplikasi dijadikan indikator penilaian kinerja supaya seluruh pegawai termotivasi.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Menawarkan pendampingan sebaya secara bertahap sambil mencatat kendala untuk usulan perbaikan panduan aplikasi.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Melaporkan kesalahan dan mengirim ralat secara resmi menjaga akurasi serta akuntabilitas laporan."
+    },
+    {
+      "number": 95,
+      "subtest": "TKP",
+      "orderInSubtest": 30,
+      "text": "Saat mencari referensi di internet, Anda menemukan bahwa sebuah berkas spreadsheet berisi nama, NIK, dan nomor telepon ribuan penerima bantuan dapat diakses publik melalui tautan penyimpanan awan. Berkas tersebut dibuat oleh rekan Anda di bidang lain untuk keperluan verifikasi data bulan lalu. Tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Melaporkan temuan tersebut kepada atasan langsung beserta tautan berkasnya agar ditangani sesuai kewenangan yang berlaku.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Menghubungi rekan pembuat berkas agar segera mengubah pengaturan akses berkas menjadi terbatas.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Segera membatasi akses tautan bersama pemilik berkas dan melaporkannya kepada pengelola keamanan informasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mengingatkan seluruh pegawai melalui grup kantor agar lebih berhati-hati dalam membagikan dokumen di internet.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Mengunduh salinan berkas sebagai bukti, kemudian melaporkannya kepada atasan.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Mengklarifikasi prioritas dan tenggat membantu atasan menentukan urutan kerja secara terbuka."
+    },
+    {
+      "number": 96,
+      "subtest": "TKP",
+      "orderInSubtest": 31,
+      "text": "Pimpinan Anda akan bertugas ke luar negeri selama sepuluh hari, sementara banyak surat dan dokumen yang harus ditandatangani secara elektronik. Ia menitipkan passphrase tanda tangan elektroniknya kepada Anda selaku sekretaris agar Anda dapat menandatangani dokumen mendesak atas namanya. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjelaskan dengan santun bahwa passphrase bersifat pribadi, lalu membantu mengatur penandatanganan melalui gawai pimpinan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Menyiapkan seluruh dokumen dalam aplikasi sehingga pimpinan cukup memeriksa dan menandatanganinya saat memiliki waktu luang.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Mengusulkan agar pimpinan menunjuk pejabat pelaksana harian selama beliau bertugas ke luar negeri.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Menerima passphrase tersebut dan menyimpannya dengan aman agar dokumen dapat ditandatangani tepat waktu.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Menerima amanah tersebut sambil mencatat setiap dokumen yang ditandatangani untuk dilaporkan kepada pimpinan.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Mengungkap konflik kepentingan dan meminta panel lain menjaga seleksi tetap objektif."
+    },
+    {
+      "number": 97,
+      "subtest": "TKP",
+      "orderInSubtest": 32,
+      "text": "Tiga hari setelah laporan realisasi anggaran triwulan dikirim ke kementerian, Anda menyadari ada kesalahan input pada salah satu tabel sehingga angka serapan anggaran tercatat lebih tinggi dari kondisi sebenarnya. Kesalahan tersebut murni berasal dari kelalaian Anda. Belum ada pihak lain yang menyadarinya, dan laporan itu akan menjadi dasar alokasi anggaran tahap berikutnya. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Meningkatkan ketelitian pada laporan selanjutnya dengan membuat daftar periksa yang lebih rinci.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Memperbaiki data dan mengirimkan versi terbaru kepada kementerian disertai penjelasan singkat.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Mencatat koreksi tersebut untuk disampaikan pada periode pelaporan berikutnya agar data tetap konsisten.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Menghubungi staf kementerian yang Anda kenal untuk menanyakan apakah data tersebut sudah diolah.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Segera melaporkan kesalahan kepada atasan, lalu mengirimkan ralat resmi kepada kementerian.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Tetap sopan sambil menegaskan netralitas ASN mencegah keberpihakan dalam layanan publik."
+    },
+    {
+      "number": 98,
+      "subtest": "TKP",
+      "orderInSubtest": 33,
+      "text": "Anda sedang menyelesaikan kajian evaluasi program yang harus diserahkan kepada kepala dinas lusa. Tiba-tiba atasan langsung meminta Anda menyiapkan bahan paparan untuk kunjungan kerja anggota DPRD esok pagi, yang sebenarnya merupakan tugas bidang lain yang stafnya sedang cuti. Kedua tugas tersebut sama-sama membutuhkan waktu yang cukup panjang. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengonfirmasi prioritas kepada atasan dengan menyampaikan tenggat kajian, lalu menjadwalkan penyelesaian keduanya.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mengerjakan bahan paparan sambil meminta bantuan rekan satu tim untuk melanjutkan sebagian penyusunan kajian evaluasi Anda.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menyelesaikan kajian evaluasi terlebih dahulu karena tenggatnya sudah ditetapkan lebih awal.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Menyelesaikan kedua tugas dengan lembur selama beberapa hari ke depan agar seluruh target pekerjaan dapat tercapai tepat waktu.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Mengerjakan bahan paparan terlebih dahulu karena merupakan perintah langsung dari pimpinan.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Mengakui kontribusi secara terbuka adil bagi rekan dan tetap memberi ruang kontribusi nyata."
+    },
+    {
+      "number": 99,
+      "subtest": "TKP",
+      "orderInSubtest": 34,
+      "text": "Anda ditunjuk sebagai salah satu penilai wawancara dalam seleksi PPPK di instansi Anda. Saat membaca daftar peserta, Anda mendapati bahwa salah satu peserta adalah sepupu Anda sendiri yang dijadwalkan diwawancarai oleh panel Anda. Seleksi akan dimulai dua hari lagi dan jumlah penilai terbatas. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menilai sepupu Anda secara objektif sesuai rubrik dan meminta penilai lain turut menilai sebagai pembanding.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Menyampaikan hubungan keluarga itu kepada ketua panitia dan meminta peserta tersebut dinilai oleh panel lain.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menyampaikan kepada sepupu Anda agar mempersiapkan diri sebaik mungkin karena penilaian akan dilakukan secara ketat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Menilai sepupu Anda dengan standar yang lebih ketat dibandingkan peserta lain agar terhindar dari tuduhan berpihak.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Mengundurkan diri dari seluruh tugas kepanitiaan agar proses seleksi bebas dari keraguan pihak mana pun.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Diskusi dengan atasan dan alih tugas menyeimbangkan pengembangan kompetensi dengan kesinambungan layanan."
+    },
+    {
+      "number": 100,
+      "subtest": "TKP",
+      "orderInSubtest": 35,
+      "text": "Menjelang pemilihan kepala desa serentak, salah satu calon yang merupakan kerabat atasan Anda berkunjung ke kantor kecamatan. Ia menyapa para pegawai dengan ramah dan mengajak semua yang hadir berfoto bersama sambil menunjukkan simbol nomor urutnya untuk diunggah ke media sosial. Beberapa rekan Anda tampak ragu. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menghubungi atasan untuk menanyakan bagaimana sebaiknya pegawai menyikapi ajakan tersebut.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Mengingatkan rekan-rekan pegawai tentang aturan netralitas ASN melalui pesan singkat agar bersikap hati-hati.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menyambut tamu dengan sopan, menjelaskan kewajiban netralitas ASN, lalu memohon izin melanjutkan pelayanan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Berfoto bersama dengan pose biasa agar suasana tetap akrab dan hubungan baik tetap terjaga.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Berfoto bersama sesuai permintaan calon sebagai bentuk penghormatan kepada tamu kantor.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Data disampaikan jujur, lalu penyebab dan langkah perbaikan membuat paparan tetap bertanggung jawab."
+    },
+    {
+      "number": 101,
+      "subtest": "TKP",
+      "orderInSubtest": 36,
+      "text": "Inovasi aplikasi antrean daring yang Anda rancang bersama dua rekan terpilih mewakili instansi dalam kompetisi inovasi pelayanan publik tingkat nasional. Saat menyusun proposal, seorang rekan senior yang hanya sesekali memberi masukan meminta agar namanya dicantumkan sebagai anggota inti tim. Ia beralasan hal itu penting untuk angka kreditnya. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjelaskan kontribusi setiap anggota secara terbuka dan menawarkan peran nyata pada tahap implementasi.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Mencantumkan namanya sebagai anggota inti tim karena ia lebih senior dan selama ini banyak membimbing Anda dalam bekerja.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "C",
+          "text": "Menyerahkan keputusan pencantuman nama kepada atasan agar penilaian kontribusi lebih objektif.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Mencantumkan nama rekan senior tersebut pada bagian ucapan terima kasih sesuai masukan yang pernah ia berikan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Mencantumkan namanya sebagai anggota tim agar hubungan kerja tetap harmonis.",
+          "images": [],
+          "point": 2
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Dialog pribadi memberi ruang koreksi tanpa mempermalukan; pelaporan menjadi langkah lanjutan jika perilaku berlanjut."
+    },
+    {
+      "number": 102,
+      "subtest": "TKP",
+      "orderInSubtest": 37,
+      "text": "Anda memperoleh informasi beasiswa tugas belajar S2 yang sangat sesuai dengan bidang pekerjaan Anda. Namun, unit tempat Anda bekerja sedang kekurangan pegawai karena dua orang baru saja pensiun, dan Anda memegang beberapa pekerjaan penting. Batas pendaftaran beasiswa tinggal seminggu lagi. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menunda pendaftaran beasiswa hingga unit memperoleh tambahan pegawai baru.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "B",
+          "text": "Mendaftar beasiswa terlebih dahulu, kemudian memikirkan pengaturan pekerjaan di unit apabila nanti dinyatakan lolos seleksi.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Mendiskusikan rencana studi dengan atasan sambil menyiapkan alih tugas agar layanan unit tetap berjalan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Mencari program kelas jarak jauh atau akhir pekan agar Anda tetap dapat bekerja sambil menempuh studi.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Merekomendasikan rekan lain yang bebannya lebih ringan untuk mengikuti beasiswa tersebut.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Melibatkan siswa, guru BK, orang tua, dan pihak terkait memberi pendampingan menyeluruh serta tindak lanjut."
+    },
+    {
+      "number": 103,
+      "subtest": "TKP",
+      "orderInSubtest": 38,
+      "text": "Anda diminta pimpinan memaparkan capaian program penurunan angka pengangguran di hadapan DPRD esok hari. Data terbaru menunjukkan capaian tahun ini masih berada di bawah target karena beberapa kegiatan pelatihan kerja tertunda. Rekan Anda menyarankan agar paparan dikemas sedemikian rupa supaya kinerja instansi tetap terlihat baik. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Meminta pimpinan menunda pemaparan hingga kegiatan yang tertunda terlaksana dan capaian meningkat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Menyajikan capaian beserta perbandingan dengan daerah lain yang memiliki kondisi serupa sebagai konteks.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Menonjolkan program yang berhasil terlebih dahulu, lalu menyampaikan capaian yang belum tercapai di bagian akhir.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "D",
+          "text": "Menggunakan proyeksi capaian akhir tahun agar angka yang dipaparkan terlihat lebih optimis.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "E",
+          "text": "Menyajikan capaian apa adanya disertai analisis penyebab dan rencana perbaikan yang terukur.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Keputusan berbasis pemeriksaan dan koordinasi membantu mencegah kegiatan yang berisiko memecah masyarakat."
+    },
+    {
+      "number": 104,
+      "subtest": "TKP",
+      "orderInSubtest": 39,
+      "text": "Seorang rekan kerja yang dikenal rajin dan religius belakangan sering membagikan konten di grup kantor yang menyatakan bahwa Pancasila dan sistem demokrasi bertentangan dengan ajaran agama. Ia juga mulai mengajak beberapa pegawai muda mengikuti kajian tertutup di luar jam kerja. Beberapa rekan merasa tidak nyaman, tetapi enggan menegur karena menghormatinya. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menjaga jarak dari rekan tersebut agar Anda terhindar dari pengaruh pemikirannya.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Melaporkan konten yang dibagikan rekan tersebut kepada atasan agar segera dilakukan pembinaan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "C",
+          "text": "Mengajak para pegawai muda mengikuti kajian keagamaan yang moderat dan terbuka yang diselenggarakan di lingkungan kantor.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Berdiskusi pribadi dengan rekan tersebut, menyampaikan pandangan moderat, dan melapor kepada atasan bila berlanjut.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Membagikan materi wawasan kebangsaan dan pandangan tokoh agama yang moderat di grup kantor sebagai penyeimbang informasi.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Dialog kekeluargaan memberi kesempatan klarifikasi; pelaporan diperlukan jika ajakan yang meresahkan berlanjut."
+    },
+    {
+      "number": 105,
+      "subtest": "TKP",
+      "orderInSubtest": 40,
+      "text": "Anda adalah guru di sebuah SMP negeri. Saat razia gawai, wali kelas menemukan bahwa seorang siswa kelas VIII tergabung dalam grup percakapan sebuah gim daring yang kerap membagikan konten kekerasan dan ajakan bergabung dengan kelompok ekstrem. Siswa tersebut dikenal pendiam dan belakangan sering menyendiri. Sebagai guru yang dekat dengan siswa tersebut, tindakan Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengajak siswa bicara dari hati ke hati, melibatkan guru BK dan orang tua, serta melaporkan akun perekrut.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "B",
+          "text": "Menghubungi orang tua siswa agar memperketat pengawasan penggunaan gawai di rumah.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Menyita gawai siswa untuk sementara waktu agar ia terputus dari grup tersebut.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Menyampaikan temuan tersebut kepada kepala sekolah beserta bukti tangkapan layar agar ditangani sesuai prosedur sekolah.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "E",
+          "text": "Memberikan edukasi literasi digital tentang bahaya konten ekstrem dan modus perekrutan daring kepada seluruh siswa di kelas.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "A",
+      "explanation": "Laporan harus diverifikasi dengan bukti sah dan diproses sesuai aturan serta hak klarifikasi."
+    },
+    {
+      "number": 106,
+      "subtest": "TKP",
+      "orderInSubtest": 41,
+      "text": "Anda adalah pengelola gedung pertemuan milik pemerintah daerah. Sebuah yayasan mengajukan permohonan penggunaan gedung untuk acara seminar keagamaan. Setelah ditelusuri, salah satu pembicara yang tercantum pernah menyampaikan ceramah yang menyebut kelompok tertentu sebagai musuh dan mengajak menolak dasar negara. Persyaratan administrasi permohonan tersebut sudah lengkap. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Meminta panitia menyerahkan materi dan susunan acara secara rinci sebagai bahan pertimbangan pemberian izin.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Memberikan izin dengan syarat panitia menandatangani surat pernyataan komitmen kebangsaan.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Menyarankan panitia mengganti pembicara tersebut dengan tokoh yang dikenal moderat.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "D",
+          "text": "Memeriksa rekam jejak kegiatan dan berkoordinasi dengan Kesbangpol sebelum memberikan keputusan.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "E",
+          "text": "Memproses izin seperti permohonan lainnya karena seluruh persyaratan administrasi yang ditetapkan telah dipenuhi oleh yayasan.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "D",
+      "explanation": "Dialog santun dan pelibatan FKUB mendorong dakwah yang menghormati perbedaan dan menjaga kerukunan."
+    },
+    {
+      "number": 107,
+      "subtest": "TKP",
+      "orderInSubtest": 42,
+      "text": "Di lingkungan tempat tinggal Anda, seorang warga baru aktif membagikan selebaran kepada anak-anak yang berisi ajakan untuk tidak hormat kepada bendera dan menyebut upacara bendera sebagai perbuatan terlarang. Beberapa orang tua mulai resah, sementara sebagian anak menirukan isi selebaran tersebut di sekolah. Sebagai ASN yang juga dipercaya menjadi pengurus RT, langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengingatkan para orang tua agar mengawasi anak-anak dari pengaruh selebaran tersebut.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "B",
+          "text": "Mengajak warga tersebut berdialog kekeluargaan bersama tokoh agama, dan melaporkannya bila ajakan berlanjut.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Mengumpulkan selebaran yang beredar dan menyimpannya sebagai bukti apabila sewaktu-waktu diperlukan.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Mengadakan kegiatan kebangsaan bagi anak-anak di lingkungan, seperti lomba lagu nasional dan upacara bendera bersama setiap tanggal 17.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Melaporkan kegiatan tersebut kepada Bhabinkamtibmas agar ditangani sesuai kewenangannya.",
+          "images": [],
+          "point": 4
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Respons faktual, dokumentasi, dan pelaporan menangani provokasi tanpa ikut memperkeruh percakapan."
+    },
+    {
+      "number": 108,
+      "subtest": "TKP",
+      "orderInSubtest": 43,
+      "text": "Anda adalah analis kepegawaian di sebuah instansi. Bagian Anda menerima laporan dari masyarakat yang disertai tangkapan layar bahwa seorang pegawai aktif menjadi pengurus organisasi yang telah dibubarkan pemerintah karena bertentangan dengan Pancasila. Pegawai tersebut dikenal berkinerja baik dan memiliki banyak pendukung di kantor. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengusulkan pemindahan pegawai tersebut ke unit lain agar pengaruhnya lebih terbatas.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "B",
+          "text": "Memantau aktivitas media sosial pegawai tersebut secara berkala untuk mengumpulkan informasi tambahan sebelum melapor.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "C",
+          "text": "Memanggil pegawai tersebut untuk dimintai klarifikasi secara langsung dan tertutup sebelum laporan diteruskan kepada pimpinan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "D",
+          "text": "Meneruskan laporan kepada pimpinan agar diputuskan langkah penanganannya.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "E",
+          "text": "Memverifikasi laporan berdasarkan bukti sah dan memprosesnya sesuai aturan disiplin ASN dengan ruang klarifikasi.",
+          "images": [],
+          "point": 5
+        }
+      ],
+      "correctLabel": "E",
+      "explanation": "Laporan harus diverifikasi dengan bukti sah dan diproses sesuai aturan serta hak klarifikasi."
+    },
+    {
+      "number": 109,
+      "subtest": "TKP",
+      "orderInSubtest": 44,
+      "text": "Anda adalah penyuluh agama di kantor Kementerian Agama kabupaten. Sejumlah jemaah melaporkan bahwa seorang penceramah tamu di masjid desa sering menyebut kelompok yang berbeda pandangan sebagai sesat dan mengajak jemaah menjauhi mereka. Suasana desa mulai terbelah, dan pengurus masjid meminta saran Anda. Langkah Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Mengadakan kajian moderasi beragama secara rutin bagi jemaah agar memiliki pemahaman yang lebih seimbang dan menyejukkan.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Berdialog santun dengan penceramah tersebut agar mengedepankan dakwah yang menyejukkan, serta melibatkan FKUB.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "C",
+          "text": "Menyarankan jemaah yang resah untuk mengikuti pengajian di tempat ibadah lain.",
+          "images": [],
+          "point": 1
+        },
+        {
+          "label": "D",
+          "text": "Melaporkan isi ceramah kepada pimpinan kantor Kementerian Agama agar ditindaklanjuti.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Menyarankan pengurus masjid menyeleksi penceramah tamu berdasarkan rekam jejak dan materi ceramah yang pernah disampaikan.",
+          "images": [],
+          "point": 3
+        }
+      ],
+      "correctLabel": "B",
+      "explanation": "Dialog santun dan pelibatan FKUB mendorong dakwah yang menghormati perbedaan dan menjaga kerukunan."
+    },
+    {
+      "number": 110,
+      "subtest": "TKP",
+      "orderInSubtest": 45,
+      "text": "Anda adalah pengelola akun media sosial resmi instansi. Pada unggahan peringatan Hari Lahir Pancasila, muncul puluhan komentar dari akun-akun anonim yang menyebut Pancasila sebagai \"produk gagal\" dan mengajak warganet mengganti sistem negara. Komentar-komentar tersebut mendapat banyak tanda suka dan mulai memancing perdebatan panas. Sikap Anda adalah...",
+      "images": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Menyembunyikan komentar provokatif sesuai pedoman moderasi akun resmi instansi dan menyimpan tangkapan layarnya sebagai arsip.",
+          "images": [],
+          "point": 4
+        },
+        {
+          "label": "B",
+          "text": "Membalas setiap komentar dengan ajakan menjaga persatuan dan menyertakan tautan materi wawasan kebangsaan dari situs resmi BPIP.",
+          "images": [],
+          "point": 3
+        },
+        {
+          "label": "C",
+          "text": "Merespons dengan fakta secara santun, mendokumentasikan komentar provokatif, dan melaporkannya ke pihak berwenang.",
+          "images": [],
+          "point": 5
+        },
+        {
+          "label": "D",
+          "text": "Menonaktifkan kolom komentar pada unggahan tersebut agar diskusi kembali kondusif.",
+          "images": [],
+          "point": 2
+        },
+        {
+          "label": "E",
+          "text": "Memantau komentar tersebut untuk melihat apakah warganet lain akan meluruskannya.",
+          "images": [],
+          "point": 1
+        }
+      ],
+      "correctLabel": "C",
+      "explanation": "Respons faktual, dokumentasi, dan pelaporan menangani provokasi tanpa ikut memperkeruh percakapan."
+    }
+  ]
+}

@@ -1,0 +1,1202 @@
+[
+  {
+    "nomor": 1,
+    "ke": 1,
+    "dari": 30,
+    "soal": "Sebuah pemerintah daerah memperluas pembayaran nontunai di pasar tradisional. Penyedia asing menawarkan sistem lengkap berbiaya rendah, sedangkan pengembang lokal memiliki aplikasi yang belum teruji luas tetapi bersedia membuka kode sumbernya. Pemerintah daerah harus menjaga kelancaran transaksi pedagang sekaligus memperkuat kemampuan teknologi keuangan dalam negeri. Langkah yang paling mencerminkan nasionalisme adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjalankan uji coba bertahap di beberapa pasar dengan standar interoperabilitas nasional, sistem cadangan, dan pendampingan pengembang lokal.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Menetapkan penyedia berbiaya layanan terendah sebagai mitra utama agar pedagang segera menikmati efisiensi transaksi nontunai di seluruh pasar.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menghimpun masukan pedagang dan pembeli tentang aplikasi yang paling disukai sebelum menentukan sistem pembayaran yang diterapkan di pasar.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengampanyekan penggunaan produk keuangan buatan dalam negeri melalui promosi dan penghargaan bagi pedagang yang bersedia beralih.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyelenggarakan pelatihan literasi keuangan digital bagi pedagang agar terbiasa memakai berbagai aplikasi pembayaran yang tersedia di pasar.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Uji coba bertahap menyeimbangkan kelancaran layanan dengan pengembangan kemampuan lokal; interoperabilitas dan sistem cadangan mengurangi risiko layanan."
+  },
+  {
+    "nomor": 2,
+    "ke": 2,
+    "dari": 30,
+    "soal": "Sebuah kabupaten pesisir selama ini menjual rumput laut kering ke luar daerah dengan harga rendah. Pemerintah daerah menimbang dua pilihan: membangun pabrik pengolah karagenan berskala besar yang cepat menyerap panen tetapi bergantung pada mesin impor, atau membangun unit pengolahan bertahap yang melibatkan kelompok pembudidaya dan politeknik perikanan. Langkah yang paling kuat untuk memperkokoh kemandirian ekonomi nasional jangka panjang adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memberi subsidi bibit dan sarana budi daya agar produksi bahan baku meningkat dan pendapatan keluarga pembudidaya segera membaik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menggelar pameran produk olahan laut di tingkat provinsi agar merek rumput laut daerah dikenal pembeli dan calon investor.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Membangun pabrik berkapasitas besar lebih dahulu agar serapan panen segera meningkat dan harga di tingkat pembudidaya menjadi stabil.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Membangun unit pengolahan bertahap dengan alih keterampilan, pemasok lokal, dan kemitraan pemasaran agar nilai tambah menetap di daerah.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Menjalin kontrak jangka panjang dengan pembeli luar negeri agar kepastian harga dan volume penjualan rumput laut terjaga beberapa tahun.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pengolahan bertahap dengan alih keterampilan dan pemasok lokal menambah nilai rumput laut sekaligus membangun kemandirian produksi jangka panjang."
+  },
+  {
+    "nomor": 3,
+    "ke": 3,
+    "dari": 30,
+    "soal": "Panitia pekan seni nasional menerima usulan agar pembukaan acara menampilkan satu tarian daerah yang paling dikenal luas. Perwakilan beberapa daerah kecil meminta kesempatan yang sama, dan warganet ramai memperdebatkan daerah mana yang paling pantas tampil. Sikap panitia yang paling mencerminkan Bhinneka Tunggal Ika adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyusun pertunjukan kolaboratif yang merangkai ragam seni daerah dalam satu cerita persatuan dengan kurasi yang diumumkan terbuka.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengundang tokoh budaya untuk menjelaskan makna tarian terpilih dalam sesi diskusi agar perdebatan publik mereda dan saling memahami.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menampilkan tarian yang paling dikenal luas karena daya tariknya dapat meningkatkan jumlah penonton dan mengangkat citra budaya Indonesia.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memberi giliran tampil bergantian setiap hari pekan seni menurut urutan undian agar seluruh daerah memperoleh kesempatan yang setara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyediakan ruang pameran khusus bagi daerah kecil di luar panggung utama supaya karya mereka tetap dapat dinikmati pengunjung.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kolaborasi seni memberi ruang bagi daerah yang beragam dalam satu pertunjukan dan mengutamakan persatuan, bukan persaingan popularitas."
+  },
+  {
+    "nomor": 4,
+    "ke": 4,
+    "dari": 30,
+    "soal": "Sebuah desa menyusun prioritas pembangunan melalui musyawarah. Peserta yang hadir didominasi tokoh masyarakat dan laki-laki, sementara penyandang disabilitas dan perempuan kepala keluarga jarang bersuara padahal paling bergantung pada layanan dasar. Langkah yang paling mencerminkan sila keempat Pancasila adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menetapkan prioritas berdasarkan usulan yang paling banyak didukung peserta agar keputusan mencerminkan suara mayoritas yang hadir.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memfasilitasi forum khusus agar kelompok rentan bersuara, lalu memadukan usulannya melalui permusyawaratan dengan hikmat kebijaksanaan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Meminta kepala desa mengambil keputusan akhir berdasarkan pengalamannya agar proses perencanaan berjalan cepat dan terarah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Membagikan angket tertulis kepada seluruh keluarga setelah rapat agar usulan warga tercatat sebagai bahan laporan perencanaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyisihkan sebagian anggaran khusus bagi kelompok rentan agar kebutuhan mereka segera terpenuhi pada tahun berjalan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Forum khusus memastikan kelompok yang jarang terdengar ikut menyampaikan kebutuhan, lalu keputusan tetap dipadukan lewat musyawarah."
+  },
+  {
+    "nomor": 5,
+    "ke": 5,
+    "dari": 30,
+    "soal": "Di sebuah kelurahan, sejumlah remaja dan orang tua terjerat pinjaman daring ilegal setelah tergiur tawaran proses cepat melalui pesan berantai. Aparat telah menutup beberapa aplikasi, tetapi tawaran baru terus bermunculan. Program berbasis masyarakat yang paling kuat untuk menjaga ketahanan karakter bangsa adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggelar ceramah rutin tokoh agama dan tokoh masyarakat tentang bahaya utang konsumtif bagi masa depan keluarga dan lingkungan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyediakan akses pinjaman koperasi berbunga ringan bagi warga yang membutuhkan dana mendesak agar beralih dari pinjaman daring.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Membentuk kelompok warga pendamping yang memadukan literasi keuangan, kanal pengaduan, dan penguatan nilai tanggung jawab di keluarga.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mengadakan lomba kreatif remaja bertema bijak mengelola uang untuk menumbuhkan kesadaran pelajar terhadap tawaran pinjaman instan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyebarkan poster dan pesan peringatan tentang ciri aplikasi pinjaman ilegal di sekolah, pos ronda, dan grup percakapan warga setempat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Literasi keuangan, kanal pengaduan, dan tanggung jawab keluarga menangani risiko pinjaman ilegal dari sisi pengetahuan dan dukungan sosial."
+  },
+  {
+    "nomor": 6,
+    "ke": 6,
+    "dari": 30,
+    "soal": "Sebuah desa sering kekurangan stok bahan pokok pada musim paceklik karena hasil panen dijual seluruhnya kepada tengkulak. Warga memiliki lahan pekarangan, kelompok wanita tani, dan gudang balai desa yang jarang dipakai. Pendekatan yang paling tepat agar ketahanan pangan desa terjaga secara berkelanjutan adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengajak warga menanam sayuran di pekarangan masing-masing agar kebutuhan gizi keluarga lebih mudah dipenuhi dari kebun sendiri.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menjalin kerja sama dengan pedagang besar agar hasil panen dibeli pada harga yang disepakati sebelum musim tanam dimulai.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meminta pemerintah kabupaten mengirim bantuan beras secara berkala pada musim paceklik agar kebutuhan pokok warga tercukupi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengaktifkan lumbung pangan desa yang dikelola bersama, dengan simpanan panen, pemanfaatan pekarangan, dan aturan pinjam-kembali yang disepakati.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Mengadakan pelatihan pengolahan pangan lokal bagi kelompok wanita tani agar nilai jual hasil kebun meningkat dan pendapatan bertambah.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Lumbung pangan, pekarangan, dan aturan simpan-pinjam yang disepakati membantu warga menjaga stok saat paceklik secara berkelanjutan."
+  },
+  {
+    "nomor": 7,
+    "ke": 7,
+    "dari": 30,
+    "soal": "Anda anggota tim pengadaan sebuah dinas. Atasan meminta pekerjaan renovasi gedung bernilai besar dipecah menjadi beberapa paket kecil agar dapat ditunjuk langsung dengan alasan waktu mendesak. Pekerjaan memang perlu segera selesai dan rekanan yang diusulkan dikenal berkualitas. Sikap yang paling mencerminkan integritas adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan agar kualitas rekanan dinilai melalui riwayat pekerjaan sebelumnya sehingga hasil renovasi dapat dipertanggungjawabkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyampaikan keberatan secara tertulis dan mengusulkan percepatan melalui mekanisme yang sah dan terdokumentasi sesuai ketentuan pengadaan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Melaksanakan arahan atasan sambil mencatat alasan teknis pemecahan paket agar proses tetap berjalan sesuai tenggat waktu yang ditetapkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Meminta rekanan menyiapkan penawaran lengkap lebih awal agar seluruh paket dapat diselesaikan dalam batas waktu yang telah ditentukan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Berdiskusi dengan rekan satu tim untuk memperoleh kesepakatan bersama sebelum memutuskan sikap terhadap arahan atasan tersebut.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Keberatan tertulis menjaga jejak akuntabilitas; percepatan harus memakai mekanisme pengadaan yang sah, bukan pemecahan paket untuk menghindari aturan."
+  },
+  {
+    "nomor": 8,
+    "ke": 8,
+    "dari": 30,
+    "soal": "Sebagai kepala unit layanan perizinan, Anda menerima laporan bahwa petugas loket kerap menerima uang terima kasih dari pemohon yang ingin berkasnya cepat diproses. Petugas menyebutnya pemberian sukarela dan pemohon merasa terbantu. Unit Anda sedang menuju predikat zona integritas. Tindakan pimpinan yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membenahi alur layanan dengan standar waktu yang diumumkan, kanal pengaduan, dan sanksi bertahap, disertai pembinaan petugas.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengumpulkan seluruh petugas untuk memberi arahan agar menolak setiap pemberian dari pemohon dalam bentuk apa pun juga.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memasang pengumuman di ruang tunggu bahwa layanan bebas biaya tambahan dan pemohon dapat melapor jika diminta imbalan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Merotasi petugas loket secara berkala agar hubungan akrab antara petugas dan pemohon tertentu sulit terbentuk dalam jangka lama.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Melaporkan temuan kepada inspektorat dan menyerahkan penanganan sepenuhnya kepada pengawas internal instansi yang berwenang.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Standar waktu, pengaduan, dan sanksi menutup celah pungli sekaligus memberi pengawasan dan pembinaan yang bisa dijalankan."
+  },
+  {
+    "nomor": 9,
+    "ke": 9,
+    "dari": 30,
+    "soal": "Seorang pejabat pengelola program menerima kiriman bingkisan bernilai tinggi dari mitra kerja menjelang hari raya. Kiriman datang tanpa permintaan, dan mitra menyatakan itu semata-mata ungkapan terima kasih atas kerja sama yang berjalan baik. Langkah yang paling menunjukkan akuntabilitas adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membagikan isi bingkisan kepada seluruh pegawai unit agar manfaatnya dirasakan bersama oleh rekan sekantor.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mencatat penerimaan dalam buku harian kerja dan menyampaikannya kepada atasan secara lisan pada rapat pimpinan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menyimpan bingkisan di kantor sambil menilai apakah pemberian itu memengaruhi keputusan terkait mitra tersebut.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengembalikan bingkisan kepada mitra disertai surat ucapan terima kasih agar hubungan kerja tetap terjaga dengan baik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Melaporkan penerimaan itu kepada unit pengendalian gratifikasi tepat waktu dan menyerahkan bingkisan untuk ditetapkan statusnya.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pelaporan tepat waktu melalui unit gratifikasi memungkinkan status bingkisan dinilai resmi dan mencegah konflik kepentingan."
+  },
+  {
+    "nomor": 10,
+    "ke": 10,
+    "dari": 30,
+    "soal": "Anda ditunjuk sebagai panitia seleksi relawan program pendampingan desa. Salah satu pelamar adalah sepupu Anda dengan nilai tes cukup baik dan pengalaman memadai. Anggota panitia lain mengetahui hubungan itu tetapi menyatakan tidak keberatan. Keputusan prosedural yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyatakan hubungan kekerabatan secara tertulis dan mengundurkan diri dari penilaian pelamar tersebut, sementara penilaian dilanjutkan anggota lain.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Menyampaikan hubungan kekerabatan secara lisan dalam rapat panitia dan meminta persetujuan seluruh anggota untuk melanjutkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mencatat hubungan itu dalam berita acara seleksi lalu mengikuti seluruh tahapan penilaian sampai pengumuman hasil.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Tetap menilai pelamar itu dengan rubrik tertulis yang sama bagi seluruh peserta agar hasil dapat diperiksa panitia lain.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meminta anggota panitia lain menilai ulang pelamar tersebut setelah Anda memberi penilaian awal sebagai bahan perbandingan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Mengungkap hubungan keluarga dan tidak ikut menilai mencegah konflik kepentingan, sementara proses seleksi tetap berjalan objektif."
+  },
+  {
+    "nomor": 11,
+    "ke": 11,
+    "dari": 30,
+    "soal": "Sebagai perangkat desa, Anda menemukan beberapa keluarga mampu masih tercatat sebagai penerima bantuan sosial, sedangkan keluarga yang baru kehilangan pekerjaan belum terdata. Kepala dusun meminta data dibiarkan karena penyaluran sudah dijadwalkan pekan depan. Peran yang paling akuntabel adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan temuan kepada kepala dusun dan menunggu arahan lebih lanjut dari pimpinan desa mengenai tindak lanjutnya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menjalankan penyaluran sesuai jadwal dan menyiapkan usulan perbaikan data untuk periode penyaluran berikutnya setelah proses selesai.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memverifikasi data bersama perwakilan warga, lalu mengajukan perbaikan melalui mekanisme resmi dan melaporkannya secara terbuka.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mengimbau keluarga mampu agar secara sukarela mengundurkan diri dari daftar penerima demi keadilan bagi warga lain yang membutuhkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyalurkan bantuan tambahan dari dana desa kepada keluarga yang luput dari pendataan sebagai penutup kekurangan untuk sementara waktu.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Verifikasi bersama dan koreksi melalui mekanisme resmi menjaga ketepatan sasaran serta menyediakan pertanggungjawaban terbuka."
+  },
+  {
+    "nomor": 12,
+    "ke": 12,
+    "dari": 30,
+    "soal": "Menjelang seleksi aparatur, sebuah tangkapan layar berisi dugaan kunci jawaban beredar di grup percakapan. Seorang rekan yang akan ikut seleksi meminta Anda membagikannya agar semua peserta memiliki peluang yang sama. Anda belum mengetahui keaslian bocoran tersebut. Respons yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengingatkan anggota grup agar menunggu pengumuman panitia dan menyampaikan bahwa keaslian bocoran perlu dipastikan lebih dahulu.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menghapus pesan tersebut dari grup agar peserta lain tetap fokus belajar dan terhindar dari pengaruh isu menjelang pelaksanaan seleksi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan kepada rekan tersebut bahwa persiapan terbaik adalah belajar sungguh-sungguh dan menjauhi sumber yang meragukan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menghentikan penyebarannya, mendokumentasikan bukti, dan melaporkannya kepada panitia melalui kanal resmi agar diverifikasi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Mengunggah klarifikasi pribadi di media sosial tentang pentingnya kejujuran dalam seleksi agar masyarakat memahami sikap peserta.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Menghentikan penyebaran dan melapor ke panitia membantu menjaga integritas seleksi serta memberi pihak berwenang kesempatan memverifikasi bukti."
+  },
+  {
+    "nomor": 13,
+    "ke": 13,
+    "dari": 30,
+    "soal": "Seorang ASN menerima pesan berisi tautan pembaruan data kepegawaian dari akun yang memakai logo instansinya. Pesan serupa beredar di grup pegawai dan sebagian rekan mulai mengisi formulir. Sikap dan tindakan yang paling mencerminkan bela negara di ruang digital adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memverifikasi lewat kanal resmi, menghentikan penyebaran tautan, lalu melaporkan akun itu kepada pengelola keamanan informasi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengganti kata sandi akun kepegawaian dan mengaktifkan verifikasi dua langkah untuk melindungi data pribadi dari penyalahgunaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengunggah tangkapan layar pesan tersebut di media sosial agar masyarakat luas waspada terhadap modus penipuan yang serupa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menunggu pengumuman resmi dari pimpinan instansi sebelum mengambil tindakan apa pun terhadap pesan yang beredar tersebut.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengingatkan rekan di grup agar berhati-hati mengisi formulir dan memeriksa alamat tautan sebelum memasukkan data pribadi mereka.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Verifikasi kanal resmi dan pelaporan tautan mencurigakan mencegah pencurian data dan penyebaran penipuan di lingkungan kerja."
+  },
+  {
+    "nomor": 14,
+    "ke": 14,
+    "dari": 30,
+    "soal": "Kemarau panjang membuat sawah di sebuah kecamatan gagal panen dua musim berturut-turut. Bantuan benih dan pangan sudah disalurkan, tetapi petani kembali menghadapi kesulitan air pada tahun berikutnya. Kontribusi warga yang paling berdampak struktural bagi ketahanan pangan adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengadakan pelatihan budi daya komoditas hemat air bagi petani muda agar sumber pendapatan keluarga lebih beragam.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mendata lahan terdampak dan menyampaikan usulan bantuan kepada pemerintah daerah secara rutin setiap musim tanam.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengumpulkan donasi warga untuk membeli benih tahan kering yang dibagikan kepada petani sebelum musim tanam berikutnya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Membuka dapur umum dan lumbung darurat agar keluarga petani terdampak tetap memperoleh pangan selama masa pemulihan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menggerakkan warga membangun embung dan irigasi desa, disertai pengaturan pola tanam dan air oleh petani.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Embung, irigasi, dan pengaturan air serta pola tanam menangani penyebab berulang gagal panen, bukan hanya dampak musim berjalan."
+  },
+  {
+    "nomor": 15,
+    "ke": 15,
+    "dari": 30,
+    "soal": "Di sebuah kelurahan, remaja mudah terpengaruh unggahan provokatif yang menyudutkan kelompok tertentu. Penghapusan konten sudah dilakukan, tetapi remaja mudah terpapar kembali karena belum terbiasa memeriksa informasi dan merasa kurang dilibatkan dalam kegiatan lingkungan. Program penguatan kemampuan awal bela negara secara psikis dan sosial yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyediakan layanan konsultasi psikologi remaja di balai kelurahan untuk membantu mereka mengelola emosi dan tekanan pergaulan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengadakan seminar tentang bahaya hoaks dan intoleransi dengan narasumber dari instansi terkait bagi seluruh remaja kelurahan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menyelenggarakan pelatihan baris-berbaris dan kedisiplinan untuk membentuk sikap cinta tanah air dan ketangguhan remaja.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Membentuk komunitas remaja lintas latar untuk melatih literasi digital, dialog, dan proyek sosial bersama pendamping.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Memasang spanduk dan poster ajakan memeriksa kebenaran informasi di titik berkumpul remaja agar kebiasaan itu tumbuh.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Komunitas lintas latar melatih pemeriksaan informasi dan dialog sambil memberi remaja kegiatan sosial yang melibatkan mereka."
+  },
+  {
+    "nomor": 16,
+    "ke": 16,
+    "dari": 30,
+    "soal": "Industri pertahanan nasional mengembangkan wahana nirawak pengawas perbatasan, tetapi sensor dan perangkat lunaknya masih banyak diimpor. Kampus memiliki kelompok riset sensor, sedangkan tenaga profesional di industri memahami standar pengujian militer. Kontribusi akademisi dan profesional yang paling strategis adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyusun kajian yang membandingkan sensor impor dengan hasil riset kampus untuk menentukan komponen yang layak dikembangkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Membentuk konsorsium riset-industri untuk mengembangkan sensor dan perangkat lunak bertahap dengan pengujian dan alih pengetahuan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Menyelenggarakan pelatihan operator wahana nirawak bagi personel dan mahasiswa agar kemampuan pengoperasian dalam negeri meningkat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menerbitkan hasil riset sensor di jurnal internasional agar kemampuan ilmuwan Indonesia diakui komunitas ilmiah dunia.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menawarkan layanan perawatan komponen impor dari perusahaan nasional agar ketersediaan perangkat tetap terjaga di lapangan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Konsorsium kampus dan industri menggabungkan riset serta pengalaman uji militer untuk mengembangkan teknologi lokal secara terukur."
+  },
+  {
+    "nomor": 17,
+    "ke": 17,
+    "dari": 30,
+    "soal": "Abrasi menggerus pesisir sebuah desa nelayan. Penanaman mangrove sudah beberapa kali dilakukan, tetapi bibit sering mati karena pembukaan tambak dan timbunan sampah terus berlangsung. Perwujudan cinta tanah air yang paling berdampak sistemik adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membersihkan pantai secara rutin setiap pekan bersama relawan agar kawasan tanaman muda tetap bersih dari timbunan sampah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memasang papan edukasi tentang manfaat mangrove di titik wisata pesisir agar pengunjung ikut menjaga kawasan itu.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendokumentasikan kondisi pesisir secara berkala dan menyampaikannya kepada pemerintah sebagai dasar pengajuan bantuan pemulihan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menggelar penanaman mangrove massal tahunan dengan melibatkan sekolah dan komunitas agar kesadaran lingkungan tumbuh luas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyusun kesepakatan desa tentang zonasi pesisir, pengelolaan sampah, dan perawatan mangrove, dengan pemantauan dan sanksi sosial.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Zonasi, pengelolaan sampah, dan pemantauan mengatasi penyebab kematian mangrove dan menjaga pesisir dalam jangka panjang."
+  },
+  {
+    "nomor": 18,
+    "ke": 18,
+    "dari": 30,
+    "soal": "Banjir bandang membuat ribuan warga mengungsi di beberapa titik. Relawan datang dari berbagai daerah, tetapi data penyintas tercatat ganda, tugas relawan tumpang tindih, dan sebagian kelompok rentan belum mendapat layanan. Upaya yang paling efektif untuk menguatkan peran masyarakat dalam penanggulangan bencana adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyelenggarakan pelatihan kesiapsiagaan bagi warga pada masa tenang agar penanganan pada kejadian berikutnya lebih baik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Membentuk pos komando yang memadukan data penyintas, membagi tugas relawan, dan memprioritaskan kelompok rentan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Menugaskan setiap kelompok relawan mengelola satu titik pengungsian secara mandiri agar tanggung jawab terbagi jelas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menambah jumlah relawan dari daerah sekitar agar seluruh titik pengungsian memperoleh pendampingan yang lebih banyak.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Membuka kanal donasi terpusat dan mengumumkan laporan penggunaannya setiap hari agar warga percaya menyalurkan bantuan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pos komando menyatukan data dan pembagian tugas, sehingga duplikasi berkurang dan kelompok rentan dapat diprioritaskan."
+  },
+  {
+    "nomor": 19,
+    "ke": 19,
+    "dari": 30,
+    "soal": "Sebuah pemerintah kota memasang chatbot layanan publik. Warga lansia dan pengguna bahasa daerah sering mendapat jawaban keliru atau diarahkan berulang tanpa solusi, sehingga mereka enggan memakai layanan itu. Nilai sila yang paling relevan dan langkah yang tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Ketuhanan Yang Maha Esa, melalui penerapan standar etika pengembang agar sistem dirancang dengan nilai moral yang luhur.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Persatuan Indonesia, melalui penyeragaman bahasa layanan agar seluruh warga terbiasa berkomunikasi dengan satu bahasa resmi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kemanusiaan yang adil dan beradab, melalui pelatihan penggunaan aplikasi bagi warga lansia di setiap kelurahan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Keadilan sosial, melalui penyempurnaan data bahasa, penyediaan jalur bantuan petugas, dan evaluasi berkala bersama pengguna terdampak.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Kerakyatan, melalui penyebaran survei kepuasan daring kepada seluruh pengguna untuk menentukan perbaikan layanan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jalur petugas, pembaruan data bahasa, dan evaluasi bersama membuat layanan digital lebih adil bagi lansia dan penutur bahasa daerah."
+  },
+  {
+    "nomor": 20,
+    "ke": 20,
+    "dari": 30,
+    "soal": "Sebuah daerah memiliki mata air besar yang diminati perusahaan air minum kemasan, sementara sawah dan kebutuhan rumah tangga warga di hilir mulai berkurang pasokannya. Perusahaan menjanjikan lapangan kerja dan pajak daerah. Pendekatan yang paling sejalan dengan Pasal 33 UUD NRI Tahun 1945 adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memberi izin pemanfaatan kepada perusahaan dengan kuota tahunan dan pajak yang tinggi agar pendapatan daerah meningkat untuk pembangunan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyerahkan pengelolaan mata air sepenuhnya kepada badan usaha milik desa agar manfaatnya langsung dirasakan masyarakat sekitar.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengatur pemanfaatan air oleh negara dengan prioritas kebutuhan dasar dan pertanian, serta kontribusi perusahaan untuk kemakmuran rakyat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mendorong perusahaan menjalankan program tanggung jawab sosial yang membantu irigasi dan penyediaan air bersih di desa hilir.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengadakan konsultasi publik tahunan agar warga dapat menyampaikan harapan terhadap pemanfaatan mata air oleh perusahaan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pasal 33 menempatkan pengelolaan sumber daya pada negara untuk kemakmuran rakyat; kebutuhan dasar dan pertanian harus diprioritaskan."
+  },
+  {
+    "nomor": 21,
+    "ke": 21,
+    "dari": 30,
+    "soal": "Seorang warga menjadi korban penipuan investasi daring. Kelompok korban mengetahui alamat terduga pelaku dan berencana mendatangi rumahnya untuk menagih sambil menyiarkan langsung kegiatan itu. Aparat sudah menerima laporan dan sedang melakukan penyelidikan. Respons yang paling sejalan dengan prinsip negara hukum adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengumpulkan bukti transaksi dan testimoni korban lalu mengunggahnya terbuka agar masyarakat luas waspada terhadap terduga pelaku.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyalurkan tuntutan lewat laporan resmi dan pendampingan hukum, serta menyerahkan pembuktian kesalahan kepada peradilan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Meminta aparat mempercepat penyelidikan melalui audiensi bersama dan mendorong perhatian media terhadap kasus tersebut.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Membentuk paguyuban korban yang saling menguatkan agar proses pemulihan kerugian dan psikologis dapat dihadapi bersama.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mendatangi terduga pelaku secara tertib bersama perangkat lingkungan agar penagihan berlangsung damai dan terdokumentasi dengan baik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Laporan resmi dan pendampingan hukum menghormati proses pembuktian serta mencegah tindakan main hakim sendiri."
+  },
+  {
+    "nomor": 22,
+    "ke": 22,
+    "dari": 30,
+    "soal": "Pemerintah membangun dermaga, listrik, dan layanan kesehatan di sebuah pulau terluar berpenduduk sedikit yang berbatasan dengan negara lain. Sebagian pihak menilai biaya pembangunan terlalu besar dibanding jumlah penduduknya. Landasan pemikiran yang paling kuat untuk menilai kebijakan tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pembangunan pulau terluar dapat dilakukan bertahap menyesuaikan kemampuan fiskal agar keuangan negara tetap sehat dan berkelanjutan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Kerja sama dengan negara tetangga di perbatasan perlu diperkuat agar kawasan itu berkembang melalui hubungan saling menguntungkan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kehadiran negara yang merata di seluruh wilayah menjaga kedaulatan dan keutuhan NKRI serta hak warga terluar.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Pembangunan perlu diarahkan ke wilayah berpenduduk terbanyak agar manfaat anggaran dirasakan oleh lebih banyak warga negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Biaya dan manfaat ekonomi setiap proyek perlu dihitung cermat agar anggaran negara digunakan secara efisien dan bertanggung jawab.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Layanan dan infrastruktur di wilayah terluar menegaskan kehadiran negara, menjaga keutuhan wilayah, dan memenuhi hak warga."
+  },
+  {
+    "nomor": 23,
+    "ke": 23,
+    "dari": 30,
+    "soal": "Di sebuah perumahan majemuk, sebagian warga akan merayakan hari besar keagamaan yang memerlukan lapangan dan jalan lingkungan pada jam yang sama dengan kegiatan olahraga dan pasar kaget warga lain. Perdebatan muncul di grup warga. Pendekatan yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyediakan lokasi alternatif di luar perumahan bagi kegiatan yang berbenturan agar semua pihak dapat beraktivitas dengan nyaman.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memberi prioritas penggunaan ruang bersama kepada kegiatan keagamaan karena menyangkut kebutuhan ibadah dan tradisi komunitas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meminta pengurus lingkungan menetapkan jadwal penggunaan lapangan berdasarkan urutan permohonan yang masuk lebih dahulu.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak seluruh kelompok warga saling mengunjungi dan bersilaturahmi agar hubungan antarwarga lebih akrab dan saling memahami.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memfasilitasi musyawarah lintas kelompok untuk menyusun jadwal dan pembagian ruang yang saling menghormati sebagai aturan bersama.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Musyawarah lintas kelompok membantu membagi waktu dan ruang secara adil tanpa mengabaikan kegiatan pihak mana pun."
+  },
+  {
+    "nomor": 24,
+    "ke": 24,
+    "dari": 30,
+    "soal": "Di sebuah daerah 3T, anak-anak harus berjalan jauh ke sekolah dan guru kerap berganti. Pemerintah pusat menambah anggaran, tetapi warga merasa kebutuhan mereka belum terlihat dalam program yang dijalankan. Kontribusi warga yang paling selaras dengan semangat persatuan dan keadilan sosial adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengumpulkan sumbangan buku dan alat tulis dari warga di perkotaan untuk dikirim ke sekolah di daerah terpencil.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengajak mahasiswa dan relawan mengajar beberapa bulan di daerah itu agar anak memperoleh pendampingan belajar tambahan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong orang tua menyekolahkan anak ke kecamatan terdekat yang fasilitasnya lebih lengkap agar mutu belajar meningkat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menyusun peta kebutuhan pendidikan bersama tokoh adat, guru, dan orang tua, lalu mengusulkannya untuk perencanaan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Mengadakan perlombaan pelajar antarwilayah agar anak di daerah 3T memiliki kesempatan tampil dan semangat belajar tumbuh.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Peta kebutuhan yang disusun bersama membuat program pendidikan mencerminkan keadaan setempat dan memberi dasar usulan yang jelas."
+  },
+  {
+    "nomor": 25,
+    "ke": 25,
+    "dari": 30,
+    "soal": "Bacalah paragraf berikut!\n(1) Antrean panjang di halte pada jam sibuk membuat sebagian warga memilih kendaraan pribadi. (2) Jadwal kedatangan bus yang berubah-ubah menambah keraguan calon penumpang. (3) Padahal, ketepatan jadwal dan informasi yang jelas terbukti meningkatkan rasa percaya pengguna angkutan umum. (4) Karena itu, pengelola perlu memperbaiki ketepatan jadwal dan menyampaikan informasi secara terbuka.\nGagasan pokok yang paling tepat untuk mewakili keseluruhan paragraf tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Jadwal kedatangan bus yang berubah-ubah menimbulkan keraguan bagi calon penumpang angkutan umum di perkotaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pengelola perlu menambah jumlah armada agar waktu tunggu penumpang di halte menjadi lebih singkat pada jam sibuk.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Ketepatan jadwal dan keterbukaan informasi menjadi kunci untuk menumbuhkan kepercayaan warga terhadap angkutan umum.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Peralihan warga ke kendaraan pribadi dipengaruhi oleh kenyamanan dan biaya yang ditawarkan oleh pengelola angkutan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Antrean panjang di halte pada jam sibuk mendorong warga memilih kendaraan pribadi untuk bepergian setiap hari.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kalimat (4) merangkum masalah dan arah solusi yang dijelaskan kalimat sebelumnya: jadwal tepat dan informasi terbuka membangun kepercayaan."
+  },
+  {
+    "nomor": 26,
+    "ke": 26,
+    "dari": 30,
+    "soal": "Perhatikan kalimat berikut!\nKepala seksi meminta stafnya merapikan jadual, melaporkan resiko, dan menyelesaikan ijin kegiatan sebelum rapat evaluasi.\nPerbaikan ketiga kata bercetak tebal tersebut yang sesuai dengan KBBI secara berurutan adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "jadwal, risiko, ijin",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "jadwal, risiko, izin",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "jadual, resiko, ijin",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "jadual, risiko, izin",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "jadwal, resiko, izin",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Bentuk baku menurut kaidah bahasa Indonesia adalah jadwal, risiko, dan izin."
+  },
+  {
+    "nomor": 27,
+    "ke": 27,
+    "dari": 30,
+    "soal": "Perhatikan kelima kalimat berikut!\nKalimat manakah yang menerapkan penggunaan huruf kapital secara tepat sesuai kaidah Pedoman Umum Ejaan Bahasa Indonesia?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Wakil Gubernur Jawa Barat meninjau pembangunan jembatan di atas Sungai Citarum.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Jembatan itu diresmikan oleh Bupati bandung pada hari Senin yang lalu.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Seorang Gubernur menghadiri peresmian jembatan di atas Sungai Citarum bersama warga.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Kepala Dinas Perhubungan Kota Bandung memeriksa jembatan di atas sungai Citarum.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tim dari Dinas perhubungan Kota Bandung memeriksa kondisi jembatan itu kemarin.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kapital dipakai pada jabatan yang diikuti nama wilayah serta nama geografis resmi: Wakil Gubernur Jawa Barat dan Sungai Citarum."
+  },
+  {
+    "nomor": 28,
+    "ke": 28,
+    "dari": 30,
+    "soal": "Dalam menyusun pengumuman layanan, petugas memilih kalimat yang hemat, logis, dan tidak menimbulkan makna ganda.\nKalimat manakah yang paling efektif?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Para pemohon-pemohon wajib membawa berkas persyaratan yang lengkap sebelum masuk ke dalam ruang pelayanan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Agar supaya pelayanan berjalan lancar, pemohon diharapkan datang tepat waktu sesuai dengan jadwal yang telah ditentukan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Buku panduan pegawai yang baru sudah dibagikan di loket pelayanan kepada para pemohon yang hadir pagi ini.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Kepada para pemohon dimohon untuk mengisi formulir secara teliti sebelum diserahkan kepada petugas yang bertugas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Pemohon mengisi formulir dengan teliti, melampirkan berkas persyaratan, dan menyerahkannya kepada petugas loket.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Kalimat pilihan hemat dan paralel: tiga tindakan pemohon disusun jelas tanpa pengulangan atau makna ganda."
+  },
+  {
+    "nomor": 29,
+    "ke": 29,
+    "dari": 30,
+    "soal": "Bacalah paragraf berikut!\n(1) Banyak kantor kelurahan kini menyediakan layanan administrasi melalui aplikasi. (2) Warga dapat mengajukan surat tanpa antre dan memantau prosesnya dari rumah. (3) Namun, sebagian lansia belum terbiasa memakai ponsel pintar sehingga masih mengandalkan loket. (4) Jika loket ditiadakan, kelompok ini berisiko tertinggal dari layanan dasar.\nSimpulan yang paling tepat berdasarkan paragraf tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Lansia perlu mendapatkan pelatihan penggunaan ponsel pintar agar dapat memanfaatkan layanan digital kelurahan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Kantor kelurahan yang menyediakan aplikasi lebih unggul dibandingkan kantor yang masih mengandalkan layanan loket.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Layanan digital perlu dilengkapi layanan tatap muka agar warga yang belum terbiasa dengan teknologi tetap terlayani.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Kemudahan layanan digital menjadi alasan utama bagi kelurahan untuk mengurangi jumlah petugas yang bertugas di loket.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Aplikasi layanan administrasi sebaiknya segera menggantikan loket karena warga dapat mengurus surat dari rumah.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Paragraf menunjukkan manfaat aplikasi sekaligus risiko mengecualikan lansia; layanan tatap muka melengkapi akses digital."
+  },
+  {
+    "nomor": 30,
+    "ke": 30,
+    "dari": 30,
+    "soal": "Bacalah paragraf berikut!\n(1) Setiap pagi, pedagang di pasar tradisional mencatat harga bahan pokok di papan tulis kecil. (2) Catatan itu dibaca pembeli sebelum menawar dan dibandingkan dengan lapak lain. (3) Sebagian pedagang juga mengirim daftar harga melalui grup percakapan kepada pelanggan tetap. (4) Dinas perdagangan memakai catatan harga tersebut untuk memantau pergerakan harga. (5) Dengan demikian, keterbukaan harga membuat pasar tradisional lebih mudah dipantau dan dipercaya pembeli.\nKalimat utama paragraf tersebut ditunjukkan oleh nomor ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "(1)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "(2)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "(3)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "(4)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "(5)",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Kalimat (5) merangkum fungsi catatan harga pada kalimat sebelumnya dan menyatakan simpulan tentang keterbukaan harga."
+  }
+]

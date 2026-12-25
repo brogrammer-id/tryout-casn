@@ -1,0 +1,1202 @@
+[
+  {
+    "nomor": 1,
+    "ke": 1,
+    "dari": 30,
+    "soal": "Pemerintah sedang giat memindahkan Ibu Kota Negara dari Jakarta ke Nusantara. Banyak pro dan kontra di masyarakat. Dari perspektif nasionalisme, sikap yang paling tepat ditunjukkan oleh warga negara adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendukung pemindahan IKN dengan memberikan saran konstruktif agar sesuai kepentingan nasional.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengedukasi masyarakat sekitar IKN tentang pentingnya pembangunan berkelanjutan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Berpartisipasi menjaga kelestarian lingkungan di kawasan IKN sebagai bentuk cinta tanah air.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendorong keterlibatan masyarakat lokal agar merasakan manfaat ekonomi dari pembangunan IKN.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi langkah pemerintah karena menjadi simbol pemerataan pembangunan nasional.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Saran konstruktif mengaitkan dukungan kebijakan dengan kepentingan nasional, sehingga sikap nasionalisme tetap kritis dan bertanggung jawab."
+  },
+  {
+    "nomor": 2,
+    "ke": 2,
+    "dari": 30,
+    "soal": "Indonesia menghadapi tantangan dalam menjaga kedaulatan di Laut Natuna yang sering dimasuki kapal asing. Sikap nasionalis generasi muda yang paling tepat adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menguatkan literasi maritim agar memahami pentingnya laut bagi kedaulatan negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengkampanyekan kesadaran masyarakat untuk mendukung produk perikanan lokal.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendukung diplomasi damai pemerintah sembari menolak intervensi asing.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mempelajari teknologi kelautan untuk memperkuat pertahanan maritim bangsa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menghargai peran TNI AL yang menjaga perairan Indonesia dari ancaman luar.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Diplomasi damai menjaga kedaulatan melalui jalur yang proporsional dan menghindari eskalasi, sambil menolak campur tangan asing."
+  },
+  {
+    "nomor": 3,
+    "ke": 3,
+    "dari": 30,
+    "soal": "Belakangan ini penyebaran paham radikalisme dan intoleransi meningkat melalui media sosial. Upaya nasionalis yang paling tepat dilakukan pemuda adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyaring informasi yang diterima sebelum membagikan ke media sosial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Membuat konten positif tentang persatuan dan kebhinekaan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Aktif mengikuti literasi digital untuk menangkal paham radikal.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Melaporkan konten berbahaya yang memecah belah bangsa ke pihak berwenang.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengedukasi teman sebaya untuk lebih kritis terhadap propaganda intoleransi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Konten persatuan dan kebinekaan memberi tandingan positif terhadap narasi intoleran dan radikal di media sosial."
+  },
+  {
+    "nomor": 4,
+    "ke": 4,
+    "dari": 30,
+    "soal": "Pemilu sering menimbulkan polarisasi masyarakat. Sebagai warga negara yang menjunjung nasionalisme, sikap terbaik adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menghormati perbedaan pilihan politik sesama warga.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mendorong diskusi politik yang sehat dan santun.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menggunakan hak pilih secara bijak dengan mempertimbangkan visi calon.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendukung penyelenggara pemilu agar tetap netral dan transparan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tetap menjaga persatuan walaupun berbeda pilihan politik.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Perbedaan pilihan adalah bagian demokrasi; menjaga persatuan mencegah persaingan politik memecah masyarakat."
+  },
+  {
+    "nomor": 5,
+    "ke": 5,
+    "dari": 30,
+    "soal": "Bencana alam sering melanda berbagai daerah di Indonesia. Dari perspektif nasionalisme, tindakan warga negara yang paling mencerminkan cinta tanah air adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjadi relawan tanggap darurat untuk membantu korban bencana.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengurangi penggunaan plastik agar tidak menyumbat saluran air.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengedukasi masyarakat tentang pentingnya menjaga lingkungan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mendukung program penghijauan di daerah rawan bencana.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyumbangkan dana untuk membantu korban terdampak bencana.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Edukasi menjaga lingkungan membantu mengurangi risiko bencana dan menunjukkan kepedulian pada keselamatan serta kelestarian tanah air."
+  },
+  {
+    "nomor": 6,
+    "ke": 6,
+    "dari": 30,
+    "soal": "Data pribadi masyarakat Indonesia kerap terancam karena serangan siber dan kebocoran data. Sikap nasionalis warga negara dalam menghadapi isu ini adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan platform digital buatan anak bangsa untuk mendukung kedaulatan digital.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Belajar keamanan siber agar mampu melindungi diri dan orang lain.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengkampanyekan pentingnya perlindungan data pribadi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendukung pemerintah membuat regulasi perlindungan data yang kuat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Berpartisipasi dalam literasi digital agar lebih cerdas bermedia.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dukungan pada platform lokal mendorong kemampuan digital dalam negeri; perlindungan data tetap harus ditopang keamanan yang kuat."
+  },
+  {
+    "nomor": 7,
+    "ke": 7,
+    "dari": 30,
+    "soal": "Belakangan ini publik menyoroti kasus gratifikasi yang melibatkan sejumlah pejabat daerah. Fenomena ini menimbulkan krisis kepercayaan publik terhadap ASN. Sebagai calon ASN yang menjunjung tinggi nilai integritas, langkah paling tepat yang harus dilakukan adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menolak segala bentuk gratifikasi meskipun dianggap sebagai “hadiah tanda terima kasih” dan melaporkannya sesuai prosedur.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan edukasi kepada masyarakat bahwa pemberian hadiah kepada ASN bisa menimbulkan konflik kepentingan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong budaya kerja transparan dan akuntabel agar tidak ada ruang bagi praktik gratifikasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menjadi teladan dengan menunjukkan gaya hidup sederhana meskipun memiliki jabatan publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mendukung penguatan regulasi dan sanksi tegas terhadap pelanggaran gratifikasi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Menolak dan melaporkan gratifikasi sesuai prosedur menjaga integritas serta mencegah konflik kepentingan."
+  },
+  {
+    "nomor": 8,
+    "ke": 8,
+    "dari": 30,
+    "soal": "Menjelang Pemilu 2024, banyak terjadi pelanggaran netralitas ASN yang ditunjukkan melalui dukungan terbuka di media sosial. Hal ini dapat merusak kepercayaan publik terhadap profesionalisme ASN. Sebagai calon ASN yang menjunjung tinggi integritas, sikap yang paling tepat adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjaga netralitas dengan tidak terlibat dalam kampanye politik praktis, baik secara langsung maupun di media sosial.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengingatkan rekan sejawat untuk tetap menjaga netralitas sebagai bentuk tanggung jawab moral.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendukung penyelenggara pemilu untuk menjaga integritas dan transparansi proses demokrasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menggunakan hak pilih secara bijak tanpa mengumbar pilihan politik ke ruang publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengedukasi masyarakat bahwa ASN adalah abdi negara yang harus melayani semua warga tanpa diskriminasi politik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Netralitas di ruang publik maupun media sosial menjaga profesionalisme ASN dan kepercayaan masyarakat."
+  },
+  {
+    "nomor": 9,
+    "ke": 9,
+    "dari": 30,
+    "soal": "Belakangan ini, masyarakat menyoroti dugaan penyalahgunaan anggaran daerah dalam program bantuan sosial. Hal ini menimbulkan keraguan apakah anggaran benar-benar disalurkan tepat sasaran. Sebagai ASN berintegritas, tindakan paling tepat adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendorong penerapan sistem digitalisasi anggaran agar transparan dan dapat dipantau publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Melaporkan indikasi penyimpangan anggaran melalui mekanisme whistleblowing yang resmi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Menyampaikan laporan penggunaan anggaran secara terbuka kepada masyarakat sebagai bentuk akuntabilitas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Aktif mengawasi jalannya distribusi bantuan agar tepat sasaran.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menguatkan budaya anti-korupsi di lingkungan kerja agar tidak ada toleransi terhadap penyelewengan dana publik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kanal pelaporan resmi memberi jejak tindak lanjut dan membantu penyimpangan anggaran diperiksa secara akuntabel."
+  },
+  {
+    "nomor": 10,
+    "ke": 10,
+    "dari": 30,
+    "soal": "Publik dikejutkan dengan beredarnya kabar bahwa beberapa oknum ASN turut menyebarkan informasi bohong (hoaks) yang memecah belah masyarakat. Padahal ASN seharusnya menjadi teladan dalam menjaga ketertiban sosial. Tindakan paling tepat yang menunjukkan integritas seorang ASN adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Selalu melakukan verifikasi sumber sebelum membagikan informasi ke publik.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Membuat konten edukasi digital untuk melawan hoaks dan menguatkan literasi masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengedukasi rekan kerja agar tidak mudah terprovokasi oleh isu yang belum jelas kebenarannya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendukung program pemerintah dalam pemberantasan hoaks dan ujaran kebencian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menggunakan media sosial secara bijak untuk menyebarkan nilai-nilai persatuan dan etika publik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Verifikasi sumber sebelum berbagi mencegah ASN ikut menyebarkan hoaks yang dapat merusak kepercayaan dan persatuan."
+  },
+  {
+    "nomor": 11,
+    "ke": 11,
+    "dari": 30,
+    "soal": "Di era digital, masyarakat menuntut pelayanan publik yang cepat, transparan, dan bebas pungli. Namun masih banyak keluhan mengenai lambatnya pelayanan dan adanya praktik tidak etis. Sebagai ASN berintegritas, langkah paling tepat untuk meningkatkan kualitas pelayanan publik adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memberikan pelayanan yang sama cepat dan ramah kepada semua warga tanpa membeda-bedakan status sosial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mendukung penerapan sistem pelayanan digital untuk meminimalisasi praktik pungli.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menjadi teladan dengan menolak segala bentuk imbalan dari masyarakat dalam proses pelayanan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mengedepankan prinsip transparansi sehingga masyarakat dapat memantau setiap tahapan layanan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Terus melakukan evaluasi dan inovasi agar sistem pelayanan publik lebih sederhana dan efisien.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Menolak imbalan menjaga layanan bebas pungli serta memastikan warga dilayani berdasarkan aturan, bukan pemberian."
+  },
+  {
+    "nomor": 12,
+    "ke": 12,
+    "dari": 30,
+    "soal": "Belakangan ini, publik menyoroti beberapa kasus hukum yang menjadi sorotan nasional karena menyangkut perlindungan hak asasi manusia dan penegakan keadilan. Banyak masyarakat menuntut agar hukum ditegakkan secara adil tanpa pandang bulu. Sebagai calon ASN yang memahami pilar negara, sikap paling tepat dalam menanggapi isu ini adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendukung upaya pemerintah dalam menegakkan hukum secara adil dan transparan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mendorong sistem peradilan yang akuntabel agar masyarakat percaya terhadap proses hukum.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengedukasi masyarakat mengenai hak dan kewajiban hukum sebagai bentuk partisipasi negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengapresiasi langkah-langkah reformasi hukum untuk memperkuat supremasi hukum di Indonesia.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menjadi teladan dalam menjalankan hukum dan peraturan sebagai ASN yang berintegritas.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Penegakan hukum yang adil dan transparan menerapkan persamaan perlakuan serta kepastian hukum bagi warga."
+  },
+  {
+    "nomor": 13,
+    "ke": 13,
+    "dari": 30,
+    "soal": "Meningkatnya harga pangan dan perubahan iklim global memicu perhatian nasional tentang ketahanan ekonomi dan kedaulatan pangan. Pilar negara yang terkait menuntut ASN untuk berpikir strategis. Langkah paling tepat yang mencerminkan nasionalisme dan tanggung jawab terhadap pilar negara adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendukung program pemerintah untuk memperkuat ketahanan pangan melalui inovasi pertanian berkelanjutan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengedukasi masyarakat tentang pentingnya konsumsi pangan lokal untuk mendukung kedaulatan nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong pengembangan teknologi pertanian agar produktivitas meningkat dan pangan aman terjangkau.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Berpartisipasi dalam kegiatan pengawasan distribusi pangan agar tepat sasaran.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi kebijakan pemerintah yang mendukung petani lokal dan stabilisasi harga pangan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Inovasi pertanian berkelanjutan memperkuat ketersediaan pangan dan kemandirian nasional menghadapi perubahan iklim."
+  },
+  {
+    "nomor": 14,
+    "ke": 14,
+    "dari": 30,
+    "soal": "Menjelang 2025, dinamika politik regional dan global mempengaruhi stabilitas politik di Indonesia. Pilar negara yang menjadi fokus adalah persatuan dan kesatuan bangsa. Sikap paling tepat ASN yang berintegritas terhadap isu ini adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengedukasi masyarakat agar tidak mudah terprovokasi isu yang memecah belah bangsa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mendukung langkah pemerintah dalam menjaga persatuan melalui dialog dan diplomasi internal.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Menjadi teladan dalam menjunjung nilai kebhinekaan dan toleransi di lingkungan kerja dan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Aktif menyebarkan informasi positif yang memperkuat rasa kebangsaan dan persatuan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi semua pihak yang berperan menjaga stabilitas politik secara damai.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dialog dan diplomasi internal mengelola perbedaan tanpa kekerasan dan mendukung persatuan bangsa."
+  },
+  {
+    "nomor": 15,
+    "ke": 15,
+    "dari": 30,
+    "soal": "Belakangan ini, media sosial menjadi wadah utama interaksi masyarakat, termasuk generasi muda. Namun, terdapat kekhawatiran bahwa penyebaran konten negatif dan intoleransi digital dapat memengaruhi pemahaman Pancasila. Sebagai ASN yang memahami nilai dasar negara, langkah paling tepat untuk menumbuhkan Pancasila di era digital adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membuat dan menyebarkan konten edukatif yang menekankan nilai-nilai Pancasila secara kreatif dan interaktif.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengedukasi masyarakat agar kritis terhadap informasi yang memecah belah bangsa sambil menekankan sila-sila Pancasila.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendukung program pemerintah yang mempromosikan literasi digital berbasis nilai Pancasila.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menjadi teladan dalam perilaku etis dan toleran di dunia digital, sesuai prinsip Pancasila.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi inovasi platform digital yang mengedukasi masyarakat tentang Pancasila dan kebhinekaan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Konten edukatif menyampaikan nilai Pancasila dengan cara yang relevan bagi masyarakat digital."
+  },
+  {
+    "nomor": 16,
+    "ke": 16,
+    "dari": 30,
+    "soal": "Isu transparansi dan akuntabilitas pemerintah menjadi sorotan publik pada 2025. Banyak masyarakat menuntut agar prinsip-prinsip UUD 1945 dalam penyelenggaraan negara dijalankan dengan konsisten. Langkah ASN yang paling mencerminkan pemahaman pilar negara adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendukung kebijakan pemerintah yang menegakkan prinsip demokrasi dan hak asasi manusia sebagaimana diatur UUD 1945.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengedukasi masyarakat mengenai hak dan kewajiban warga negara yang tercantum dalam UUD 1945.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong birokrasi transparan dan akuntabel agar pelayanan publik sesuai prinsip UUD 1945.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menjadi teladan dalam mematuhi peraturan perundang-undangan dan menjalankan tugas sesuai konstitusi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi program reformasi birokrasi yang meningkatkan kualitas pelayanan publik secara konstitusional.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Mematuhi peraturan dan konstitusi membuat tugas ASN berjalan dalam batas hukum dan dapat dipertanggungjawabkan."
+  },
+  {
+    "nomor": 17,
+    "ke": 17,
+    "dari": 30,
+    "soal": "Geopolitik regional di Asia Tenggara semakin dinamis di 2025. Stabilitas dan kedaulatan NKRI menjadi isu penting yang mendapat perhatian nasional. Sikap ASN yang paling mencerminkan penguatan NKRI adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendukung diplomasi pemerintah yang menjaga kedaulatan wilayah dan kepentingan nasional.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengedukasi masyarakat tentang pentingnya persatuan, kesatuan, dan kedaulatan negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menjadi teladan dalam mematuhi hukum dan peraturan terkait pertahanan dan keamanan nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengapresiasi langkah strategis pemerintah dalam menjaga stabilitas politik dan ekonomi nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Berpartisipasi aktif dalam kegiatan yang memperkuat kesadaran bela negara dan nasionalisme.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Diplomasi mempertahankan kepentingan serta kedaulatan wilayah dengan langkah damai dan terukur."
+  },
+  {
+    "nomor": 18,
+    "ke": 18,
+    "dari": 30,
+    "soal": "Isu hangat 2025 menunjukkan maraknya penyebaran informasi yang bisa memecah belah masyarakat melalui media sosial. Banyak pihak menyoroti pentingnya menanamkan nilai persatuan seperti yang diperjuangkan pahlawan nasional. Sebagai ASN yang menjunjung tinggi Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika, langkah paling tepat adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menginisiasi program komunitas digital yang mempromosikan nilai persatuan dan menghormati perbedaan budaya.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Menyusun modul pembelajaran interaktif berbasis teknologi untuk mengenalkan perjuangan pahlawan nasional kepada generasi muda.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Membentuk forum lintas agama, suku, dan profesi untuk berdiskusi dan memperkuat kebhinekaan di masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendorong pemerintah mengadakan kampanye nasional tentang teladan pahlawan nasional dalam menjaga NKRI.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Melakukan penelitian dan publikasi ilmiah mengenai kontribusi pahlawan nasional dalam membangun persatuan bangsa.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Program komunitas digital mengajak warga melawan perpecahan sekaligus menghormati perbedaan budaya."
+  },
+  {
+    "nomor": 19,
+    "ke": 19,
+    "dari": 30,
+    "soal": "Di era transformasi digital dan reformasi birokrasi 2025, masyarakat menuntut ASN yang jujur, adil, dan berdedikasi. Pahlawan nasional menjadi inspirasi integritas dalam melayani rakyat. Sikap ASN yang paling tepat untuk meneladani pahlawan nasional adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membuat inovasi layanan publik berbasis digital yang efisien, transparan, dan bebas dari praktik yang merugikan masyarakat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengembangkan program mentoring bagi ASN muda untuk menanamkan nilai keberanian dan pengabdian ala pahlawan nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengorganisasi workshop atau pelatihan internal untuk meningkatkan profesionalisme dan integritas pegawai.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengapresiasi dan mempromosikan penghargaan bagi ASN yang menunjukkan keteladanan dalam integritas dan pelayanan publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyusun panduan etika digital bagi seluruh ASN agar layanan publik selaras dengan Pancasila dan UUD 1945.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Layanan digital yang efisien dan transparan meningkatkan mutu layanan sambil menjaga integritas dan kepentingan warga."
+  },
+  {
+    "nomor": 20,
+    "ke": 20,
+    "dari": 30,
+    "soal": "Pasal 28D ayat (1) UUD 1945 menyatakan bahwa setiap warga negara berhak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di depan hukum. Pemerintah di berbagai daerah telah berupaya menerapkan prinsip ini melalui pelayanan publik berbasis digital dan sistem peradilan elektronik. Manakah dari upaya berikut yang paling tepat mencerminkan implementasi pasal ini secara optimal dalam konteks modernisasi layanan publik?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pemerintah menyediakan akses e-court untuk mempermudah masyarakat mengajukan gugatan secara daring.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Pemerintah membangun aplikasi pengaduan masyarakat agar semua keluhan dapat ditindaklanjuti.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Pemerintah meningkatkan kapasitas sumber daya manusia di lembaga hukum agar penanganan perkara lebih cepat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pemerintah menyosialisasikan hak-hak hukum warga negara melalui seminar dan media sosial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Pemerintah memperkuat kolaborasi antara lembaga hukum dan komunitas masyarakat untuk memastikan keadilan terpenuhi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Akses e-court memudahkan warga menggunakan proses hukum dan mendukung kepastian serta perlakuan yang setara."
+  },
+  {
+    "nomor": 21,
+    "ke": 21,
+    "dari": 30,
+    "soal": "Dalam era globalisasi, maraknya arus informasi dari media sosial sering kali menimbulkan polarisasi antar kelompok masyarakat. Fenomena ini dapat menjadi tantangan dalam menjaga persatuan bangsa. Menurut Anda, langkah yang paling tepat dalam menghadapi tantangan tersebut agar semangat Bhinneka Tunggal Ika tetap terjaga adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menguatkan literasi digital masyarakat agar mampu memilah informasi secara kritis.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mendorong generasi muda untuk berpartisipasi aktif dalam kampanye damai di media sosial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperkuat pendidikan kewarganegaraan di sekolah agar siswa memahami nilai persatuan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Meningkatkan program dialog antarbudaya yang difasilitasi pemerintah maupun komunitas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mendorong tokoh agama dan tokoh masyarakat untuk menyuarakan pentingnya toleransi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Literasi digital membantu masyarakat memeriksa informasi sebelum mempercayai atau menyebarkannya, sehingga polarisasi dapat ditekan."
+  },
+  {
+    "nomor": 22,
+    "ke": 22,
+    "dari": 30,
+    "soal": "Arus migrasi penduduk ke kota besar sering menimbulkan gesekan sosial akibat perbedaan budaya dan gaya hidup. Kondisi ini berpotensi melemahkan semangat Bhinneka Tunggal Ika jika tidak dikelola dengan baik. Upaya paling tepat untuk mengatasi tantangan tersebut adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meningkatkan peran pemerintah daerah dalam menciptakan ruang publik inklusif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan pendidikan multikultural kepada pendatang dan warga asli.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Mengembangkan program kerja sama ekonomi antar komunitas lokal dan pendatang.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mendorong organisasi masyarakat untuk mengadakan kegiatan lintas budaya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memperkuat kampanye toleransi melalui media sosial lokal dan nasional.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pendidikan multikultural membantu pendatang dan warga setempat memahami perbedaan serta hidup berdampingan dengan saling menghormati."
+  },
+  {
+    "nomor": 23,
+    "ke": 23,
+    "dari": 30,
+    "soal": "Era digital 2025 menghadirkan tantangan berupa penyebaran ujaran kebencian berbasis suku, agama, ras, dan antargolongan (SARA) yang cepat menyebar di media sosial. Dalam menjaga Bhinneka Tunggal Ika, langkah paling efektif adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendorong kolaborasi pemerintah dan platform digital untuk memblokir konten negatif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Meningkatkan literasi digital masyarakat untuk membedakan informasi positif dan provokatif.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Mengoptimalkan peran tokoh masyarakat dalam memberi klarifikasi terhadap isu SARA.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memperkuat hukum dan sanksi bagi penyebar ujaran kebencian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan kegiatan kampanye kreatif tentang toleransi di media sosial.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Literasi digital membantu warga mengenali ujaran kebencian dan provokasi sebelum ikut menyebarkannya."
+  },
+  {
+    "nomor": 24,
+    "ke": 24,
+    "dari": 30,
+    "soal": "Fenomena politik identitas sering dimanfaatkan dalam kontestasi politik untuk memperkuat dukungan kelompok tertentu. Jika tidak dikelola, hal ini bisa mengganggu semangat persatuan. Upaya paling tepat untuk mencegah dampak negatif politik identitas adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengedukasi masyarakat agar memilih pemimpin berdasarkan program, bukan latar belakang.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Meningkatkan partisipasi aktif masyarakat dalam kegiatan demokrasi deliberatif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong media untuk menyajikan pemberitaan yang menekankan persatuan bangsa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memperkuat peran partai politik dalam menolak kampanye berbasis identitas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengembangkan forum lintas agama dan budaya untuk membangun kesadaran kolektif.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Menilai pemimpin dari program mengalihkan pilihan dari identitas kelompok ke gagasan dan kinerja, sehingga mengurangi politik yang memecah belah."
+  },
+  {
+    "nomor": 25,
+    "ke": 25,
+    "dari": 30,
+    "soal": "Akhir-akhir ini, demonstrasi mahasiswa terkait kebijakan pemerintah kembali marak. Sebagai negara demokrasi, demonstrasi merupakan hak yang dijamin konstitusi. Namun, jika tidak dikelola dengan baik, demonstrasi bisa menimbulkan gangguan ketertiban umum. Langkah paling tepat untuk menjaga keseimbangan antara hak demokrasi dan stabilitas nasional adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memperkuat dialog antara pemerintah dan mahasiswa sebelum kebijakan diambil.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan ruang terbuka bagi masyarakat untuk menyampaikan aspirasi secara damai.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengoptimalkan peran aparat keamanan dalam menjaga demonstrasi tetap kondusif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Melibatkan tokoh masyarakat dan akademisi untuk menjembatani komunikasi pemerintah dan mahasiswa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan transparansi pemerintah dalam menyampaikan alasan di balik setiap kebijakan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dialog memberi ruang bagi aspirasi mahasiswa sebelum keputusan dibuat dan membantu mencegah konflik serta gangguan ketertiban."
+  },
+  {
+    "nomor": 26,
+    "ke": 26,
+    "dari": 30,
+    "soal": "Bacalah paragraf berikut dengan cermat:\n\nPerkembangan teknologi digital telah membawa perubahan besar dalam kehidupan masyarakat modern. Kini, berbagai aktivitas dapat dilakukan secara daring, mulai dari berbelanja, bekerja, hingga belajar. Kemudahan ini membuat masyarakat lebih efisien dalam memanfaatkan waktu. Namun, di sisi lain, masyarakat juga dituntut untuk bijak dalam menggunakan teknologi agar tidak menimbulkan dampak negatif.\n\nIde pokok paragraf di atas adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Masyarakat modern dapat melakukan banyak aktivitas secara daring.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Teknologi digital membawa perubahan besar dalam kehidupan masyarakat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Kemudahan teknologi membuat masyarakat lebih efisien dalam memanfaatkan waktu.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Masyarakat dituntut bijak dalam menggunakan teknologi agar tidak menimbulkan dampak negatif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Perkembangan teknologi digital mempermudah aktivitas sehari-hari masyarakat modern.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Ide pokok merangkum seluruh paragraf: teknologi digital mengubah aktivitas masyarakat; contoh manfaat dan imbauan bijak menjadi penjelasnya."
+  },
+  {
+    "nomor": 27,
+    "ke": 27,
+    "dari": 30,
+    "soal": "Bacalah paragraf berikut dengan seksama:\n\nLingkungan yang bersih dan sehat merupakan kunci terciptanya kualitas hidup yang baik. Dengan menjaga kebersihan lingkungan, masyarakat dapat terhindar dari berbagai penyakit menular. Selain itu, lingkungan yang asri juga memberikan kenyamanan dan mendukung aktivitas sehari-hari. Oleh karena itu, setiap individu memiliki tanggung jawab untuk menjaga kebersihan di sekitarnya.\n\nIde pokok paragraf di atas adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Lingkungan bersih membuat masyarakat terhindar dari berbagai penyakit menular.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Setiap individu memiliki tanggung jawab untuk menjaga kebersihan lingkungan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Lingkungan bersih dan sehat merupakan kunci terciptanya kualitas hidup yang baik.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Lingkungan yang asri dapat memberikan kenyamanan dalam aktivitas sehari-hari.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menjaga kebersihan lingkungan penting untuk kesehatan dan kenyamanan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kalimat pertama menjadi gagasan utama, sedangkan kalimat berikut menjelaskan manfaat lingkungan bersih dan tanggung jawab menjaganya."
+  },
+  {
+    "nomor": 28,
+    "ke": 28,
+    "dari": 30,
+    "soal": "Manakah kalimat yang menggunakan bentuk baku sesuai dengan kaidah bahasa Indonesia?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mahasiswa itu sedang mempelajari tehnologi informasi untuk meningkatkan keterampilan digitalnya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mahasiswa itu sedang mempelajari teknologi informasi untuk meningkatkan keterampilan digitalnya.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Mahasiswa itu sedang mempelajari tekhnologi informasi untuk meningkatkan keterampilan digitalnya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mahasiswa itu sedang mempelajari tekhnologi informasi untuk meningkatkan keterampilan digitalnya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mahasiswa itu sedang mempelajari tehnologi informasi untuk meningkatkan keterampilan digitalnya.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kalimat pilihan memakai bentuk kata baku dan susunan yang sesuai kaidah bahasa Indonesia."
+  },
+  {
+    "nomor": 29,
+    "ke": 29,
+    "dari": 30,
+    "soal": "Pilihlah kalimat baku yang sesuai dengan kaidah penulisan bahasa Indonesia!",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kami berharap agar program pelatihan tersebut dapat meningkatkan kompetensi pegawai secara menyeluruh.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Kami berharap agar program pelatihan tersebut bisa meningkatkan kompetensi pegawai secara menyeluruh.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kami berharap agar program pelatihan tersebut dapat meningkatkan kompetensi pegawai secara menyeluruh dengan baik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Kami berharap agar program pelatihan tersebut dapat meningkatkan kompetensi pegawai dengan maksimal.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kami berharap agar program pelatihan tersebut dapat meningkatkan kemampuan pegawai secara penuh.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kalimat pilihan menggunakan bentuk baku dan menyampaikan maksud secara jelas serta efektif."
+  },
+  {
+    "nomor": 30,
+    "ke": 30,
+    "dari": 30,
+    "soal": "Manakah kalimat berikut yang paling sesuai dengan penggunaan kata baku dalam bahasa Indonesia?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Para peserta seminar itu mengisi formulir registrasi secara tertib.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Para peserta seminar itu mengisi formulir registrasi secara teratur.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Para peserta seminar itu mengisi formulir registrasi dengan tertata.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Para peserta seminar itu mengisi formulir registrasi dengan rapih.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Para peserta seminar itu mengisi formulir registrasi dengan rapi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kata-kata pada kalimat pilihan menggunakan bentuk baku dan sesuai konteks seminar resmi."
+  }
+]

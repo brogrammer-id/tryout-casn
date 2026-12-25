@@ -1,0 +1,2027 @@
+[
+  {
+    "nomor": 66,
+    "ke": 1,
+    "dari": 45,
+    "soal": "Mesin biometrik gagal membaca sidik jari seorang lansia penerima bantuan sosial karena guratan jarinya sudah aus. Prosedur menyediakan verifikasi manual yang memakan waktu sekitar dua puluh menit, sementara empat puluh orang masih mengantre dan hanya dua loket yang beroperasi. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Lansia tersebut saya persilakan duduk di kursi prioritas, lalu verifikasi manualnya dikerjakan begitu antrean pada kedua loket mulai berkurang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Kendala sidik jari itu saya laporkan kepada pengelola sistem, supaya mesin yang lebih peka dapat diusulkan dalam pengadaan tahun berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Jadwal khusus verifikasi manual saya siapkan esok pagi untuk lansia tersebut, lengkap dengan catatan agar petugas berikutnya langsung paham.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Verifikasi manual saya kerjakan langsung di loket sampai tuntas, dan pengantre lain saya beri penjelasan santun tentang alasan jeda tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Verifikasi manual dijalankan di meja terpisah oleh satu petugas pendukung, sedangkan loket utama tetap melayani antrean warga lainnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Verifikasi manual tetap diberikan tanpa menghentikan antrean utama, sehingga warga terbantu dan layanan lain terus berjalan."
+  },
+  {
+    "nomor": 67,
+    "ke": 2,
+    "dari": 45,
+    "soal": "Rumah sakit daerah tempat Anda bekerja sudah menerapkan pendaftaran daring. Data tiga bulan menunjukkan rata-rata waktu tunggu turun 40 persen, tetapi pasien berusia di atas 60 tahun tetap datang sejak subuh untuk mengambil nomor. Sebagai staf mutu layanan, langkah awal paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Loket pendamping pendaftaran bagi lansia saya usulkan dibuka tiap pagi, dengan petugas yang membantu proses daring sampai nomor diperoleh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Beberapa pasien lansia saya ajak berbincang saat subuh untuk menggali alasannya, lalu temuannya dipakai menguji perbaikan alur pendaftaran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Anggota keluarga pasien lansia saya libatkan lewat panduan singkat, sehingga pendaftaran daring dapat mereka bantu dari rumah masing-masing.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Capaian penurunan waktu tunggu saya sebarkan melalui poster dan pengeras suara, supaya pasien lansia makin yakin pada pendaftaran daring.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Ruang tunggu dibuka lebih awal dengan kursi dan air minum yang memadai, agar pasien lansia tetap nyaman selama menanti loket beroperasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Menggali pengalaman pasien langsung membantu menemukan penyebab dan menguji perbaikan yang sesuai."
+  },
+  {
+    "nomor": 68,
+    "ke": 3,
+    "dari": 45,
+    "soal": "Saat antrean layanan perizinan sedang padat, seorang tokoh masyarakat yang selama ini banyak membantu program instansi meminta berkasnya didahulukan karena akan menghadiri acara warga. Beberapa pengantre mulai memperhatikan percakapan tersebut. Respons paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Persetujuan para pengantre saya mintakan terlebih dahulu secara terbuka, dan berkas beliau baru didahulukan apabila semuanya tidak berkeberatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Beliau saya persilakan mengikuti urutan yang ada dengan penjelasan santun, sembari saya sampaikan perkiraan waktu gilirannya secara akurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Berkas beliau saya periksa sekilas di sela pergantian nomor, sehingga jasanya tetap dihargai dan antrean warga hanya tertunda sebentar saja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Kepada beliau saya jelaskan dengan hormat bahwa urutan berlaku bagi semua, lalu saya tawarkan jalur daring atau penitipan berkas yang resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Permintaan beliau saya teruskan kepada kepala loket, supaya keputusan mengenai pengecualian urutan diambil oleh pejabat yang berwenang di sana.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Aturan antrean diterapkan adil sambil tetap menawarkan cara layanan yang praktis kepada tokoh tersebut."
+  },
+  {
+    "nomor": 69,
+    "ke": 4,
+    "dari": 45,
+    "soal": "Seorang warga kesal karena sudah dua kali pulang untuk melengkapi berkas. Setelah Anda periksa, daftar syarat di situs web instansi ternyata masih versi lama dan berbeda dari yang dipakai di loket. Dokumen yang kurang sebenarnya dapat diakses instansi melalui basis data internal. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Permohonan maaf saya sampaikan, dokumen yang kurang ditarik dari basis data internal, dan pembaruan situs diminta kepada pengelola hari itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Dokumen yang kurang saya lengkapi melalui basis data internal sampai permohonannya selesai, kemudian warga saya antar menuju loket pengambilan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Daftar syarat terbaru saya cetak dan jelaskan satu per satu, kemudian warga memperoleh nomor prioritas untuk kunjungannya pada hari berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Pengelola situs saya hubungi agar daftar syarat segera diperbarui, dan warga saya beri tahu bahwa masukannya sangat berarti bagi instansi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Kekesalan warga saya dengarkan sampai tuntas dengan sikap tenang, lalu formulir pengaduan resmi saya bantu isikan supaya tercatat dengan baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Permintaan maaf, penyelesaian berkas, dan pembaruan informasi mencegah warga lain mengalami masalah yang sama."
+  },
+  {
+    "nomor": 70,
+    "ke": 5,
+    "dari": 45,
+    "soal": "Mobil perpustakaan keliling yang Anda kelola melayani enam sekolah. Dua sekolah di dekat kota selalu ramai peminjam, sedangkan sekolah terjauh sepi karena mobil selalu tiba saat siswa sedang mengikuti pelajaran. Pimpinan meminta usulan agar armada lebih bermanfaat. Usulan terbaik Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Frekuensi kunjungan ditambah pada dua sekolah yang ramai, karena data peminjaman di sana sudah membuktikan besarnya manfaat layanan bagi siswa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Koleksi untuk sekolah terjauh diperbarui dengan bacaan populer pilihan siswa, supaya minat mereka terhadap layanan keliling ini kembali tumbuh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Jam kunjungan ke sekolah terjauh digeser ke waktu istirahat sesuai kesepakatan guru, kemudian jumlah peminjamnya dibandingkan setelah sebulan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Kotak buku bergilir dititipkan di sekolah terjauh dengan pengelolaan oleh guru, sehingga siswa dapat meminjam tanpa bergantung pada jadwal mobil.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Rute keenam sekolah dipertahankan seperti semula, dengan laporan kunjungan yang lebih rinci sebagai dasar evaluasi armada pada akhir tahun nanti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Menyesuaikan waktu kunjungan dengan jadwal sekolah mengatasi penyebab rendahnya peminjaman dan hasilnya dapat dievaluasi."
+  },
+  {
+    "nomor": 71,
+    "ke": 6,
+    "dari": 45,
+    "soal": "Pada hari libur, Anda berbelanja di pasar dan bertemu seorang pedagang yang mengenali Anda sebagai pegawai layanan jaminan sosial. Ia cemas karena kepesertaan anaknya tidak aktif, padahal besok pagi anaknya dijadwalkan berobat. Anda tidak membawa perangkat kerja. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pokok masalahnya saya dengarkan, lalu kanal layanan resmi yang aktif hari itu kami hubungi bersama agar statusnya jelas sebelum besok pagi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Rekan yang sedang piket saya telepon untuk menitipkan kasusnya, kemudian pedagang itu saya minta menunggu kabar melalui telepon genggamnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Rasa cemasnya saya tenangkan dengan penjelasan umum tentang aturan kepesertaan, supaya ia memahami penyebab status menjadi tidak aktif dahulu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Kedatangannya saya tunggu di kantor pada jam buka esok hari, dan berkasnya saya janjikan menjadi yang pertama diperiksa di loket pelayanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Nomor layanan resmi dan daftar dokumen yang diperlukan saya tuliskan lengkap, sehingga ia dapat mengurusnya sendiri sepulang dari berdagang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Membantu melalui kanal resmi memberi kepastian tanpa mencampuradukkan layanan pribadi dan kewenangan jabatan."
+  },
+  {
+    "nomor": 72,
+    "ke": 7,
+    "dari": 45,
+    "soal": "Pusat panggilan instansi Anda menargetkan durasi maksimal lima menit per telepon. Anda sedang melayani seorang penelepon lanjut usia yang gugup karena baru menerima pesan mencurigakan mengatasnamakan instansi dan sudah telanjur mengirim foto KTP. Waktu telah berjalan empat menit. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Inti laporannya saya rangkum dalam sisa waktu yang tersedia, kemudian nomor tiket saya berikan supaya ia dapat memantau tindak lanjut laporan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Panduan pengamanan data saya kirim lewat pesan singkat dari nomor resmi, sehingga penelepon dapat membacanya kembali dengan tenang di rumah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Panggilan saya lanjutkan sampai langkah pengamanan datanya jelas dan dipahami, lalu alasan kelebihan durasi saya catat di laporan panggilan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Panggilan balik saya jadwalkan pada jam yang lebih longgar hari itu juga, agar penjelasan pengamanan data bisa diberikan dengan lebih leluasa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Penelepon saya sambungkan ke petugas pengaduan khusus dengan pengantar ringkas, sehingga ia tidak perlu mengulang seluruh ceritanya dari awal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Kebutuhan keamanan penelepon lebih penting daripada target durasi; alasan durasi dicatat untuk akuntabilitas."
+  },
+  {
+    "nomor": 73,
+    "ke": 8,
+    "dari": 45,
+    "soal": "Seorang warga melaporkan lampu jalan padam di tikungan rawan kecelakaan kepada dinas Anda. Ternyata ruas jalan tersebut merupakan kewenangan pemerintah provinsi, dan warga itu mengaku sudah pernah diarahkan ke kantor lain tanpa hasil. Respons paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Laporan saya teruskan ke dinas provinsi melalui kanal resmi, lalu warga saya kabari nomor laporan serta perkembangannya sampai ada kepastian.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Rambu peringatan sementara saya usulkan dipasang di tikungan itu bersama aparat desa, sementara warga melanjutkan laporannya ke pihak provinsi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Laporan saya masukkan ke rekap pengaduan bulanan dinas, supaya isu lampu jalan dapat diangkat dalam rapat koordinasi antardaerah berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Kontak pejabat provinsi yang menangani lampu jalan saya carikan dan berikan kepada warga, supaya laporannya kali ini tepat sampai ke sasaran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Pembagian kewenangan jalan saya jelaskan memakai peta ruas, sehingga warga memahami instansi mana yang seharusnya memperbaiki lampu tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Meneruskan laporan ke instansi berwenang dan memberi nomor pelacakan memastikan warga tetap mendapat tindak lanjut."
+  },
+  {
+    "nomor": 74,
+    "ke": 9,
+    "dari": 45,
+    "soal": "Bappeda meminta satu angka kemiskinan desa untuk dokumen perencanaan. Dinas Anda dan dinas lain ternyata memiliki angka yang berbeda, dan masing-masing yakin datanya paling benar. Batas waktu penyerahan tinggal enam hari. Sebagai penghubung antardinas, langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Angka yang tanggal pendataannya paling baru saya usulkan sebagai acuan, supaya dokumen perencanaan selesai tepat waktu tanpa rapat berulang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Kedua tim data duduk bersama membandingkan definisi dan waktu pendataan, kemudian angka disepakati beserta catatan metode yang dipakai bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Perpanjangan waktu saya ajukan kepada Bappeda, sehingga masing-masing dinas dapat memeriksa ulang datanya secara lebih teliti di internal unit.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Badan statistik setempat kami undang sebagai penengah untuk menilai kedua data, dan hasil penilaiannya dijadikan rujukan oleh masing-masing dinas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Kedua angka saya serahkan kepada Bappeda secara berdampingan, dilengkapi penjelasan sumber agar perencana dapat memilih yang paling sesuai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Menyamakan definisi dan metode membuat angka dapat dibandingkan, bukan sekadar memilih salah satu data."
+  },
+  {
+    "nomor": 75,
+    "ke": 10,
+    "dari": 45,
+    "soal": "Instansi Anda bekerja sama dengan sebuah universitas untuk mengkaji program pertanian. Tim kampus ingin menunggu data lengkap satu musim agar layak dipublikasikan, sedangkan pimpinan Anda membutuhkan rekomendasi dalam dua bulan. Kedua pihak mulai enggan bertemu. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tim kampus saya bantu dengan tambahan tenaga pengumpul data dari dinas, sehingga kelengkapan data satu musim dapat dikejar lebih cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Isi perjanjian kerja sama saya kirimkan kembali kepada kedua pihak, supaya jadwal dan kewajiban yang telah disepakati menjadi pegangan bersama lagi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Kebutuhan rekomendasi dua bulan saya penuhi dengan analisis internal dinas, sementara kampus tetap leluasa menuntaskan kajiannya sesuai rencana awal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Pimpinan saya beri pemahaman mengenai pentingnya data lengkap, agar tenggat rekomendasi dapat disesuaikan dengan kebutuhan ilmiah pihak universitas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Tahapan hasil kami rancang ulang bersama, berupa temuan awal untuk kebijakan pada bulan kedua dan kajian penuh untuk publikasi setelah musim usai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Tahapan hasil memberi pimpinan temuan awal tepat waktu sekaligus menjaga mutu kajian penuh."
+  },
+  {
+    "nomor": 76,
+    "ke": 11,
+    "dari": 45,
+    "soal": "Sebuah perusahaan bersedia mendanai perbaikan sepuluh posyandu melalui program tanggung jawab sosial. Namun, perusahaan meminta logonya dipasang besar di seluruh ruangan, termasuk pada materi edukasi gizi, padahal salah satu produknya adalah minuman manis. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Bentuk apresiasi saya rundingkan ulang, misalnya prasasti di area luar dan laporan publik, dengan materi edukasi gizi tetap bebas dari merek.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Pedoman kerja sama instansi saya paparkan kepada perusahaan, kemudian ukuran dan letak logo disesuaikan sepenuhnya mengikuti ketentuan yang ada.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Logo perusahaan disetujui pada semua ruangan posyandu, dengan syarat materi gizinya ditinjau lebih dahulu oleh tenaga kesehatan dari puskesmas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Dana perusahaan saya usulkan dialihkan untuk perbaikan jalan atau taman, sehingga kerja sama berlanjut tanpa bersentuhan dengan urusan kesehatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Calon mitra lain yang usahanya lebih dekat dengan bidang kesehatan saya cari lebih dahulu, sementara tawaran perusahaan ini ditunda dengan sopan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Apresiasi dirundingkan agar mitra diakui tanpa menjadikan ruang edukasi publik sebagai iklan."
+  },
+  {
+    "nomor": 77,
+    "ke": 12,
+    "dari": 45,
+    "soal": "Anda memimpin tim lintas unit dengan rapat mingguan daring. Perwakilan unit pelaksana di pulau terluar jarang berbicara, padahal unitnya menguasai data lapangan terpenting. Setelah ditelusuri, sinyal di sana sering terputus dan diskusi selalu didominasi peserta dari kantor pusat. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Bantuan perangkat penguat sinyal saya ajukan kepada bagian umum, supaya perwakilan pulau terluar dapat mengikuti jalannya rapat tanpa terputus.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Peserta rapat saya ingatkan agar lebih aktif berpendapat, karena keberhasilan tim bergantung pada keberanian setiap unit untuk berbagi informasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Rekaman rapat dan notulen lengkap saya kirimkan setiap pekan, sehingga unit di pulau terluar tetap mengetahui seluruh keputusan yang telah diambil.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Pola kerja saya ubah dengan masukan tertulis sebelum rapat dan giliran bicara yang terjadwal, sehingga data dari pulau terluar ikut dibahas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Perwakilan pulau terluar saya hubungi lewat telepon sebelum tiap rapat, kemudian pokok pikirannya saya sampaikan sendiri di dalam forum tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Perubahan cara rapat membuka ruang kontribusi bagi unit yang memiliki data penting."
+  },
+  {
+    "nomor": 78,
+    "ke": 13,
+    "dari": 45,
+    "soal": "Kerja sama pelatihan digital antara dinas Anda dan sebuah yayasan berjalan baik selama setahun. Setelah pimpinan yayasan berganti, surat Anda tidak kunjung dijawab dan pelatihan angkatan ketiga terancam batal, sementara 60 peserta sudah mendaftar. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pelatih dari dinas sendiri saya siapkan sebagai pengganti, sehingga 60 pendaftar tetap memperoleh haknya sekalipun yayasan belum juga menjawab.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Para pendaftar saya kabari mengenai kemungkinan penundaan, lalu jadwal angkatan ketiga ditetapkan kembali sesudah ada jawaban dari pihak yayasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Pertemuan perkenalan dengan pimpinan baru saya upayakan, membawa ringkasan hasil dua angkatan sekaligus menanyakan arah prioritas yayasan kini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Surat susulan saya kirimkan dengan melampirkan naskah kerja sama yang masih berlaku, disertai batas waktu jawaban yang wajar bagi pihak yayasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Staf yayasan yang selama ini menangani pelatihan saya temui, supaya ia dapat menjelaskan nilai program tersebut kepada pimpinannya yang baru itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Membangun hubungan dengan pimpinan baru dan meninjau hasil lama membantu kerja sama berlanjut sesuai prioritas baru."
+  },
+  {
+    "nomor": 79,
+    "ke": 14,
+    "dari": 45,
+    "soal": "Setelah banjir, belasan komunitas relawan datang ke posko yang Anda koordinasikan. Bantuan makanan menumpuk di satu dusun yang mudah dijangkau, sementara dua dusun lain kekurangan air bersih. Setiap komunitas ingin menyalurkan bantuannya sendiri. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Setiap komunitas saya tetapkan wilayah tugasnya melalui surat posko, sehingga penyaluran ke tiga dusun segera merata dan mudah untuk dipantau.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Peta kebutuhan tiap dusun saya buka kepada semua komunitas, lalu wilayah dan jenis bantuan dibagi bersama sesuai kemampuan masing-masing relawan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Permintaan air bersih untuk dua dusun saya ajukan kepada dinas terkait, sedangkan relawan tetap leluasa menyalurkan bantuannya masing-masing.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Seluruh bantuan saya minta diserahkan ke gudang posko, kemudian petugas dinas mendistribusikannya ke dusun sesuai dengan data kebutuhan warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Setiap bantuan yang tiba saya catat dengan rinci menurut asal komunitasnya, supaya laporan pertanggungjawaban posko lengkap ketika masa darurat usai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Pembagian bantuan berdasarkan peta kebutuhan mengarahkan sumber daya ke dusun yang paling memerlukan."
+  },
+  {
+    "nomor": 80,
+    "ke": 15,
+    "dari": 45,
+    "soal": "Dalam laporan kepada pimpinan, sebuah unit menuliskan inovasi layanan sebagai hasil kerjanya sendiri. Padahal, inovasi itu dikerjakan bersama tim Anda selama empat bulan. Anggota tim Anda kecewa dan enggan melanjutkan kerja sama tahap kedua. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Ketua unit tersebut saya ajak bicara langsung agar laporannya dilengkapi peran kedua tim, lalu cara pelaporan tahap kedua disepakati di awal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Kontribusi tim saya susun dalam laporan pelengkap dengan bukti kerja empat bulan, kemudian disampaikan kepada pimpinan melalui jalur yang resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Anggota tim saya kuatkan bahwa manfaat bagi warga lebih utama daripada pengakuan, sehingga kerja sama tahap kedua dapat terus berlanjut baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Tugas tahap kedua saya pisahkan secara tegas antara kedua unit, supaya hasil kerja masing-masing terlihat jelas dalam laporan yang berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Penghargaan internal saya berikan kepada anggota tim atas kerja kerasnya, dan isi laporan unit tersebut saya biarkan sebagai pembelajaran bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Klarifikasi langsung dan kesepakatan pelaporan menjaga pengakuan kontribusi secara adil dan profesional."
+  },
+  {
+    "nomor": 81,
+    "ke": 16,
+    "dari": 45,
+    "soal": "Anda mengetahui dua bidang di instansi yang sama akan mengadakan penyuluhan di desa yang sama pada pekan yang sama. Sasaran pesertanya sama, dan kepala desa mengeluh karena warga sulit meninggalkan sawah dua kali. Anggaran kedua kegiatan sudah disetujui. Inisiatif paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Usulan kalender kegiatan terpadu saya sampaikan pada rapat tahunan instansi, supaya benturan jadwal antarbidang dapat dicegah pada tahun mendatang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Kedua penanggung jawab saya hubungkan untuk menggabungkan acara dalam satu hari, dengan materi dan pertanggungjawaban anggaran tetap terpisah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Undangan peserta saya bagi menjadi dua kelompok yang berbeda, sehingga setiap warga cukup menghadiri salah satu penyuluhan pada pekan tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Lokasi kegiatan bidang saya pindahkan ke desa tetangga yang kebutuhannya serupa, supaya manfaat penyuluhan menjangkau lebih banyak kelompok warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Jadwal bidang saya undur beberapa pekan setelah berunding dengan kepala desa, sehingga warga memiliki jeda yang cukup di antara kedua acara tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Menggabungkan kegiatan mengurangi beban warga sambil mempertahankan materi dan pertanggungjawaban anggaran."
+  },
+  {
+    "nomor": 82,
+    "ke": 17,
+    "dari": 45,
+    "soal": "Anda bertugas mendata rumah tangga di sebuah kampung adat. Setibanya di sana, warga sedang memasuki masa hening adat selama tiga hari dan tidak menerima tamu, sedangkan batas akhir pendataan tersisa lima hari. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Data kampung itu saya lengkapi dari arsip desa tahun sebelumnya, sehingga ketenangan warga terjaga dan batas akhir pendataan tetap terpenuhi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Masa hening saya hormati sambil mendata wilayah lain, dan jadwal dua hari terakhir di kampung itu saya sepakati melalui juru bicara adatnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Perpanjangan waktu saya mintakan kepada koordinator pendataan, supaya warga dapat menuntaskan masa heningnya tanpa merasa dikejar oleh petugas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Formulir isian saya titipkan pada perangkat desa, sehingga data rumah tangga dapat dilengkapi tanpa petugas perlu masuk ke dalam kampung itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Juru bicara adat saya temui untuk memohon arahan, lalu saya menunggu di desa terdekat sampai warga siap menerima kedatangan petugas pendataan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Menghormati masa adat sambil menyusun jadwal bersama menjaga tenggat tanpa mengabaikan warga."
+  },
+  {
+    "nomor": 83,
+    "ke": 18,
+    "dari": 45,
+    "soal": "Rapat unit Anda sering berlangsung dalam bahasa daerah karena sebagian besar pegawai berasal dari daerah yang sama dan merasa suasananya lebih akrab. Dua pegawai baru dari pulau lain kerap diam dan beberapa kali salah menangkap tugas. Sebagai sesama anggota tim, tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Penjelasan ulang dalam bahasa Indonesia saya sampaikan setiap pokok bahasan selesai, sehingga kedua rekan baru dapat langsung menanggapinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Ringkasan tugas berbahasa Indonesia saya kirimkan kepada kedua rekan setelah rapat, supaya tidak ada lagi pekerjaan yang keliru dipahami mereka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Kedua rekan baru saya semangati agar tidak sungkan bertanya, karena suasana kekeluargaan di unit ini sebenarnya sangat terbuka bagi siapa saja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Kelas kecil bahasa daerah saya tawarkan setiap jam istirahat, sehingga kedua rekan baru lebih cepat akrab dan mampu mengikuti jalannya rapat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Kesepakatan memakai bahasa Indonesia untuk isi rapat saya usulkan kepada tim, dan bahasa daerah tetap hidup dalam obrolan santai seusai rapat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Bahasa Indonesia memastikan seluruh peserta dapat mengikuti rapat, sementara bahasa daerah tetap dihargai dalam percakapan informal."
+  },
+  {
+    "nomor": 84,
+    "ke": 19,
+    "dari": 45,
+    "soal": "Saat makan siang, seorang rekan menirukan logat daerah rekan lain untuk bercanda dan hampir semua orang tertawa. Rekan yang ditirukan ikut tersenyum, tetapi sejak itu ia jarang bergabung makan siang. Pelaku dikenal baik dan mungkin tidak menyadari dampaknya. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Rekan yang bercanda saya ajak bicara empat mata soal dampaknya, dan rekan yang menjauh saya sapa untuk mendengar perasaan serta keinginannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Topik obrolan saya alihkan setiap kali candaan serupa muncul, sehingga suasana makan siang tetap cair tanpa ada pihak yang merasa ditegur.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Pada makan siang berikutnya saya sampaikan kepada semua orang bahwa candaan soal logat sebaiknya dihindari demi menjaga perasaan sesama rekan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Pimpinan saya beri masukan agar pembinaan etika keberagaman diadakan, sehingga seluruh pegawai lebih peka ketika bergurau di lingkungan kantor.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Rekan yang ditirukan saya temani dan ajak kembali makan siang bersama, sehingga ia merasa tetap diterima sebagai bagian penting dari kelompok.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Percakapan pribadi mengoreksi perilaku tanpa mempermalukan, dan mendengar rekan yang terdampak membantu memulihkan suasana."
+  },
+  {
+    "nomor": 85,
+    "ke": 20,
+    "dari": 45,
+    "soal": "Dalam kunjungan kerja ke rumah kepala kampung, Anda disuguhi hidangan khas yang menurut keyakinan Anda tidak boleh dikonsumsi. Bagi masyarakat setempat, suguhan itu merupakan tanda penerimaan tamu, dan pembicaraan program baru akan dimulai setelah jamuan. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Hidangan itu saya terima dengan senyum lalu saya mohon izin membungkusnya, supaya tuan rumah tetap senang tanpa perlu penjelasan panjang lebar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Permohonan maaf saya sampaikan karena pantangan, kemudian saya tetap duduk menemani tuan rumah hingga seluruh rangkaian jamuan itu selesai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Rasa terima kasih saya sampaikan sembari menjelaskan pantangan dengan jujur, lalu hidangan lain yang dapat saya santap saya nikmati bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Rekan setim yang tidak memiliki pantangan saya minta mewakili mencicipi, sehingga penghormatan kepada tuan rumah tetap tersampaikan dengan baik.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Alasan sedang menjaga kesehatan saya kemukakan dengan halus, sehingga suasana tetap nyaman dan pembicaraan program bisa segera dimulai bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Menjelaskan pantangan dengan jujur dan menghargai tuan rumah menjaga hubungan tanpa melanggar keyakinan."
+  },
+  {
+    "nomor": 86,
+    "ke": 21,
+    "dari": 45,
+    "soal": "Pemerintah kota merelokasi pedagang dari dua kelompok suku ke pasar baru. Kedua kelompok sama-sama menginginkan blok depan dan masing-masing meminta ditempatkan berkelompok. Suasana sosialisasi mulai tegang. Sebagai petugas pengelola pasar, langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kios di blok depan saya usulkan dibagi rata untuk kedua kelompok, dengan nomor kios tiap pedagang ditentukan lewat undian di hadapan semua orang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Sayap kiri dan kanan pasar saya usulkan untuk masing-masing kelompok, sehingga para pedagang nyaman berjualan di antara kerabat sedaerahnya saja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Kedua ketua kelompok saya temui secara terpisah, kemudian keinginan yang paling mungkin dipenuhi saya teruskan kepada pimpinan untuk diputuskan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Pemakaian blok depan saya usulkan bergilir setiap enam bulan, sehingga kedua kelompok sama-sama merasakan letak kios yang strategis tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Blok saya usulkan ditata menurut jenis dagangan dengan undian terbuka, dan aturan undiannya dirumuskan bersama wakil dari kedua kelompok itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Undian terbuka dengan kriteria bersama mengurangi perebutan blok dan perlakuan tidak adil."
+  },
+  {
+    "nomor": 87,
+    "ke": 22,
+    "dari": 45,
+    "soal": "Anda menjadi panitia pertandingan voli antarpemuda di wilayah yang dihuni warga lokal dan warga transmigran. Tahun lalu setiap tim hanya berisi satu kelompok asal, dan ejekan antarsuporter hampir memicu keributan. Tahun ini panitia ingin kegiatan lebih mempererat hubungan. Usulan terbaik Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Komposisi tim dibentuk campuran dari kedua kelompok lewat latihan bersama beberapa pekan, dengan kapten yang dipilih oleh anggota tim sendiri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Setiap tim diwajibkan memiliki pemain dari kedua kelompok, dan penghargaan khusus disediakan bagi suporter yang paling sportif selama kejuaraan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Ikrar damai dibacakan para kapten dan tokoh kedua kelompok saat pembukaan, kemudian pertandingan berjalan dengan susunan tim seperti tahun lalu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Tribun suporter dipisahkan dengan pengaturan pintu masuk yang berbeda, sehingga pertandingan antarpemuda dapat dinikmati secara aman dan tertib.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Cabang voli diganti dengan lomba perorangan seperti lari dan catur, supaya persaingan antarkelompok asal tidak lagi terbawa ke dalam arena lomba.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Tim campuran dan latihan bersama membangun interaksi setara serta mengurangi sekat antarkelompok."
+  },
+  {
+    "nomor": 88,
+    "ke": 23,
+    "dari": 45,
+    "soal": "Unit layanan darurat Anda beroperasi 24 jam. Tahun ini dua hari raya keagamaan yang berbeda jatuh dalam pekan yang sama, dan jumlah pegawai yang mengajukan cuti melebihi batas minimal petugas jaga. Anda diminta menyusun jadwal piket. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tambahan petugas dari unit lain saya mintakan kepada pimpinan, sehingga semua pengajuan cuti dari kedua kelompok pegawai dapat dikabulkan penuh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Giliran piket saya tentukan melalui undian terbuka bagi seluruh pegawai, sehingga setiap orang memiliki peluang libur yang sama pada pekan itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Jadwal saya susun dengan memprioritaskan pegawai yang merayakan pada harinya masing-masing, lalu rancangannya diedarkan untuk ditanggapi mereka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Pegawai yang tahun lalu sudah libur hari raya saya jadwalkan berjaga kali ini, dengan catatan piket lama sebagai dasar pembagian gilirannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Pegawai kedua keyakinan saya ajak menyusun pertukaran jaga, sehingga mereka saling menggantikan pada hari rayanya dan jumlah petugas tercukupi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Pertukaran jaga yang disepakati bersama menghormati hari raya dan menjaga jumlah petugas minimum."
+  },
+  {
+    "nomor": 89,
+    "ke": 24,
+    "dari": 45,
+    "soal": "Dalam musyawarah pembangunan sarana air bersih, kaum perempuan duduk di belakang dan tidak berbicara karena kebiasaan setempat, padahal merekalah yang setiap hari mengambil air. Tokoh adat menilai musyawarah sudah berjalan baik. Sebagai fasilitator, tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kuesioner tertulis saya bagikan kepada semua peserta tanpa nama, sehingga siapa pun bisa menyampaikan pendapatnya dengan rasa aman dan leluasa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Keputusan musyawarah saya terima sesuai tata cara adat, lalu kaum perempuan saya beri penjelasan rinci mengenai letak sarana yang telah dipilih.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Beberapa ibu saya persilakan langsung berbicara di tengah musyawarah, supaya peserta lain mendengar sendiri pengalaman mereka mengambil air.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Dengan restu tokoh adat, sesi khusus kaum perempuan saya adakan, lalu hasilnya dibawa wakil pilihan mereka ke dalam musyawarah yang berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Ibu-ibu saya kunjungi di sumber air untuk mendengar kebutuhannya, kemudian catatan tersebut saya sampaikan sendiri dalam forum musyawarah warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Sesi khusus memberi ruang aman bagi perempuan menyampaikan kebutuhan, lalu hasilnya dibawa ke musyawarah."
+  },
+  {
+    "nomor": 90,
+    "ke": 25,
+    "dari": 45,
+    "soal": "Anda memakai asisten kecerdasan buatan yang diizinkan instansi untuk membantu menyusun telaahan kebijakan. Hasilnya rapi dan memuat lima rujukan, tetapi dua di antaranya tidak dapat Anda temukan di sumber mana pun. Telaahan harus diserahkan sore ini. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Semua rujukan dan simpulan yang bersandar padanya saya periksa ke sumber asli, lalu bagian yang tidak terbukti saya susun ulang secara mandiri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Asisten tersebut saya minta menuliskan ulang sumbernya secara lebih lengkap, supaya kedua rujukan itu lebih mudah ditelusuri sebelum sore tiba.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Telaahan saya serahkan tepat waktu dengan catatan bahwa dua rujukan masih ditelusuri, sehingga pimpinan dapat membacanya secara lebih berhati-hati.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Naskah saya tulis ulang seluruhnya tanpa bantuan kecerdasan buatan, supaya keaslian telaahan benar-benar terjaga meskipun diserahkan esok hari.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Dua rujukan yang tidak ditemukan saya keluarkan dari naskah, kemudian saya ganti dengan peraturan dan data resmi yang topiknya paling berdekatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Rujukan harus diperiksa ke sumber asli; klaim yang tak terbukti tidak boleh masuk sebagai fakta."
+  },
+  {
+    "nomor": 91,
+    "ke": 26,
+    "dari": 45,
+    "soal": "Instansi Anda telah tiga bulan memakai aplikasi pengelolaan aset yang baru. Namun, sebagian unit masih mencatat di lembar kerja lama sehingga angka keduanya berbeda. Setelah ditanya, mereka merasa aplikasi baru tidak memiliki kolom yang dibutuhkan untuk barang pinjam pakai. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Lembar kerja lama saya sambungkan sebagai lampiran aplikasi, sehingga setiap unit tetap leluasa memakai cara yang paling nyaman bagi mereka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Surat edaran mengenai kewajiban memakai aplikasi saya siapkan untuk pimpinan, supaya seluruh unit beralih secara serentak mulai pekan berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Kolom catatan pada aplikasi saya manfaatkan sementara untuk barang pinjam pakai, kemudian cara pengisiannya saya ajarkan kepada seluruh unit.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Pelatihan ulang aplikasi saya selenggarakan bagi unit yang masih memakai cara lama, supaya semua fiturnya dapat mereka kuasai secara menyeluruh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Kebutuhan kolom itu saya bahas dengan unit dan pengembang, lalu tanggal peralihan penuh ditetapkan setelah kedua catatan dicocokkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Kolom dibahas bersama dan perpindahan dilakukan setelah data cocok agar sistem baru dapat dipakai konsisten."
+  },
+  {
+    "nomor": 92,
+    "ke": 27,
+    "dari": 45,
+    "soal": "Akun Anda pada sistem perencanaan tiba-tiba terkunci dua jam sebelum batas pengunggahan. Seseorang yang mengaku admin pusat menelepon, menyebut nama lengkap serta jabatan Anda dengan benar, dan menawarkan pembukaan akun apabila Anda membacakan kode OTP yang baru masuk. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Dokumen saya kirimkan kepada pimpinan melalui surel agar tenggat terpenuhi, sedangkan urusan akun yang terkunci saya selesaikan keesokan harinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Kode itu tidak saya berikan dan bukti identitas penelepon saya mintakan lebih dahulu, misalnya surat tugas yang dikirim melalui surel dinasnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Telepon saya tutup dengan sopan, kemudian nomor resmi admin pusat saya hubungi sendiri untuk memastikan status akun dan membuka kembali aksesnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Telepon saya akhiri tanpa memberikan kode, lalu pembukaan akun saya ajukan ke nomor resmi admin dan upaya tersebut saya laporkan ke tim keamanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Rekan yang akunnya masih aktif saya mintai bantuan mengunggah dokumen, sehingga pekerjaan selesai sebelum batas waktu dan telepon itu diabaikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Tidak memberikan kode melindungi akun; verifikasi melalui kontak resmi mencegah pengambilalihan."
+  },
+  {
+    "nomor": 93,
+    "ke": 28,
+    "dari": 45,
+    "soal": "Beredar video pimpinan daerah Anda yang mengumumkan pembagian bantuan tunai melalui sebuah tautan. Suara dan wajahnya sangat mirip, tetapi gerak bibirnya terlihat janggal. Dalam satu jam, puluhan warga menanyakannya ke akun media sosial instansi yang Anda kelola. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Video tersebut saya laporkan kepada pengelola platform agar diturunkan, supaya penyebarannya terhenti sebelum semakin banyak warga yang tertipu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Setiap penanya saya arahkan melalui pesan pribadi ke situs resmi pemerintah daerah, supaya mereka dapat memeriksa sendiri kebenaran informasinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Keaslian video saya pastikan ke bagian humas pimpinan, lalu klarifikasi beserta ciri kejanggalan dan kanal resmi bantuan diunggah secepatnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Pernyataan resmi dari pimpinan daerah saya tunggu lebih dahulu, sehingga jawaban akun instansi nantinya benar-benar seragam dan tidak keliru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Unggahan peringatan sementara agar warga menahan diri membuka tautan saya terbitkan, kemudian pertanyaan yang masuk saya balas satu demi satu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Klarifikasi dari humas dan penyampaian kanal resmi mencegah warga tertipu video palsu."
+  },
+  {
+    "nomor": 94,
+    "ke": 29,
+    "dari": 45,
+    "soal": "Robot percakapan pada layanan daring instansi Anda mampu menjawab ribuan pertanyaan per hari. Evaluasi menunjukkan delapan persen jawabannya keliru, terutama pertanyaan tentang denda dan pertanyaan yang memakai istilah daerah. Pimpinan meminta saran tindak lanjut. Rekomendasi terbaik Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kalimat penafian ditambahkan pada setiap jawaban robot, sehingga warga memahami perlunya konfirmasi ulang kepada petugas untuk hal yang penting.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Topik denda dan istilah daerah dialihkan dulu ke petugas, sementara basis jawabannya diperbaiki dan diuji ulang sebelum diaktifkan kembali.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Layanan robot dihentikan sementara secara keseluruhan, dan petugas kembali menjawab semua pertanyaan warga hingga sistemnya dinyatakan akurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Basis jawaban robot diperkaya dengan daftar istilah daerah dan aturan denda terbaru, lalu ketepatannya dievaluasi kembali pada bulan berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Layanan robot dipertahankan karena sebagian besar jawabannya sudah tepat, dan kekeliruan yang dilaporkan warga dicatat untuk pembaruan tahunan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Mengalihkan topik berisiko ke petugas melindungi pengguna sambil memberi waktu memperbaiki dan menguji sistem."
+  },
+  {
+    "nomor": 95,
+    "ke": 30,
+    "dari": 45,
+    "soal": "Anda menemukan tautan lembar kerja daring milik unit lain yang dapat dibuka siapa pun. Isinya memuat NIK dan nomor telepon ribuan penerima beasiswa. Pemilik berkas sedang cuti dan tautannya sudah tersebar di beberapa grup percakapan. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Anggota grup percakapan saya minta menghapus tautan tersebut, disertai penjelasan tentang pentingnya menjaga data pribadi para penerima beasiswa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Pemilik berkas dan admin sistem saya hubungi saat itu juga agar aksesnya ditutup, lalu kejadian ini saya laporkan ke petugas pelindungan data.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Salinan berkas saya simpan sebagai bukti kemudian saya serahkan kepada pimpinan, supaya pelanggaran ini dapat ditelusuri dengan data yang lengkap.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Pemilik berkas saya kirimi pesan agar pengaturan aksesnya diperbaiki sepulang cuti, sehingga waktu istirahatnya bersama keluarga tetap terjaga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Atasan pemilik berkas saya beri tahu secara tertutup mengenai temuan itu, supaya ia dapat menugaskan orang untuk membatasi akses berkas tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Menutup akses segera mengurangi paparan data, lalu pelaporan memastikan insiden ditangani resmi."
+  },
+  {
+    "nomor": 96,
+    "ke": 31,
+    "dari": 45,
+    "soal": "Semalam aplikasi pelaporan kinerja diperbarui sehingga tampilan dan urutan menunya berubah total. Hari ini adalah batas akhir pengisian, dan rekan seruangan mulai panik karena panduan resminya baru berupa video berdurasi satu jam. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Laporan sendiri saya tuntaskan terlebih dahulu dengan mencoba menu baru, sehingga setelahnya saya punya waktu untuk membantu rekan yang bertanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Perpanjangan batas waktu saya usulkan kepada pengelola aplikasi, karena seluruh pegawai membutuhkan masa penyesuaian terhadap tampilan yang baru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Nomor bantuan pengelola aplikasi saya hubungi untuk menanyakan letak menu yang berubah, kemudian jawabannya saya teruskan kepada rekan seruangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Bagian video yang relevan saya pelajari dan coba pada laporan sendiri, lalu langkah ringkasnya saya bagikan supaya rekan lain bisa ikut mengisi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Rekan seruangan saya ajak menonton video panduan sampai selesai bersama, supaya semuanya memiliki pemahaman yang sama sebelum mulai mengisi laporan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Mempelajari fitur lalu membagikan langkah yang teruji membantu tim melewati perubahan sebelum tenggat."
+  },
+  {
+    "nomor": 97,
+    "ke": 32,
+    "dari": 45,
+    "soal": "Anda bertugas menerima pengadaan 50 komputer. Barang yang datang memiliki prosesor lebih tinggi daripada spesifikasi kontrak, tetapi masa garansinya setahun lebih pendek. Penyedia menyebut barang ini lebih menguntungkan dan meminta berita acara ditandatangani hari itu. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Barang saya terima untuk disimpan di gudang lebih dahulu, sedangkan perbedaan spesifikasinya saya sampaikan secara lisan kepada pejabat kontrak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Berita acara saya tandatangani karena kemampuan komputernya lebih tinggi, dengan harapan pekerjaan pegawai lekas terbantu oleh perangkat baru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Perbedaan prosesor dan garansi saya tuangkan dalam catatan pemeriksaan, lalu penandatanganan ditahan sampai pejabat kontrak memberi keputusan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Seluruh barang saya kembalikan kepada penyedia dengan penjelasan tertulis, supaya komputer yang dikirim berikutnya sesuai persis dengan kontrak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Surat jaminan tambahan garansi saya mintakan dari penyedia, kemudian berita acara ditandatangani karena kekurangan barang sudah tertutupi olehnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Ketidaksesuaian kontrak harus dicatat dan penerimaan ditahan sampai pejabat berwenang menilai."
+  },
+  {
+    "nomor": 98,
+    "ke": 33,
+    "dari": 45,
+    "soal": "Dalam rapat besar, pimpinan memuji Anda atas gagasan penyederhanaan arsip yang menghemat anggaran. Sebenarnya gagasan awal datang dari seorang staf muda, sedangkan Anda mengembangkan dan menjalankannya. Staf tersebut hadir di ruangan dan hanya tersenyum. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Saat itu juga saya sampaikan bahwa gagasan awalnya berasal dari staf tersebut, dan peran saya adalah mengembangkan serta menjalankannya bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Staf muda itu saya temui secara pribadi untuk berterima kasih, lalu saya janjikan peran yang lebih besar baginya pada proyek kami berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Pujian saya terima atas nama seluruh tim dengan ucapan terima kasih, karena keberhasilan itu merupakan hasil kerja banyak orang di dalam unit kami.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Seusai rapat, pimpinan saya temui untuk menjelaskan asal gagasan tersebut, dan staf muda itu saya usulkan memperoleh penghargaan dari instansi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Ucapan pimpinan saya jadikan pemacu untuk bekerja lebih baik, dan staf muda itu saya bimbing supaya suatu hari berani menyampaikan gagasannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Mengakui sumber gagasan secara terbuka menunjukkan kejujuran dan menghargai kontribusi staf."
+  },
+  {
+    "nomor": 99,
+    "ke": 34,
+    "dari": 45,
+    "soal": "Anda ditugaskan melakukan perjalanan dinas selama empat hari. Karena koordinasi berjalan lancar, seluruh pekerjaan selesai dalam tiga hari. Rekan seperjalanan mengusulkan tetap tinggal sehari untuk beristirahat karena biaya empat hari sudah disetujui. Keputusan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Istirahat sehari saya setujui dengan biaya makan ditanggung sendiri, karena tubuh yang bugar akan membantu pekerjaan di kantor sepulangnya nanti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Hari keempat saya gunakan untuk menyusun laporan di penginapan, sehingga hasil perjalanan sudah siap diserahkan begitu kembali ke kantor nanti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Kepulangan saya majukan setelah melapor kepada atasan, kemudian pertanggungjawaban biaya disusun sesuai jumlah hari yang benar-benar dijalani.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Rekan saya persilakan memilih sendiri, sedangkan saya pulang lebih awal dan urusan pertanggungjawaban biaya kami susun masing-masing sesuai aturan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Atasan saya hubungi untuk menanyakan tugas tambahan di lokasi tersebut, sehingga hari keempat dapat dipakai bagi keperluan instansi yang lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Melaporkan perubahan jadwal dan menghitung biaya sesuai perjalanan nyata menjaga akuntabilitas uang negara."
+  },
+  {
+    "nomor": 100,
+    "ke": 35,
+    "dari": 45,
+    "soal": "Anda ditugaskan menyusun analisis dampak lingkungan sederhana untuk rencana kegiatan instansi, padahal latar belakang Anda administrasi. Waktu yang tersedia dua minggu, dan hasilnya akan memengaruhi keputusan lokasi. Tidak ada pegawai lain yang sedang longgar. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Penugasan ini saya usulkan dialihkan kepada konsultan yang bersertifikat, supaya keputusan lokasi benar-benar didasarkan pada kajian ahlinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Batas kemampuan saya sampaikan sejak awal, lalu tugas dikerjakan dengan pedoman teknis dan telaah berkala dari ahli lingkungan dinas terkait.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Bagian administrasi dan data dasar saya kerjakan sampai rapi, sedangkan bagian teknisnya saya beri tanda agar dilengkapi oleh pihak lain kelak.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Tugas ini saya terima dengan penuh semangat sebagai tantangan, dan kesulitan yang muncul saya atasi sendiri supaya atasan tidak ikut terbebani.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Pedoman teknis dan contoh analisis serupa saya pelajari secara intensif, kemudian hasilnya saya serahkan kepada atasan untuk diperiksa kembali.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Mengakui batas keahlian dan meminta telaah ahli mengurangi risiko analisis yang keliru."
+  },
+  {
+    "nomor": 101,
+    "ke": 36,
+    "dari": 45,
+    "soal": "Pascagempa, atasan meminta Anda secara lisan mencairkan dana darurat hari itu juga walaupun dua dokumen pendukung belum ada. Warga memang sangat membutuhkan tenda. Peraturan menyediakan mekanisme pencairan darurat dengan syarat yang lebih ringkas, tetapi atasan belum mengetahuinya. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Dua dokumen yang kurang saya kejar sampai lengkap dengan kerja lembur, sehingga pencairan dapat dilakukan secara tertib pada kesempatan pertama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Tenda dari gudang instansi lain saya upayakan sebagai pinjaman, sementara dua dokumen pencairan dilengkapi sesuai dengan prosedur yang biasanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Risiko pencairan tanpa dokumen saya uraikan kepada atasan secara santun, dan keputusan akhirnya saya serahkan pada pertimbangan beliau sendiri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Jalur pencairan darurat saya jelaskan kepada atasan beserta draf dokumennya, sehingga dana dapat dicairkan hari itu dengan dasar yang sah dan jelas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Perintah tertulis saya mintakan kepada atasan lebih dahulu, kemudian dana dicairkan hari itu dan dua dokumen pendukungnya dilengkapi menyusul nanti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Jalur darurat yang terdokumentasi memungkinkan bantuan segera sekaligus mematuhi aturan."
+  },
+  {
+    "nomor": 102,
+    "ke": 37,
+    "dari": 45,
+    "soal": "Hasil telaah Anda dikritik tajam oleh perwakilan unit lain dalam rapat resmi. Nada bicaranya kurang nyaman, tetapi satu dari tiga kritiknya benar dan memengaruhi simpulan, sedangkan dua lainnya muncul karena ia belum membaca lampiran. Respons paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Isi lampiran saya paparkan secara rinci kepada seluruh peserta, supaya mereka memahami bahwa telaah ini sudah disusun dengan metode yang memadai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Seluruh kritik saya terima dan simpulan saya tarik untuk disusun ulang, karena masukan dari unit lain selalu berharga bagi mutu sebuah telaah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Satu kritik yang tepat saya akui beserta rencana perbaikannya, dan dua lainnya saya jelaskan dengan merujuk pada halaman lampiran yang relevan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Pembicaraan lanjutan berdua saya tawarkan kepada pengkritik seusai rapat, sehingga perbedaan pandangan dapat diurai dalam suasana lebih santai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Ketiga kritik saya catat dan ucapan terima kasih saya sampaikan, lalu tanggapan tertulis yang lengkap saya kirimkan setelah rapat berakhir nanti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Mengakui kritik yang benar dan menjawab sisanya dengan bukti menunjukkan sikap terbuka dan berbasis data."
+  },
+  {
+    "nomor": 103,
+    "ke": 38,
+    "dari": 45,
+    "soal": "Anda memimpin proyek digitalisasi arsip yang sudah berjalan 80 persen. Pimpinan menawari Anda bergabung dengan tim strategis nasional yang dimulai minggu depan dan sangat sesuai dengan minat Anda. Belum ada orang lain yang memahami detail proyek arsip tersebut. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kedua tugas itu saya sanggupi sekaligus dengan pembagian waktu yang ketat, sehingga proyek arsip selesai dan tim nasional tetap terdukung penuh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Kondisi proyek saya paparkan apa adanya kepada pimpinan, lalu masa peralihan dan penerus yang perlu disiapkan saya usulkan sebelum bergabung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Tawaran itu langsung saya terima sebagai wujud kesiapan mengemban amanah, dan kelanjutan proyek arsip saya percayakan pada pertimbangan pimpinan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Tawaran tersebut saya tunda sampai proyek arsip selesai seluruhnya, karena tugas yang telah dimulai menjadi tanggung jawab saya hingga tuntas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Catatan lengkap proyek arsip saya tulis dalam beberapa hari ini, kemudian saya serahkan kepada anggota tim yang bersedia untuk meneruskannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Menyiapkan peralihan dan penerus menjaga proyek tetap berjalan saat tanggung jawab berubah."
+  },
+  {
+    "nomor": 104,
+    "ke": 39,
+    "dari": 45,
+    "soal": "Di grup percakapan keluarga besar, seorang paman mengajak menyumbang bagi korban konflik di luar negeri melalui sebuah lembaga. Ketika ditelusuri, lembaga itu tidak terdaftar dan unggahannya kerap memuji aksi kekerasan bersenjata. Beberapa kerabat sudah bersiap mentransfer. Sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Sumbangan pribadi saya kirimkan lewat lembaga kemanusiaan yang resmi, sebagai teladan tenang tanpa perlu berdebat dengan para kerabat di grup.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Tautan pemeriksaan legalitas lembaga amal saya bagikan ke grup, sehingga setiap kerabat dapat menilai sendiri sebelum mengirimkan sumbangannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Paman saya telepon secara pribadi untuk menjelaskan temuan itu, supaya beliau sendiri yang meralat ajakannya kepada seluruh anggota keluarga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Hasil penelusuran saya sampaikan dengan santun di grup, disertai pilihan lembaga kemanusiaan resmi agar niat baik keluarga tersalurkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Lembaga tersebut saya laporkan kepada pihak berwenang dengan bukti unggahan, dan proses hukumnya saya percayakan kepada aparat yang bertugas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Memeriksa status lembaga dan menyarankan kanal resmi menjaga niat baik agar tidak dimanfaatkan."
+  },
+  {
+    "nomor": 105,
+    "ke": 40,
+    "dari": 45,
+    "soal": "Pengurus musala kantor hendak mengundang penceramah populer untuk kajian bulanan. Anda menemukan beberapa rekaman terbarunya yang menyatakan Pancasila tidak layak dipatuhi dan mengajak pendengar memusuhi kelompok lain. Pengurus belum mengetahuinya dan undangan akan dikirim besok. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tema kajian saya usulkan dibatasi pada akhlak dan etos kerja, sehingga ceramah berlangsung sejuk meskipun penceramahnya tetap tokoh tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Sesi tanya jawab saya siapkan dengan pertanyaan seputar kebangsaan, sehingga jemaah dapat mendengar pandangan yang berimbang pada kajian itu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Temuan itu saya sampaikan kepada pimpinan kantor agar undangan ditinjau, kemudian keputusan akhirnya diteruskan secara resmi kepada pengurus.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Rekaman utuh itu saya tunjukkan kepada pengurus sebelum undangan dikirim, lalu nama penceramah lain yang berwawasan kebangsaan kami cari bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Kajian bulan ini saya ikuti dahulu untuk menilai isi ceramahnya langsung, lalu masukan tertulis saya serahkan kepada pengurus sesudah acara usai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Memastikan rekaman utuh sebelum keputusan memberi pengurus dasar yang adil untuk memilih penceramah."
+  },
+  {
+    "nomor": 106,
+    "ke": 41,
+    "dari": 45,
+    "soal": "Adik sepupu Anda yang sedang kuliah mulai jarang pulang. Ia bercerita telah bergabung dengan kelompok kajian tertutup yang memintanya merahasiakan kegiatan, menyetor uang rutin, dan menjauhi keluarga yang dianggap tidak sepaham. Ia masih mau berbicara kepada Anda. Langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pihak kampus saya hubungi untuk melaporkan kelompok tertutup tersebut, supaya kegiatannya dapat ditertibkan dan mahasiswa lain ikut terlindungi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Bacaan dan video tentang keberagaman saya kirimkan kepadanya secara rutin, sehingga perlahan ia memiliki pembanding atas ajaran yang diterimanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Pilihannya saya hormati sebagai proses pencarian jati diri, sembari saya ingatkan agar kuliah dan kesehatannya tetap dijaga dengan sebaik mungkin.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Orang tuanya saya beri tahu secara lengkap agar segera menjemputnya pulang, kemudian keluarga besar bersama-sama mendampinginya selama di rumah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Ceritanya saya dengarkan tanpa menghakimi, lalu ia saya ajak menimbang kejanggalan kelompok itu dan bertemu pembina yang paham soal ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Mendengar tanpa menghakimi menjaga kepercayaan, lalu pendamping yang tepat dapat membantu menilai risiko."
+  },
+  {
+    "nomor": 107,
+    "ke": 42,
+    "dari": 45,
+    "soal": "Anda menerima surat tanpa nama yang menuduh seorang pegawai berpaham radikal. Bukti yang disebutkan hanya perubahan cara berpakaian dan kebiasaannya menolak acara karaoke. Pegawai itu berkinerja baik dan aktif mengikuti upacara. Sebagai staf pembinaan pegawai, tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Sosialisasi moderasi beragama saya jadwalkan untuk semua pegawai, sehingga pesan kebangsaan tersampaikan tanpa menunjuk kepada orang tertentu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Surat itu saya teruskan kepada aparat keamanan sebagai bentuk kewaspadaan, supaya pihak yang lebih ahli dapat menilai kebenaran isi tuduhannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Beberapa rekan dekat pegawai itu saya tanyai secara hati-hati, supaya gambaran tentang perilakunya sehari-hari menjadi lebih jelas dan berimbang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Laporan itu saya telaah berdasarkan indikator perilaku yang baku, dan nama pegawai tersebut saya jaga kerahasiaannya selama tidak ada bukti nyata.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Pegawai tersebut saya undang berbincang untuk mendengar penjelasannya, sehingga tuduhan dalam surat itu dapat segera dijawabnya secara langsung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Penilaian harus berdasarkan indikator perilaku yang sah, bukan penampilan atau pilihan kegiatan pribadi."
+  },
+  {
+    "nomor": 108,
+    "ke": 43,
+    "dari": 45,
+    "soal": "Saat memeriksa buku sumbangan di perpustakaan daerah, Anda menemukan sebuah buku yang secara terbuka membenarkan kekerasan terhadap penganut keyakinan lain. Buku itu sudah dipinjam tujuh kali oleh pelajar. Beberapa judul lain dari penyumbang yang sama belum diperiksa. Tindakan paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Data ketujuh peminjam saya kumpulkan dan simpan baik-baik, supaya perpustakaan siap apabila suatu saat ada pihak berwenang yang memintanya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Bacaan tentang toleransi dan kebangsaan saya tambahkan pada rak yang sama, sehingga pelajar memperoleh pembanding yang lebih menyejukkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Seluruh sumbangan dari pihak tersebut saya sisihkan dahulu, kemudian tim koleksi saya minta menilai kelayakan setiap judul sebelum kembali dipajang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Ruang koleksi terbatas saya pilih untuk menyimpan buku itu, sehingga hanya peneliti berizin khusus yang dapat membacanya untuk kajian ilmiah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Buku itu saya tarik dari rak untuk dikaji tim koleksi, judul lain dari penyumbang diperiksa, dan sekolah para peminjam diajak berdiskusi terbuka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Peninjauan oleh tim menjaga bahan koleksi bertanggung jawab, sambil memberi edukasi yang sesuai kepada peminjam."
+  },
+  {
+    "nomor": 109,
+    "ke": 44,
+    "dari": 45,
+    "soal": "Seorang mantan narapidana kasus terorisme kembali ke kampung setelah menuntaskan hukuman serta program pembinaan. Ia ingin membuka bengkel, tetapi warga menolak karena takut. Sebagai aparatur di kelurahan yang diminta memberi pertimbangan, langkah paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Izin bengkelnya saya proses seperti pemohon lain sesuai persyaratan, karena hukuman yang telah dijalani membuat haknya kembali setara dengan warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Lokasi usaha di kelurahan lain saya bantu carikan untuknya, sehingga ia tetap dapat mencari nafkah dan warga kampung pun merasa lebih tenteram.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Aspirasi keberatan warga saya himpun secara lengkap dan tertulis, kemudian permohonan bengkelnya ditangguhkan sampai suasana kampung kondusif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Kegiatan kampung seperti kerja bakti saya sarankan ia ikuti lebih dahulu, sehingga kepercayaan warga tumbuh sebelum bengkelnya mulai dibuka.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Pertemuan warga dengan pendamping pembinaannya saya fasilitasi, lalu izin bengkel diproses sesuai aturan disertai pemantauan yang disepakati.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Dialog dan pemantauan berbasis aturan membantu reintegrasi sambil menanggapi kekhawatiran warga."
+  },
+  {
+    "nomor": 110,
+    "ke": 45,
+    "dari": 45,
+    "soal": "Menjelang upacara Hari Kesaktian Pancasila, seorang pegawai baru menyampaikan kepada Anda bahwa ia ragu mengikuti penghormatan bendera karena ajaran yang pernah ia terima. Ia mengatakannya dengan jujur dan terlihat bimbang. Sebagai koordinator upacara, sikap paling tepat Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Ketentuan kedisiplinan aparatur saya jelaskan kepadanya secara santun, supaya ia memahami bahwa upacara merupakan bagian dari kewajiban jabatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Atasan langsungnya saya beri tahu mengenai keraguan tersebut, sehingga pembinaan dapat diberikan oleh pejabat yang memang berwenang di unitnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Keraguannya saya bicarakan secara pribadi dengan menjelaskan makna hormat bendera dan kewajiban aparatur, lalu pembina rohani saya libatkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Kejujurannya saya hargai dan keputusan untuk hadir saya serahkan kepadanya, karena keyakinan adalah urusan pribadi yang patut dihormati bersama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Tugas di bagian perlengkapan saya berikan kepadanya pada hari itu, sehingga ia tetap berperan dalam upacara tanpa perlu berada di dalam barisan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Dialog pribadi memberi penjelasan dan ruang pendampingan tanpa mempermalukan pegawai baru."
+  }
+]

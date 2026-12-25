@@ -1,0 +1,190 @@
+@import "../styles/globals.css";
+
+/* Diletakkan di luar @layer base agar mengalahkan token bawaan di styles/globals.css */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Menlo", "Consolas", monospace;
+
+  --canvas: #f4f3ef;
+  --surface: #ffffff;
+  --surface-muted: #ebe9e2;
+  --line: #dcd9d0;
+  --line-strong: #beb9ad;
+  --ink: #181816;
+  --ink-muted: #57544d;
+
+  --accent: #1e1e1b;
+  --accent-top: #32322d;
+  --accent-bottom: #161614;
+  --accent-hover-top: #3d3d37;
+  --accent-hover-bottom: #1f1f1c;
+  --accent-border: #0e0e0d;
+  --accent-ink: #ffffff;
+  --accent-highlight: rgba(255, 255, 255, 0.22);
+
+  --pass-bg: #dff0df;
+  --pass-ink: #1b5422;
+  --pass-border: #9ec9a1;
+  --pass-solid: #216e2b;
+
+  --fail-bg: #fce1e1;
+  --fail-ink: #921f1c;
+  --fail-border: #e5a3a1;
+  --fail-solid: #b42318;
+
+  --warn-bg: #fcefc5;
+  --warn-ink: #7a4800;
+  --warn-border: #e1bd63;
+  --warn-solid: #b4690e;
+
+  --active-bg: #d9eeff;
+  --active-ink: #0f4f85;
+  --active-border: #7cb6e6;
+  --active-solid: #1565a8;
+
+  --media-bg: #ffffff;
+  --chart-grid: #dcd9d0;
+  --chart-line: #181816;
+  --chart-time: #1565a8;
+  --chart-pg: #9c5a00;
+}
+
+:root.dark {
+  --canvas: #121316;
+  --surface: #1b1d22;
+  --surface-muted: #262930;
+  --line: #31353e;
+  --line-strong: #474d5a;
+  --ink: #f1f2f4;
+  --ink-muted: #a6adb9;
+
+  --accent: #e9ecf1;
+  --accent-top: #ffffff;
+  --accent-bottom: #d7dce4;
+  --accent-hover-top: #ffffff;
+  --accent-hover-bottom: #e2e6ed;
+  --accent-border: #9aa3b2;
+  --accent-ink: #121316;
+  --accent-highlight: rgba(255, 255, 255, 0.85);
+
+  --pass-bg: #15311e;
+  --pass-ink: #7ee29a;
+  --pass-border: #2c6e3f;
+  --pass-solid: #44b566;
+
+  --fail-bg: #3b1818;
+  --fail-ink: #ff9c99;
+  --fail-border: #80312f;
+  --fail-solid: #e0524e;
+
+  --warn-bg: #382a10;
+  --warn-ink: #ffd166;
+  --warn-border: #7d5c1e;
+  --warn-solid: #d99b26;
+
+  --active-bg: #142c47;
+  --active-ink: #7cc4ff;
+  --active-border: #2e6da4;
+  --active-solid: #4da3f0;
+
+  /* Jaga latar gambar soal tetap terang supaya diagram/teks hitam tetap terbaca */
+  --media-bg: #f4f4f5;
+  --chart-grid: #31353e;
+  --chart-line: #f1f2f4;
+  --chart-time: #5ab0ff;
+  --chart-pg: #f5b942;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--line);
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.font-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tombol primary skeuomorphic/tactile yang halus */
+.btn-tactile {
+  background: linear-gradient(180deg, var(--accent-top) 0%, var(--accent-bottom) 100%);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent-border);
+  box-shadow:
+    inset 0 1px 0 var(--accent-highlight),
+    0 1px 2px rgba(0, 0, 0, 0.2),
+    0 2px 4px -1px rgba(0, 0, 0, 0.14);
+  transition: transform 80ms ease, box-shadow 120ms ease, background 120ms ease, opacity 120ms ease;
+}
+
+.btn-tactile:hover:not(:disabled) {
+  background: linear-gradient(180deg, var(--accent-hover-top) 0%, var(--accent-hover-bottom) 100%);
+  box-shadow:
+    inset 0 1px 0 var(--accent-highlight),
+    0 2px 4px rgba(0, 0, 0, 0.22),
+    0 4px 8px -2px rgba(0, 0, 0, 0.14);
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.28),
+    0 0 0 rgba(0, 0, 0, 0);
+}
+
+.btn-tactile-secondary {
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-muted) 100%);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 1px 1px rgba(0, 0, 0, 0.06);
+  transition: transform 80ms ease, box-shadow 120ms ease, background 120ms ease, opacity 120ms ease;
+}
+
+:root.dark .btn-tactile-secondary {
+  background: linear-gradient(180deg, #252830 0%, #1d2026 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.btn-tactile-secondary:hover:not(:disabled) {
+  border-color: var(--ink-muted);
+}
+
+.btn-tactile-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
