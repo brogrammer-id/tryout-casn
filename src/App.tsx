@@ -34,6 +34,10 @@ function parseHashRoute(hash: string): ParsedRoute {
   return { name: "home" };
 }
 
+function toSafeKey(slug: string): string {
+  return slug.replace(/[^a-zA-Z0-9_-]/g, "-");
+}
+
 function buildHash(view: ViewState): string {
   switch (view.name) {
     case "home":
@@ -74,7 +78,8 @@ export function App() {
   }, []);
 
   const fetchPackage = useCallback(async (slug: string): Promise<TryoutPackage> => {
-    const res = await fetch(`/api/packages/${encodeURIComponent(slug)}`);
+    const safeKey = toSafeKey(slug);
+    const res = await fetch(`/data/packages/${safeKey}.json`);
     if (!res.ok) throw new Error(`Gagal memuat paket (${res.status})`);
     return (await res.json()) as TryoutPackage;
   }, []);
@@ -130,7 +135,7 @@ export function App() {
       try {
         setLoading(true);
         const [pkgRes, savedAttempts] = await Promise.all([
-          fetch("/api/packages"),
+          fetch("/data/packages.json"),
           listAttempts(),
         ]);
         if (!pkgRes.ok) {

@@ -1,90 +1,31 @@
 import { serve } from "bun";
-import { readdirSync, existsSync } from "node:fs";
 import path from "node:path";
 import index from "./index.html";
-import type { PackageSummary, TryoutPackage } from "./types/cbt";
+import { loadAllNormalizedPackages, TO_DATA_DIR } from "./lib/data-loader";
 
-const TO_DATA_DIR = path.resolve(process.cwd(), "to-data");
-
-function encodeAssetPath(folder: string, relativePath: string): string {
-  if (/^(https?:)?\/\//i.test(relativePath) || relativePath.startsWith("data:")) {
-    return relativePath;
+function serveDataImage(pathname: string, folderBySafeKey: Map<string, string>): Response | Promise<Response> {
+  const rel = pathname.slice("/data/images/".length);
+  const parts = rel.split("/").filter(Boolean);
+  const safeKey = parts[0];
+  const rest = parts.slice(1);
+  if (!safeKey || rest.length === 0) {
+    return new Response("Not found", { status: 404 });
   }
-  const cleanRel = relativePath.replace(/^\.?\//, "");
-  const encodedParts = [folder, ...cleanRel.split("/")].map(encodeURIComponent);
-  return `/to-data/${encodedParts.join("/")}`;
-}
 
-function rewriteMarkdownImages(text: string | undefined, folder: string): string | undefined {
-  if (!text) return text;
-  return text.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_match, alt: string, rawPath: string) => {
-    return `![${alt}](${encodeAssetPath(folder, rawPath.trim())})`;
+  const folder = folderBySafeKey.get(safeKey);
+  if (!folder) {
+    return new Response("Not found", { status: 404 });
+  }
+
+  const decodedRest = rest.map((p) => {
+    try {
+      return decodeURIComponent(p);
+    } catch {
+      return p;
+    }
   });
-}
 
-async function listPackages(): Promise<{ summaries: PackageSummary[]; folderBySlug: Map<string, string> }> {
-  const summaries: PackageSummary[] = [];
-  const folderBySlug = new Map<string, string>();
-
-  if (!existsSync(TO_DATA_DIR)) {
-    return { summaries, folderBySlug };
-  }
-
-  const entries = readdirSync(TO_DATA_DIR, { withFileTypes: true })
-    .filter((d) => d.isDirectory())
-    .map((d) => d.name)
-    .sort((a, b) => a.localeCompare(b));
-
-  for (const folder of entries) {
-    const filePath = path.join(TO_DATA_DIR, folder, "normalized.json");
-    if (!existsSync(filePath)) continue;
-    const raw = (await Bun.file(filePath).json()) as TryoutPackage;
-    folderBySlug.set(raw.slug, folder);
-    summaries.push({
-      slug: raw.slug,
-      title: raw.title,
-      durationMinutes: raw.durationMinutes,
-      counts: raw.counts,
-    });
-  }
-
-  return { summaries, folderBySlug };
-}
-
-async function loadPackageBySlug(slug: string): Promise<TryoutPackage | null> {
-  const { folderBySlug } = await listPackages();
-  const folder = folderBySlug.get(slug);
-  if (!folder) return null;
-
-  const filePath = path.join(TO_DATA_DIR, folder, "normalized.json");
-  const pkg = (await Bun.file(filePath).json()) as TryoutPackage;
-
-  return {
-    ...pkg,
-    questions: pkg.questions.map((q) => ({
-      ...q,
-      text: rewriteMarkdownImages(q.text, folder) ?? "",
-      images: (q.images ?? []).map((img) => encodeAssetPath(folder, img)),
-      explanation: rewriteMarkdownImages(q.explanation, folder),
-      options: q.options.map((opt) => ({
-        ...opt,
-        text: rewriteMarkdownImages(opt.text, folder) ?? "",
-        images: (opt.images ?? []).map((img) => encodeAssetPath(folder, img)),
-      })),
-    })),
-  };
-}
-
-function serveToDataFile(pathname: string): Response | Promise<Response> {
-  const rawRelative = pathname.slice("/to-data/".length);
-  let decodedParts: string[];
-  try {
-    decodedParts = rawRelative.split("/").map(decodeURIComponent);
-  } catch {
-    return new Response("Bad request", { status: 400 });
-  }
-
-  const resolved = path.resolve(TO_DATA_DIR, ...decodedParts);
+  const resolved = path.resolve(TO_DATA_DIR, folder, ...decodedRest);
   if (!resolved.startsWith(TO_DATA_DIR + path.sep)) {
     return new Response("Forbidden", { status: 403 });
   }
@@ -102,32 +43,31 @@ function serveToDataFile(pathname: string): Response | Promise<Response> {
 
 const server = serve({
   routes: {
-    "/api/packages": {
+    "/data/packages.json": {
       async GET() {
-        const { summaries } = await listPackages();
-        return Response.json(summaries);
+        const loaded = await loadAllNormalizedPackages();
+        return Response.json(loaded.map((p) => p.summary));
       },
     },
 
-    "/api/packages/:slug": {
+    "/data/packages/:file": {
       async GET(req) {
-        let slug: string;
-        try {
-          slug = decodeURIComponent(req.params.slug);
-        } catch {
-          return Response.json({ error: "Invalid slug" }, { status: 400 });
-        }
-        const pkg = await loadPackageBySlug(slug);
-        if (!pkg) {
+        const rawFile = req.params.file;
+        const safeKey = rawFile.endsWith(".json") ? rawFile.slice(0, -5) : rawFile;
+        const loaded = await loadAllNormalizedPackages();
+        const found = loaded.find((p) => p.safeKey === safeKey);
+        if (!found) {
           return Response.json({ error: "Package not found" }, { status: 404 });
         }
-        return Response.json(pkg);
+        return Response.json(found.pkg);
       },
     },
 
-    "/to-data/*": (req) => {
+    "/data/images/*": async (req) => {
       const url = new URL(req.url);
-      return serveToDataFile(url.pathname);
+      const loaded = await loadAllNormalizedPackages();
+      const folderBySafeKey = new Map(loaded.map((p) => [p.safeKey, p.folder]));
+      return serveDataImage(url.pathname, folderBySafeKey);
     },
 
     "/*": index,

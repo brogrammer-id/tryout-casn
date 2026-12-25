@@ -38,6 +38,7 @@ export interface TryoutPackage {
 
 export interface PackageSummary {
   slug: string;
+  dataKey?: string;
   title: string;
   durationMinutes: number;
   counts: PackageCounts;
