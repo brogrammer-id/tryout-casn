@@ -50,6 +50,16 @@ export function ExamView({
   const attemptRef = useRef<ExamAttempt>(initialAttempt);
   const tickStartedRef = useRef<number>(Date.now());
   const submittedRef = useRef(false);
+  const autoNextTimerRef = useRef<number | null>(null);
+
+  const clearAutoNext = useCallback(() => {
+    if (autoNextTimerRef.current !== null) {
+      window.clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => clearAutoNext, [clearAutoNext]);
 
   const currentQuestion: Question = useMemo(() => {
     const found = pkg.questions.find((q) => q.number === attempt.currentQuestion);
@@ -171,6 +181,7 @@ export function ExamView({
 
   const goToQuestion = useCallback(
     (num: number) => {
+      clearAutoNext();
       const clamped = Math.max(1, Math.min(pkg.counts.total, num));
       commitUpdate((prev) => ({
         ...prev,
@@ -178,27 +189,37 @@ export function ExamView({
       }));
       setDrawerOpen(false);
     },
-    [commitUpdate, pkg.counts.total],
+    [clearAutoNext, commitUpdate, pkg.counts.total],
   );
 
   const selectAnswer = useCallback(
     (label: OptionLabel) => {
+      clearAutoNext();
+      const qNum = attemptRef.current.currentQuestion;
+      const isUnselecting = attemptRef.current.answers[qNum] === label;
+
       commitUpdate((prev) => {
-        const qNum = prev.currentQuestion;
-        const current = prev.answers[qNum];
+        const current = prev.answers[prev.currentQuestion];
         const nextAnswers = { ...prev.answers };
         if (current === label) {
-          delete nextAnswers[qNum];
+          delete nextAnswers[prev.currentQuestion];
         } else {
-          nextAnswers[qNum] = label;
+          nextAnswers[prev.currentQuestion] = label;
         }
         return {
           ...prev,
           answers: nextAnswers,
         };
       });
+
+      if (!isUnselecting && qNum < pkg.counts.total) {
+        autoNextTimerRef.current = window.setTimeout(() => {
+          autoNextTimerRef.current = null;
+          goToQuestion(qNum + 1);
+        }, 180);
+      }
     },
-    [commitUpdate],
+    [clearAutoNext, commitUpdate, goToQuestion, pkg.counts.total],
   );
 
   const jumpToNextMatching = useCallback(
@@ -419,8 +440,10 @@ export function ExamView({
               <ArrowLeft className="h-4 w-4" />
               <span className="hidden sm:inline">Keluar</span>
             </button>
-            <div className="min-w-0">
-              <p className="truncate text-sm font-semibold text-[var(--ink)]">{pkg.title}</p>
+            <div className={saveError ? "min-w-0" : "hidden min-w-0 sm:block"}>
+              <p className="hidden truncate text-sm font-semibold text-[var(--ink)] sm:block">
+                {pkg.title}
+              </p>
               <p
                 className={`text-[11px] ${
                   saveError ? "font-medium text-[var(--fail-ink)]" : "text-[var(--ink-muted)]"
