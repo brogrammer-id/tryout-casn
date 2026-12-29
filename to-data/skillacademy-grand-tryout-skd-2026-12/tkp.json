@@ -1,0 +1,2072 @@
+[
+  {
+    "nomor": 1,
+    "ke": 1,
+    "dari": 45,
+    "soal": "Anda adalah staf pelayanan kecamatan. Menjelang loket tutup, seorang warga datang mengurus surat pengantar darurat rumah sakit, namun KTP-el miliknya tertinggal. Sikap Anda adalah...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memintanya pulang mengambil KTP-el dan kembali lagi ke kantor besok pagi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Langsung mencetakkan surat pengantar tanpa mengecek identitas karena kondisinya sangat darurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengecek datanya lewat sistem database berdasarkan NIK agar surat segera diproses.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankannya meminta keluarga di rumah untuk mengirimkan foto KTP lewat ponsel.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Meminta rekan kerja lain menggantikan Anda karena jam kerja hampir selesai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Soal ini menguji kemampuan menampilkan perilaku keramahtamahan, daya tanggap dalam pelayanan publik, serta kemampuan memberikan solusi yang efektif tanpa melanggar prosedur standar yang berlaku. Pilihan C memperoleh skor 5 karena menunjukkan sikap responsif dan solutif terhadap kondisi darurat masyarakat sekaligus tetap mematuhi prosedur verifikasi identitas. Anda memanfaatkan wewenang dan fasilitas sistem yang tersedia agar kebutuhan warga segera terpenuhi tanpa mengabaikan aturan administrasi.\nPilihan D berada di urutan berikutnya dengan skor 4. Menyarankan warga meminta keluarga di rumah mengirimkan foto KTP menunjukkan adanya upaya memberikan jalan keluar di tengah keterbatasan dokumen fisik. Namun, pendekatan ini kurang efisien karena masih bergantung pada pihak ketiga di saat waktu operasional loket sudah hampir habis. Pilihan E mendapat skor 3 karena melempar tanggung jawab pelayanan kepada rekan kerja menjelang jam pulang tanpa berusaha membantu menyelesaikan kebutuhan warga terlebih dahulu. Pilihan B memperoleh skor 2. Langsung mencetakkan surat pengantar tanpa mengecek identitas kurang tepat karena tindakan tersebut melanggar prosedur keamanan verifikasi data kependudukan yang berisiko menimbulkan penyalahgunaan dokumen di kemudian hari. Pilihan A mendapatkan skor 1. Meminta warga pulang dan kembali besok memang sesuai dengan prosedur kelengkapan berkas fisik, tetapi menunjukkan kurangnya empati dan fleksibilitas dalam menghadapi kondisi darurat masyarakat.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 5\nPilihan D = skor 4\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 2,
+    "ke": 2,
+    "dari": 45,
+    "soal": "Sinta bertugas di unit pelayanan perizinan sebuah pemerintah daerah. Dalam evaluasi bulanan, ia menemukan bahwa jumlah pengaduan masyarakat meningkat selama tiga bulan terakhir, terutama terkait ketidakjelasan informasi persyaratan dan lamanya proses penerbitan izin. Kepala unit meminta Sinta menyusun langkah perbaikan berdasarkan hasil evaluasi tersebut. Tindakan Sinta sebaiknya …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan penambahan jumlah petugas pelayanan agar beban kerja terbagi dan proses penerbitan izin dapat diselesaikan lebih cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menyusun laporan hasil evaluasi dan menyerahkannya kepada kepala unit sebagai bahan pertimbangan dalam menentukan kebijakan perbaikan pelayanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mengadakan diskusi dengan petugas pelayanan untuk mengidentifikasi penyebab pengaduan dan merumuskan langkah perbaikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Membandingkan standar pelayanan dengan praktik di lapangan, lalu menyusun rekomendasi perbaikan beserta target dan indikator keberhasilan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Meminta masyarakat mengisi survei kepuasan setelah menerima pelayanan agar unit kerja memperoleh gambaran mengenai penilaian pengguna layanan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Soal ini menguji aspek evaluasi pelayanan publik, khususnya kemampuan mengidentifikasi kesenjangan antara standar dan pelaksanaan pelayanan serta merumuskan perbaikan berdasarkan hasil evaluasi. Pilihan D meraih skor tertinggi. Membandingkan standar pelayanan dengan kondisi di lapangan membantu mengidentifikasi bagian yang belum berjalan sesuai ketentuan. Rekomendasi yang disertai target dan indikator keberhasilan juga membuat perbaikan lebih terarah dan dapat dievaluasi kembali.\nPilihan C berada di urutan berikutnya dengan skor 4. Diskusi bersama petugas dapat membantu menemukan penyebab permasalahan berdasarkan pengalaman langsung di lapangan, tetapi belum secara spesifik mengukur kesenjangan antara standar pelayanan dan pelaksanaannya. Di bawahnya, pilihan B mendapat skor 3. Penyusunan laporan evaluasi merupakan langkah administratif yang penting untuk menyampaikan temuan kepada pimpinan, tetapi belum menunjukkan upaya konkret dalam merumuskan perbaikan. Pilihan E memperoleh skor 2. Survei kepuasan dapat memberikan masukan langsung dari masyarakat, tetapi hanya berfokus pada pengumpulan penilaian pengguna layanan dan belum menindaklanjuti permasalahan yang telah ditemukan. Sementara itu, pilihan A mendapat skor 1. Penambahan petugas mungkin membantu mengurangi beban kerja, tetapi belum tentu menyelesaikan persoalan utama berupa ketidakjelasan informasi persyaratan dan proses pelayanan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 3\nPilihan C = skor 4\nPilihan D = skor 5\nPilihan E = skor 2\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 3,
+    "ke": 3,
+    "dari": 45,
+    "soal": "Pemerintah kecamatan tempat Rudi bekerja menerima banyak keluhan dari warga di wilayah yang jauh dari kantor kecamatan. Mereka harus mengeluarkan biaya transportasi dan waktu cukup lama untuk memperoleh informasi persyaratan administrasi kependudukan. Sebagai anggota tim peningkatan kualitas pelayanan, Rudi diminta mengusulkan inovasi untuk mengatasi masalah tersebut. Langkah yang sebaiknya dilakukan Rudi adalah…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan penambahan jadwal pelayanan keliling agar warga di wilayah jauh dapat mengurus administrasi tanpa datang ke kantor kecamatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Membuat panduan digital tentang persyaratan dan tahapan pengurusan dokumen melalui situs resmi kecamatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Membentuk pusat informasi melalui aplikasi pesan singkat agar masyarakat dapat menanyakan persyaratan administrasi dari jarak jauh.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengembangkan sistem pelayanan daring untuk pengajuan permohonan, pengunggahan dokumen, dan pemantauan proses pengurusan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menambah petugas informasi di kantor kecamatan untuk menjelaskan persyaratan dan prosedur administrasi kepada masyarakat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Soal ini menguji aspek inovasi pelayanan publik, khususnya kemampuan mengembangkan solusi berbasis teknologi untuk meningkatkan kemudahan akses, efisiensi, dan keterjangkauan pelayanan. Pilihan D meraih skor tertinggi. Pengembangan sistem pelayanan berbasis daring memungkinkan masyarakat mengajukan permohonan dan memantau proses pengurusan tanpa harus berulang kali datang ke kantor kecamatan. Inovasi ini menjawab permasalahan jarak dan biaya transportasi sekaligus mempermudah masyarakat memperoleh layanan administrasi.\nPilihan C berada di urutan berikutnya dengan skor 4. Pusat informasi melalui aplikasi pesan singkat memudahkan masyarakat memperoleh penjelasan tanpa datang langsung ke kantor, tetapi fungsinya masih terbatas pada penyampaian informasi dan belum memfasilitasi proses pengurusan dokumen. Di bawahnya, pilihan B mendapat skor 3. Panduan digital membantu masyarakat memahami persyaratan dan tahapan pengurusan secara mandiri, tetapi belum menyediakan sarana komunikasi interaktif maupun fasilitas pengajuan permohonan. Pilihan A memperoleh skor 2. Pelayanan keliling dapat memperluas jangkauan pelayanan secara langsung, tetapi pelaksanaannya membutuhkan penjadwalan dan sumber daya tambahan serta belum memberikan kemudahan akses secara berkelanjutan. Sementara itu, pilihan E mendapat skor 1. Penambahan petugas informasi dapat meningkatkan kualitas penjelasan kepada masyarakat, tetapi tetap mengharuskan warga datang ke kantor kecamatan sehingga belum mengatasi kendala jarak dan biaya transportasi.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 3\nPilihan C = skor 4\nPilihan D = skor 5\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 4,
+    "ke": 4,
+    "dari": 45,
+    "soal": "Sari, petugas pos pemantauan banjir, mendapati sekelompok warga tetap bertahan di rumah dua lantai mereka saat debit air mulai naik melewati batas aman. Warga mendesak Sari untuk menyalurkan bantuan logistik langsung ke rumah mereka agar tidak perlu meninggalkan harta benda, padahal prosedur evakuasi mewajibkan pengungsian segera. Sikap Sari sebaiknya...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyalurkan bantuan logistik langsung ke rumah warga sesuai permintaan mereka agar warga tidak perlu meninggalkan harta benda selama banjir.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menginstruksikan tim relawan untuk berjaga di sekitar rumah warga tersebut guna memantau kenaikan debit air secara berkala.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan risiko keselamatan banjir secara tegas, lalu mengarahkan warga ke pos pengungsian dan menjamin keamanan logistik di sana.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengumpulkan perwakilan warga di balai terdekat untuk mendiskusikan skema pembagian bantuan logistik selama masa siaga banjir.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Memprioritaskan evakuasi bagi warga yang bersedia pindah lebih dulu sambil menjanjikan pengiriman bantuan susulan ke rumah warga yang bertahan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Soal ini menguji ketegasan petugas layanan kebencanaan dalam memprioritaskan keselamatan nyawa masyarakat sesuai prosedur evakuasi di tengah desakan warga yang enggan meninggalkan tempat tinggalnya. Pilihan C meraih skor tertinggi karena Sari tegas menegakkan standar keselamatan tanpa kompromi, memberikan penjelasan rasional mengenai ancaman banjir, sekaligus memastikan pemenuhan kebutuhan logistik warga terjamin di lokasi pengungsian resmi.\nPilihan D berada di urutan berikutnya dengan skor 4 karena berupaya mengajak warga ke titik yang lebih aman melalui komunikasi persuasif, namun berfokus pada diskusi logistik alih-alih penegasan kewajiban evakuasi segera. Di bawahnya, pilihan E mendapat skor 3 karena cepat mengevakuasi warga yang kooperatif, tetapi menjanjikan pengiriman bantuan ke zona bahaya secara tidak langsung membenarkan warga untuk tetap bertahan. Pilihan B memperoleh skor 2 karena menempatkan relawan berjaga di area rawan justru menambah risiko keselamatan petugas tanpa menyelesaikan masalah evakuasi warga. Sementara itu, pilihan A mendapat skor 1 karena tunduk pada desakan warga dan tidak memprioritaskan keselamatan publik.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 5\nPilihan D = skor 4\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 5,
+    "ke": 5,
+    "dari": 45,
+    "soal": "Saat bertugas di bagian pengaduan konsumen pada dinas perindustrian dan perdagangan, Anda menerima laporan seorang warga yang merasa dirugikan karena harga barang di kasir sebuah pusat perbelanjaan berbeda dengan label harga di rak pajangan, namun pihak toko menolak mengembalikan selisih pembayaran tersebut. Sikap Anda sebaiknya…",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mencatat bukti transaksi pelapor dan menindaklanjuti aduan melalui mediasi resmi sesuai ketentuan perlindungan konsumen.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Mengarahkan warga untuk mengajukan gugatan perdata secara mandiri melalui pengadilan negeri setempat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menghubungi pengelola pusat perbelanjaan untuk meminta klarifikasi dan penyelesaian secara kekeluargaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan warga menyebarkan bukti perbedaan harga di media sosial agar pihak toko segera merespons.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Meminta pelapor memperoleh surat pernyataan dari kepala toko sebagai syarat pencatatan laporan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Soal ini menguji aspek pelayanan publik, khususnya kemampuan merespons pengaduan masyarakat secara profesional, memfasilitasi penyelesaian sengketa, dan melindungi hak konsumen sesuai kewenangan instansi. Pilihan A meraih skor tertinggi karena mencatat bukti transaksi sebagai dasar tindak lanjut aduan dan memfasilitasi penyelesaian melalui mediasi resmi sesuai ketentuan perlindungan konsumen. Langkah ini menunjukkan respons yang terarah sekaligus memberikan kepastian prosedur bagi pelapor.\nPilihan C berada di urutan berikutnya dengan skor 4. Menghubungi pengelola toko untuk meminta klarifikasi menunjukkan inisiatif menyelesaikan masalah secara langsung, tetapi komunikasi melalui telepon dan pendekatan kekeluargaan belum memberikan kepastian tindak lanjut secara formal. Di bawahnya, pilihan E mendapat skor 3. Meminta surat pernyataan dari kepala toko dapat menjadi informasi tambahan, tetapi menjadikannya syarat pencatatan laporan justru berpotensi menghambat proses pengaduan. Pilihan B memperoleh skor 2 karena langsung mengarahkan warga ke jalur litigasi yang relatif rumit dan berbiaya tanpa terlebih dahulu mengoptimalkan mekanisme penyelesaian melalui instansi. Sementara itu, pilihan D mendapat skor 1 karena mengutamakan tekanan publik melalui media sosial daripada menindaklanjuti pengaduan melalui mekanisme resmi yang tersedia.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 1\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 6,
+    "ke": 6,
+    "dari": 45,
+    "soal": "Sebuah instansi mulai menerapkan ketentuan administrasi yang diperbarui pada hari ini. Namun, informasi mengenai perubahan tersebut belum tersedia di papan pengumuman maupun kanal informasi resmi. Seorang pemohon yang telah datang dengan membawa dokumen berdasarkan ketentuan sebelumnya merasa keberatan ketika mengetahui berkasnya tidak lagi sesuai. Tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memeriksa dokumen yang dibawa pemohon dan menjelaskan bagian-bagian yang perlu disesuaikan dengan ketentuan terbaru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan penjelasan mengenai perubahan aturan dengan sopan serta tetap melayani pemohon melalui mekanisme peralihan yang dapat diterapkan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Meminta maaf atas ketidaknyamanan yang terjadi, kemudian memintanya pulang untuk melengkapi dokumen sesuai ketentuan terbaru.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Memproses berkas berdasarkan ketentuan sebelumnya untuk hari itu saja dan mengingatkan pemohon agar memperhatikan informasi terbaru pada kunjungan berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Meminta pemohon berkonsultasi langsung dengan kepala instansi untuk memperoleh pertimbangan mengenai pengecualian persyaratan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan petugas dalam menjaga kualitas pelayanan ketika terjadi perubahan kebijakan yang belum tersosialisasi dengan baik. Langkah paling tepat adalah memberikan penjelasan secara santun dan menggunakan mekanisme peralihan yang memungkinkan pemohon tetap memperoleh pelayanan. Oleh karena itu, pilihan B memperoleh skor 5 karena mampu menyeimbangkan kepatuhan terhadap ketentuan baru dengan tanggung jawab instansi untuk tidak merugikan masyarakat akibat keterlambatan penyampaian informasi.\nPilihan D memperoleh skor 4 karena tetap mengutamakan penyelesaian kebutuhan pemohon, tetapi masih menggunakan ketentuan lama meskipun aturan baru sudah berlaku. Pilihan A memperoleh skor 3 karena menunjukkan inisiatif membantu pemohon memahami perubahan persyaratan melalui pemeriksaan dokumen yang telah dibawa. Namun, tindakan tersebut belum memberikan penyelesaian agar permohonan tetap dapat diproses pada hari itu. Pilihan E memperoleh skor 2 karena langsung menyerahkan persoalan operasional kepada pimpinan, padahal petugas seharusnya mampu memberikan penanganan awal sesuai kewenangannya. Sementara itu, pilihan C mendapatkan skor 1 karena meminta pemohon kembali tanpa memberikan alternatif penyelesaian, meskipun ketidakjelasan informasi disebabkan oleh kelalaian instansi.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 5\nPilihan C = skor 1\nPilihan D = skor 4\nPilihan E = skor 2\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 7,
+    "ke": 7,
+    "dari": 45,
+    "soal": "Sebuah museum daerah menyediakan layanan peminjaman perangkat audio untuk pengunjung tunanetra. Dalam evaluasi layanan, Anda menemukan bahwa sebagian pengunjung tidak menggunakan perangkat tersebut karena petunjuk pengoperasiannya tersedia dalam bentuk rekaman suara yang cukup panjang. Padahal, perangkat juga memiliki fitur panduan singkat. Tindakan yang sebaiknya Anda lakukan adalah …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membiarkan kondisi tersebut karena perangkat sudah dilengkapi dengan panduan resmi sesuai prosedur awal pengadaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Membuat tulisan pengumuman di meja informasi agar pengunjung menanyakan cara penggunaan perangkat kepada petugas jika merasa kesulitan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Meminta petugas loket mengganti pengaturan ke fitur panduan singkat secara manual setiap kali perangkat akan dipinjamkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan penggantian perangkat audio baru yang lebih sederhana pada anggaran tahun berikutnya agar lebih mudah dipahami pengunjung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengatur perangkat agar langsung memutar panduan singkat saat dinyalakan serta meminta petugas proaktif menawarkan bantuan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan petugas dalam memastikan aksesibilitas serta kemudahan layanan publik bagi kelompok rentan, khususnya penyandang disabilitas tunanetra. Langkah paling tepat adalah memanfaatkan fitur yang sudah tersedia secara optimal sekaligus memberikan pendampingan langsung agar layanan dapat digunakan tanpa hambatan. Oleh karena itu, pilihan E memperoleh skor 5 karena langsung menyelesaikan akar masalah melalui penyesuaian pengaturan awal perangkat ke panduan singkat serta mengedepankan sikap proaktif petugas dalam membantu pengunjung.\nPilihan C memperoleh skor 4 karena sudah benar solusinya, tetapi bergantung pada ketelitian petugas untuk mengatur ulang satu per satu tiap kali ada peminjam (rawan lupa saat loket ramai, kurang efisien). Pilihan D memperoleh skor 3 karena berorientasi pada perbaikan sarana layanan, namun solusi tersebut memerlukan waktu dan anggaran baru padahal perangkat saat ini sudah memiliki fitur yang memadai. Pilihan B memperoleh skor 2 karena hanya mengandalkan pengumuman tertulis yang tidak aksesibel bagi pengunjung tunanetra serta bersifat pasif menunggu keluhan. Sementara itu, pilihan A mendapatkan skor 1 karena mengabaikan hasil evaluasi layanan dan membiarkan kendala pengunjung terus berulang tanpa upaya perbaikan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 3\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 8,
+    "ke": 8,
+    "dari": 45,
+    "soal": "Anda bertugas memverifikasi dokumen kependudukan warga lanjut usia melalui panggilan video. Saat melayani seorang pemohon lansia yang tinggal sendiri, wajah dan dokumennya tidak terbaca sistem karena lampu ruangannya rusak. Pemohon mengaku tidak mampu memperbaikinya dalam waktu dekat. Tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menghentikan panggilan video dan meminta pemohon menjadwalkan ulang verifikasi setelah lampu ruangannya diperbaiki.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Memandu pemohon secara perlahan menuju area rumah yang bercahaya alami agar verifikasi sistem dapat dilanjutkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyarankan pemohon meminta bantuan tetangga sekitar untuk meminjamkan tempat yang lebih terang saat panggilan video.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Meloloskan verifikasi secara manual berdasarkan kecocokan suara pemohon agar proses administrasi tidak tertunda.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Memandu pemohon mencari sumber cahaya alami dan menyiapkan layanan jemput bola jika wajah tetap tidak terbaca sistem.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan petugas dalam menjaga standar validasi pelayanan publik sekaligus memberikan solusi adaptif bagi kelompok rentan. Langkah paling tepat adalah mengupayakan solusi cepat yang dapat dilakukan pemohon saat itu juga tanpa melanggar prosedur sistem, serta menyiapkan layanan lanjutan jika kendala tetap tidak teratasi. Oleh karena itu, pilihan E memperoleh skor 5 karena menggabungkan upaya penanganan langsung melalui pemanfaatan cahaya alami dengan mekanisme layanan jemput bola sebagai jaminan kepastian layanan.\nPilihan B memperoleh skor 4 karena sudah berinisiatif memandu pemohon memanfaatkan cahaya di sekitar rumah agar verifikasi tetap berjalan, tetapi belum menyiapkan alternatif penyelesaian apabila cahaya alami tetap tidak memadai untuk pembacaan sistem. Pilihan C memperoleh skor 3 karena berupaya mencarikan solusi praktis, namun membebankan penyelesaian kendala teknis kepada pihak lain di luar kendali pemohon yang tinggal seorang diri. Pilihan A memperoleh skor 2 karena berpegang secara kaku pada kendala teknis dan menunda pelayanan tanpa memberikan solusi sementara. Sementara itu, pilihan D mendapatkan skor 1 karena mengabaikan standar validasi biometrik sehingga berisiko menimbulkan cacat administrasi maupun penyalahgunaan identitas.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 4\nPilihan C = skor 3\nPilihan D = skor 1\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 9,
+    "ke": 9,
+    "dari": 45,
+    "soal": "Anda mengelola promosi cagar budaya daerah dan menemukan sebuah komunitas gim daring independen membuat ulang bangunan bersejarah daerah Anda ke dalam peta permainan mereka secara rinci tanpa izin. Sebagian pengelola museum menganggap hal tersebut melanggar hak kekayaan intelektual, sementara di sisi lain peta gim itu justru ramai dimainkan anak muda. Tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengajukan tuntutan penghapusan aset bangunan bersejarah tersebut kepada pengembang platform gim karena dibuat tanpa izin resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Membiarkan penggunaan aset tersebut selama komunitas gim tidak mengambil keuntungan komersial secara langsung dari pemainnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengundang perwakilan komunitas gim untuk mengurus izin penggunaan aset secara retroaktif sekaligus mencantumkan kredit nama museum.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak komunitas gim berkolaborasi merancang tur sejarah interaktif di dalam gim serta menautkan informasi kunjungan resmi museum.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Meminta dinas komunikasi setempat untuk meninjau aspek hukum pelanggaran hak cipta sebelum menentukan sikap kepada komunitas gim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja kreatif dengan mengubah potensi gesekan menjadi kemitraan strategis yang saling menguntungkan. Langkah paling tepat adalah merangkul komunitas digital sebagai mitra penyebarluasan informasi publik tanpa mengabaikan identitas dan nilai edukasi cagar budaya. Oleh karena itu, pilihan D memperoleh skor 5 karena mampu menyinergikan kreativitas komunitas gim dengan misi promosi edukatif museum sehingga menjangkau audiens muda secara efektif.\nPilihan C memperoleh skor 4 karena sudah berinisiatif membangun komunikasi dan melegalkan kerja sama melalui pencantuman kredit resmi, tetapi belum memanfaatkan potensi besar komunitas gim tersebut sebagai kanal edukasi dan promosi aktif. Pilihan E memperoleh skor 3 karena menunjukkan sikap hati-hati dalam memastikan aspek legalitas sebelum bertindak, namun langkahnya masih berfokus pada pemeriksaan aturan ketimbang membuka peluang kemitraan. Pilihan B memperoleh skor 2 karena bersikap pasif dan melewatkan momentum kolaborasi sekaligus tidak memberikan kejelasan status penggunaan aset budaya daerah. Sementara itu, pilihan A mendapatkan skor 1 karena langsung menempuh jalur pemblokiran yang bersifat konfrontatif serta mematikan antusiasme generasi muda terhadap sejarah lokal.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 5\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 10,
+    "ke": 10,
+    "dari": 45,
+    "soal": "Anda memimpin tim penyelamat satwa liar di dinas pemadam kebakaran yang menjalin kerja sama dengan peneliti reptil dari universitas lokal. Setiap kali warga melaporkan temuan ular berbisa, peneliti meminta tim Anda tidak langsung mengevakuasi ular agar mereka bisa mendokumentasikan habitatnya terlebih dahulu. Namun, tim lapangan Anda keberatan karena keterlambatan evakuasi berisiko membahayakan keselamatan warga sekitar. Tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengutamakan keselamatan warga dengan langsung mengevakuasi ular tanpa perlu menunggu kedatangan tim peneliti di lokasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Menunda kerjasama riset tersebut sampai pihak universitas menyanggupi standar waktu tanggap darurat tim pemadam kebakaran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menyusun protokol operasi bersama yang membagi zona pengamanan warga sembari memberi ruang dokumentasi cepat bagi peneliti yang bersiaga.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan peneliti melakukan pengamatan di penangkaran dinas setelah ular selesai dievakuasi dari pemukiman warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Meminta tim lapangan merekam video singkat lokasi temuan ular sebelum evakuasi untuk dikirimkan kepada tim peneliti.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja lintas profesi dengan menyelaraskan prioritas keselamatan publik dan kebutuhan riset mitra eksternal. Langkah paling tepat adalah merancang alur kerja terpadu yang mengintegrasikan peran kedua pihak secara efektif tanpa mengorbankan standar waktu tanggap darurat. Oleh karena itu, pilihan C memperoleh skor 5 karena mampu menyinergikan tujuan operasional tim penyelamat dan kepentingan riset universitas melalui pembagian peran yang terukur di lapangan.\nPilihan E memperoleh skor 4 karena sudah berinisiatif menjembatani kebutuhan data mitra peneliti tanpa memperlambat proses penyelamatan warga, tetapi belum membangun keterlibatan aktif dan koordinasi langsung antar-tim saat bertugas. Pilihan D memperoleh skor 3 karena tetap mengakomodasi kerja sama penelitian setelah situasi aman, namun menghilangkan kesempatan peneliti memperoleh data habitat asli yang menjadi tujuan utama kolaborasi. Pilihan A memperoleh skor 2 karena hanya berfokus pada tugas internal instansi dan mengabaikan kesepakatan kerja sama yang telah dibangun bersama mitra. Sementara itu, pilihan B mendapatkan skor 1 karena mengambil langkah sepihak dengan menghentikan kemitraan tanpa berupaya mencari titik temu teknis.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 1\nPilihan C = skor 5\nPilihan D = skor 3\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 11,
+    "ke": 11,
+    "dari": 45,
+    "soal": "Program pendataan dan pelestarian bahasa isyarat lokal di wilayah pesisir terhambat karena variasi isyarat antar-kampung berbeda jauh serta minimnya juru bahasa resmi. Sebagai koordinator tim lapangan, Raka menyadari bahwa para pedagang keliling antarpulau justru fasih berkomunikasi dengan warga tuli di tiap desa yang mereka singgahi. Langkah yang sebaiknya Raka lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengandalkan penerjemahan dari anggota keluarga warga tuli setempat meski sering terkendala perbedaan istilah baku.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Merekrut beberapa pedagang keliling tersebut sebagai penerjemah lapangan harian selama tim melakukan pendataan di tiap desa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menunda pendataan bahasa isyarat lokal sampai dinas terkait mengirimkan tenaga ahli linguistik yang bersertifikat resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Meminta kepala desa setempat mengumpulkan warga tuli di balai desa agar tim dapat mempelajari isyarat mereka secara langsung.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menggandeng paguyuban pedagang keliling sebagai jembatan komunikasi sekaligus melatih mereka mencatat kosakata isyarat di tiap wilayah.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja dengan memanfaatkan potensi komunitas lokal. Pilihan E memperoleh skor 5 karena Raka melibatkan paguyuban pedagang keliling sebagai mitra komunikasi sekaligus membekali mereka kemampuan mencatat kosakata isyarat di setiap wilayah. Dengan demikian, pendataan dapat berjalan lebih efektif tanpa mengganggu mata pencaharian mereka.\nPilihan B memperoleh skor 4 karena sudah jeli melibatkan pedagang keliling sebagai mitra kunci untuk mengatasi hambatan komunikasi di lapangan, tetapi skema perekrutan penuh waktu berpotensi mengganggu pekerjaan utama mereka sebagai pedagang serta membatasi jangkauan pendataan hanya pada titik yang dikunjungi tim. Pilihan D memperoleh skor 3 karena berupaya menjalin komunikasi langsung melalui aparatur desa setempat, namun cara tersebut kurang efektif untuk memetakan variasi bahasa sehari-hari di tiap permukiman. Pilihan A memperoleh skor 2 karena hanya mengandalkan solusi seadanya yang berisiko mengurangi akurasi pendataan bahasa isyarat. Sementara itu, pilihan C mendapatkan skor 1 karena bersikap pasif menunggu bantuan tenaga ahli dari luar tanpa berupaya mengoptimalkan potensi jejaring sosial yang tersedia di lapangan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 4\nPilihan C = skor 1\nPilihan D = skor 3\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 12,
+    "ke": 12,
+    "dari": 45,
+    "soal": "Proyek pemetaan jalur evakuasi bencana di kawasan wisata gua bawah tanah tersendat karena perbedaan prioritas antara tim geologi dan pengelola wisata setempat. Pihak pengelola wisata khawatir pemasangan rambu permanen akan merusak estetika alami gua, sedangkan tim geologi menilai rambu konvensional tidak akan terlihat saat listrik padam. Sebagai ketua tim gabungan, Nadya harus mengambil keputusan agar proyek selesai tepat waktu. Tindakan yang sebaiknya Nadya lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan cat fosfor ramah lingkungan yang menyatu dengan warna dinding gua tetapi tetap menyala dalam kondisi gelap.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Mengadakan lokakarya teknis bersama kedua tim untuk merancang sistem penanda jalur berlapis yang aman sekaligus menjaga estetika gua.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Memprioritaskan pemasangan rambu standar keselamatan geologi di seluruh lorong gua demi menjamin keselamatan pengunjung saat darurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Meminta pengelola wisata menentukan sendiri titik pemasangan rambu yang dianggap tidak merusak pemandangan alami di dalam gua.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengembalikan wewenang penyusunan desain jalur evakuasi kepada instansi induk agar terhindar dari perdebatan berkepanjangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja internal lintas keahlian dengan menjembatani perbedaan standar prioritas tanpa mengorbankan tujuan utama proyek. Langkah paling tepat adalah memfasilitasi perumusan solusi teknis secara kolaboratif agar kedua pihak merasa memiliki tanggung jawab terhadap hasil akhir. Oleh karena itu, pilihan B memperoleh skor 5 karena Nadya melibatkan tim geologi dan pengelola wisata secara aktif untuk merancang sistem penanda yang memenuhi standar keselamatan sekaligus estetika lingkungan.\nPilihan A memperoleh skor 4 karena sudah menawarkan solusi jalan tengah yang kreatif secara teknis, tetapi keputusan tersebut bersifat sepihak sehingga belum membangun kesepahaman maupun keterlibatan langsung antara kedua tim. Pilihan D memperoleh skor 3 karena berupaya meredam penolakan pengelola wisata dengan memberi kewenangan penentuan titik, namun berisiko mengurangi efektivitas jalur evakuasi dari sudut pandang keselamatan geologi. Pilihan C memperoleh skor 2 karena hanya memihak pada satu disiplin ilmu dan mengabaikan kepentingan mitra pengelola kawasan wisata. Sementara itu, pilihan E mendapatkan skor 1 karena melepaskan tanggung jawab koordinasi sebagai ketua tim dan menyerahkan masalah teknis kepada pihak atasan tanpa berupaya menyelesaikannya bersama.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 4\nPilihan B = skor 5\nPilihan C = skor 2\nPilihan D = skor 3\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 13,
+    "ke": 13,
+    "dari": 45,
+    "soal": "Golongan darah langka sering kali sulit diperoleh di rumah sakit daerah ketika dibutuhkan dalam kondisi darurat. Sebagai koordinator unit transfusi darah, Bima mengetahui bahwa beberapa rumah sakit sebenarnya memiliki pendonor tetap dengan golongan darah tersebut, tetapi informasi mengenai keberadaan pendonor belum terkoordinasi dengan baik. Tindakan yang sebaiknya Bima lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membangun jaringan rujukan antar-unit transfusi agar rumah sakit dapat saling menginformasikan keberadaan pendonor golongan darah langka.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Mengandalkan kampanye terbuka di media sosial setiap kali terjadi kebutuhan mendesak agar masyarakat dengan golongan darah langka bersedia menjadi pendonor.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menginisiasi forum koordinasi antarrumah sakit untuk membahas kebutuhan pendonor golongan darah langka secara berkala.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Meminta kepala dinas kesehatan mewajibkan seluruh rumah sakit daerah menyatukan data pendonor ke dalam satu sistem terpusat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengajukan surat permintaan resmi kepada tiap rumah sakit agar menyerahkan data jumlah pendonor golongan darah langka kepada dinas kesehatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja kelembagaan melalui koordinasi dan pertukaran informasi antarinstansi. Pilihan A memperoleh skor 5 karena Bima membangun jaringan rujukan yang memungkinkan rumah sakit saling menginformasikan keberadaan pendonor golongan darah langka sehingga kebutuhan darurat dapat ditangani lebih cepat.\nPilihan C memperoleh skor 4 karena menginisiasi koordinasi lintas rumah sakit, tetapi pembahasannya masih bersifat berkala dan belum menyediakan mekanisme rujukan langsung ketika terjadi kebutuhan mendesak. Pilihan E memperoleh skor 3 karena menggunakan jalur administratif untuk menghimpun informasi pendonor, tetapi belum membangun mekanisme kerja sama langsung antar-rumah sakit. Pilihan B memperoleh skor 2 karena mengandalkan kampanye publik yang tidak memanfaatkan potensi pendonor yang sudah dimiliki rumah sakit. Sementara itu, pilihan D memperoleh skor 1 karena mengutamakan kebijakan pemaksaan dan sistem terpusat tanpa terlebih dahulu membangun kesepakatan dengan rumah sakit mitra.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 1\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 14,
+    "ke": 14,
+    "dari": 45,
+    "soal": "Beberapa koperasi nelayan memiliki fasilitas penyimpanan ikan berpendingin yang kapasitasnya belum dimanfaatkan secara optimal. Di sisi lain, nelayan dari desa tetangga kerap mengalami kerugian karena hasil tangkapan tidak segera terjual dan tidak memiliki tempat penyimpanan yang memadai. Sebagai koordinator program pemberdayaan nelayan, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan pengumpulan dana secara bersama dari kelompok nelayan untuk membangun fasilitas penyimpanan ikan baru bagi desa yang belum memilikinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Menyarankan nelayan menjual hasil tangkapan dengan harga lebih rendah agar ikan tidak terlalu lama disimpan dan risiko kerugian dapat dikurangi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengarahkan koperasi pemilik fasilitas untuk memprioritaskan penyimpanan hasil tangkapan anggotanya masing-masing sebelum mempertimbangkan kebutuhan nelayan dari desa lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan kerjasama antarkoperasi agar fasilitas penyimpanan dapat digunakan bersama sesuai kesepakatan kapasitas dan jadwal pemakaian.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Mengadakan pertemuan antarkoperasi untuk membahas kendala penyimpanan dan kemungkinan pemanfaatan fasilitas yang tersedia.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja melalui pemanfaatan sumber daya antarkelompok untuk memenuhi kebutuhan bersama. Pilihan D memperoleh skor 5 karena menginisiasi kerja sama antarkoperasi agar fasilitas penyimpanan yang belum dimanfaatkan secara optimal dapat digunakan oleh nelayan lain melalui kesepakatan bersama.\nPilihan E memperoleh skor 4 karena membuka ruang komunikasi untuk membahas kendala dan peluang kerja sama, tetapi belum secara langsung menghasilkan kesepakatan pemanfaatan fasilitas. Pilihan A memperoleh skor 3 karena ada inisiatif mencari solusi melalui swadaya. Namun, belum mengoptimalkan fasilitas penyimpanan milik koperasi lain yang kapasitasnya masih tersedia. Pilihan B memperoleh skor 2 karena menawarkan alternatif untuk mengurangi kerugian, tetapi berpotensi menurunkan pendapatan nelayan dan tidak menyelesaikan keterbatasan penyimpanan. Sementara itu, pilihan C memperoleh skor 1 karena hanya mengutamakan kepentingan anggota koperasi pemilik fasilitas tanpa mempertimbangkan peluang kerja sama dengan kelompok nelayan lain.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 2\nPilihan C = skor 1\nPilihan D = skor 5\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 15,
+    "ke": 15,
+    "dari": 45,
+    "soal": "Dalam pemetaan jalur evakuasi di wilayah pesisir, tim menemukan bahwa nelayan setempat memiliki jalur alternatif yang biasa digunakan ketika gelombang tinggi menghambat akses jalan utama. Namun, informasi tersebut belum tercantum dalam peta resmi karena selama ini hanya diketahui dan digunakan oleh kelompok nelayan tertentu. Sebagai koordinator pemetaan jalur evakuasi, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta pemerintah daerah melakukan survei tambahan untuk menemukan jalur alternatif lain yang dapat dimasukkan ke dalam peta evakuasi resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengumpulkan informasi jalur alternatif dari nelayan setempat untuk dijadikan bahan pertimbangan dalam penyusunan peta evakuasi wilayah pesisir.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak kelompok nelayan bekerja sama dengan tim pemetaan untuk memverifikasi jalur alternatif dan mengintegrasikannya ke dalam peta evakuasi resmi.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan masyarakat tetap menggunakan jalur evakuasi resmi yang sudah ditetapkan agar tidak terjadi kebingungan ketika keadaan darurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak perwakilan nelayan yang belum mengetahui jalur alternatif untuk berdiskusi dan memetakan jalur evakuasi yang dapat digunakan saat gelombang tinggi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja dengan menghubungkan pengetahuan lokal masyarakat ke dalam perencanaan kelembagaan. Pilihan C memperoleh skor 5 karena melibatkan kelompok nelayan secara langsung dalam proses verifikasi dan pemetaan jalur alternatif sehingga pengetahuan lokal dapat dimanfaatkan untuk meningkatkan kesiapan evakuasi masyarakat.\nPilihan E memperoleh skor 4 karena melibatkan nelayan dalam pemetaan jalur alternatif, tetapi tidak melibatkan nelayan yang sudah mengetahui dan menggunakan jalur tersebut. Pilihan B memperoleh skor 3 karena berupaya menghimpun pengetahuan lokal sebagai bahan penyusunan peta, tetapi belum membangun kolaborasi langsung dengan masyarakat pemilik informasi. Pilihan A memperoleh skor 2 karena mengandalkan survei tambahan dari pemerintah daerah tanpa memanfaatkan pengetahuan jalur yang sudah dimiliki nelayan setempat. Sementara itu, pilihan D memperoleh skor 1 karena hanya mempertahankan penggunaan jalur resmi tanpa mempertimbangkan keberadaan alternatif yang mungkin lebih sesuai dalam kondisi darurat.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 3\nPilihan C = skor 5\nPilihan D = skor 1\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 16,
+    "ke": 16,
+    "dari": 45,
+    "soal": "Beberapa kelompok perajin mendapat pesanan produk kerajinan untuk sebuah pameran daerah. Salah satu kelompok menguasai teknik ukiran yang dibutuhkan, tetapi kewalahan memenuhi jumlah pesanan. Di sisi lain, kelompok perajin lain memiliki tenaga kerja yang cukup, tetapi belum menguasai teknik tersebut. Sebagai koordinator pemberdayaan perajin, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan pelatihan teknik ukiran oleh instruktur dari luar daerah bagi kelompok yang belum menguasainya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Menyarankan kelompok yang kewalahan membatasi jumlah pesanan agar dapat menyelesaikan produk sesuai kapasitasnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memfasilitasi kerja sama kedua kelompok melalui pendampingan teknik ukiran dan pembagian proses produksi sesuai kemampuan masing-masing.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan agar kelompok yang menguasai teknik ukiran membagikan panduan tertulis kepada kelompok lain untuk dipelajari secara mandiri.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menyarankan setiap kelompok mengerjakan jenis produk yang sesuai dengan keterampilan yang telah dikuasai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Soal ini menguji kemampuan membangun jejaring kerja melalui pertukaran keterampilan dan pemanfaatan kapasitas antarkelompok. Pilihan C memperoleh skor 5 karena menghubungkan kelompok yang memiliki keahlian dengan kelompok yang memiliki tenaga kerja melalui pendampingan langsung dan pembagian proses produksi.\nPilihan A memperoleh skor 4 karena mengupayakan peningkatan keterampilan kelompok lain, tetapi belum memanfaatkan keahlian yang sudah tersedia di antara para perajin. Pilihan D memperoleh skor 3 karena mendorong berbagi pengetahuan, tetapi pembelajaran mandiri melalui panduan tertulis belum menjamin kelompok lain mampu menguasai teknik tersebut. Pilihan B memperoleh skor 2 karena mengurangi beban produksi dengan membatasi pesanan, tetapi tidak mengembangkan kerja sama antarkelompok. Sementara itu, pilihan E memperoleh skor 1 karena mempertahankan kegiatan produksi secara terpisah dan tidak memanfaatkan peluang saling berbagi keterampilan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 4\nPilihan B = skor 2\nPilihan C = skor 5\nPilihan D = skor 3\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 17,
+    "ke": 17,
+    "dari": 45,
+    "soal": "Di sebuah wilayah, pemerintah daerah berencana memasang papan penunjuk kawasan wisata menggunakan nama administratif yang tercantum dalam dokumen resmi. Namun, masyarakat setempat lebih mengenal kawasan tersebut dengan nama tradisional yang diwariskan secara turun-temurun. Sebagian warga khawatir nama lokal itu akan semakin dilupakan jika tidak lagi digunakan di ruang publik. Sebagai petugas yang terlibat dalam penataan kawasan, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan agar nama tradisional digunakan sebagai nama utama pada seluruh dokumen dan papan informasi kawasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan pencantuman nama tradisional sebagai nama pendamping pada papan informasi, disertai nama administratif yang tetap digunakan untuk keperluan resmi.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan kepada masyarakat bahwa penggunaan nama administratif diperlukan untuk memudahkan pencatatan dan pengelolaan kawasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan masyarakat membuat papan nama tradisional secara mandiri di sekitar kawasan agar identitas lokal tetap dikenal.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan agar nama tradisional digunakan pada kegiatan promosi wisata, sedangkan papan penunjuk tetap menggunakan nama administratif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Soal ini menguji kemampuan menghargai identitas budaya lokal tanpa mengabaikan kebutuhan administrasi. Pilihan B memperoleh skor 5 karena mengakomodasi nama tradisional pada ruang publik sekaligus mempertahankan nama administratif untuk keperluan resmi.\nPilihan E memperoleh skor 4 karena tetap memperkenalkan nama tradisional melalui promosi wisata, tetapi belum mencantumkannya pada papan informasi kawasan sehingga pengguna ruang publik belum tentu mengenal nama lokal tersebut. Pilihan A memperoleh skor 3 karena mengutamakan pelestarian nama tradisional, tetapi mengabaikan fungsi nama administratif dalam dokumen resmi. Pilihan D memperoleh skor 2 karena memberi ruang bagi penggunaan nama lokal, tetapi hanya melalui inisiatif masyarakat tanpa mengintegrasikannya dalam penataan kawasan. Sementara itu, pilihan C memperoleh skor 1 karena hanya menekankan kebutuhan administrasi tanpa mempertimbangkan kekhawatiran masyarakat mengenai identitas budaya mereka.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 5\nPilihan C = skor 1\nPilihan D = skor 2\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 18,
+    "ke": 18,
+    "dari": 45,
+    "soal": "Di sebuah desa, sejumlah sesepuh masih menguasai cerita lisan mengenai asal-usul wilayah dan kebiasaan masyarakat pada masa lalu. Namun, sebagian besar generasi muda kurang mengenal cerita tersebut karena belum pernah didokumentasikan secara sistematis. Sebagai petugas yang terlibat dalam program pelestarian budaya daerah, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan penyelenggaraan pertunjukan tahunan yang menampilkan cerita asal-usul desa melalui pementasan seni tradisional.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Mengajak generasi muda mewawancarai para sesepuh dan menyusun hasilnya menjadi dokumentasi cerita lisan yang dapat diakses masyarakat.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengusulkan pemberian penghargaan kepada sesepuh yang masih menguasai cerita dan pengetahuan tradisional masyarakat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mengadakan perlombaan bercerita bagi generasi muda dengan tema sejarah dan kebudayaan daerah setempat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan agar pemerintah desa menerbitkan buku sejarah yang disusun berdasarkan dokumen tertulis yang telah tersedia.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      }
+    ],
+    "pembahasan": "Soal ini menguji kepedulian terhadap pelestarian budaya serta keterlibatan antargenerasi. Pilihan B memperoleh skor 5 karena melibatkan generasi muda secara langsung dalam menggali pengetahuan para sesepuh sekaligus mendokumentasikannya agar dapat diwariskan kepada masyarakat.\nPilihan A memperoleh skor 4 karena memperkenalkan cerita lokal melalui pertunjukan budaya, tetapi kegiatan ini hanya dilakukan setahun sekali. Pilihan D memperoleh skor 3 karena mendorong ketertarikan generasi muda terhadap budaya daerah, tetapi kegiatan tersebut belum secara langsung menggali cerita dari sumbernya. Pilihan E memperoleh skor 2 karena hanya mengandalkan dokumen tertulis yang tersedia sehingga cerita lisan yang belum pernah dicatat berisiko tetap tidak terdokumentasi. Pilihan C memperoleh skor 1 karena hanya fokus kepada para sesepuh dan belum melibatkan generasi muda dalam upaya pewarisan pengetahuan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 4\nPilihan B = skor 5\nPilihan C = skor 1\nPilihan D = skor 3\nPilihan E = skor 2\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 19,
+    "ke": 19,
+    "dari": 45,
+    "soal": "Anda bertugas membina kemandirian warga binaan di lembaga pemasyarakatan. Sebuah rumah produksi film ingin mengadaptasi kisah nyata salah satu warga binaan yang kini mahir membatik menjadi film dokumenter. Namun, keluarga korban dari kasus masa lalu warga binaan tersebut keberatan karena khawatir film itu akan memicu trauma dan memuliakan pelaku kejahatan. Tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menolak tawaran rumah produksi film tersebut agar tidak menimbulkan konflik sosial dengan keluarga korban di luar lapas.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Meminta rumah produksi film mengubah seluruh identitas tokoh dan lokasi lapas agar tidak dikaitkan dengan kasus masa lalu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyerahkan keputusan sepenuhnya kepada warga binaan yang bersangkutan karena kisah hidup tersebut merupakan hak pribadinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Memediasi rumah produksi film dan keluarga korban untuk menyepakati batasan cerita yang berfokus pada proses pemulihan dan dampak positif pembinaan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menyarankan rumah produksi film mendokumentasikan kegiatan membatik secara umum tanpa menyoroti latar belakang individu tertentu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kemampuan membangun jejaring kerja yang sensitif terhadap dampak sosial dengan menjembatani kepentingan mitra eksternal dan rasa keadilan masyarakat. Langkah paling tepat adalah memfasilitasi dialog terbuka untuk mencari titik temu agar kerja sama tetap berjalan secara etis tanpa melukai pihak yang terdampak. Oleh karena itu, pilihan D memperoleh skor 5 karena mampu merangkul semua pihak melalui mediasi untuk menetapkan batasan narasi yang berimbang, edukatif, dan menghormati perasaan keluarga korban.\nPilihan B memperoleh skor 4 karena berupaya mencari jalan tengah agar produksi tetap berlangsung sekaligus melindungi privasi pihak terkait, tetapi belum menyelesaikan keberatan emosional keluarga korban secara langsung melalui dialog. Pilihan E memperoleh skor 3 karena tetap membuka ruang kolaborasi publikasi program pembinaan, namun menghindari inti persoalan dengan mengalihkan fokus liputan dari subjek utama yang diminati mitra. Pilihan C memperoleh skor 2 karena melepaskan tanggung jawab kelembagaan dalam menjaga dampak sosial dari kegiatan yang melibatkan warga binaan di bawah pengawasan instansi. Sementara itu, pilihan A mendapatkan skor 1 karena langsung menutup peluang kemitraan positif tanpa berupaya mencari solusi komunikasi bagi pihak-pihak yang berkepentingan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 4\nPilihan C = skor 2\nPilihan D = skor 5\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 20,
+    "ke": 20,
+    "dari": 45,
+    "soal": "Di sebuah lingkungan perumahan, pengurus RT selalu melibatkan warga lama dalam perencanaan kegiatan kemasyarakatan. Sementara itu, warga pendatang jarang diajak berpartisipasi karena dianggap belum memahami kebiasaan lingkungan setempat. Sebagai petugas yang membantu kegiatan pemberdayaan masyarakat, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyarankan pengurus RT memberikan penjelasan mengenai kebiasaan lingkungan kepada warga pendatang sebelum mereka dilibatkan dalam kegiatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengajak warga pendatang menghadiri kegiatan kemasyarakatan agar mereka mulai mengenal kebiasaan dan aktivitas warga setempat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menunjuk perwakilan warga pendatang untuk mengikuti kegiatan kemasyarakatan sekaligus menyampaikan informasi kegiatan kepada warga pendatang lainnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengadakan sosialisasi kepada warga pendatang mengenai kebiasaan dan kegiatan yang rutin diselenggarakan di lingkungan tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mendorong pengurus RT melibatkan warga lama dan pendatang secara setara dalam perencanaan serta pelaksanaan kegiatan lingkungan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Soal ini menguji kemampuan membangun hubungan sosial yang inklusif dan menghargai keberagaman dalam masyarakat. Pilihan E memperoleh skor 5 karena mendorong keterlibatan warga lama dan pendatang secara setara dalam perencanaan maupun pelaksanaan kegiatan lingkungan.\nPilihan B memperoleh skor 4 karena mengajak warga pendatang menghadiri kegiatan kemasyarakatan agar mereka dapat mengenal kebiasaan warga setempat, tetapi belum secara khusus melibatkan mereka dalam perencanaan. Pilihan C memperoleh skor 3 karena memberikan kesempatan kepada perwakilan pendatang untuk mengikuti kegiatan, tetapi membebankan tugas tambahan kepada mereka untuk menyampaikan informasi kepada warga pendatang lainnya. Pilihan D memperoleh skor 2 karena membantu pendatang memahami kebiasaan lingkungan, tetapi belum memberikan kesempatan kepada mereka untuk terlibat langsung dalam kegiatan. Sementara itu, pilihan A memperoleh skor 1 karena hanya sebatas sosialisasi lisan saja tanpa melibatkan pendatang secara langsung.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 4\nPilihan C = skor 3\nPilihan D = skor 2\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 21,
+    "ke": 21,
+    "dari": 45,
+    "soal": "Di sebuah kawasan permukiman, kegiatan kerja bakti selalu dijadwalkan pada Minggu pagi. Namun, sejumlah warga yang bekerja dengan sistem sif sering tidak dapat berpartisipasi karena harus bekerja pada waktu tersebut. Sebagai pengurus lingkungan, tindakan yang sebaiknya Anda lakukan adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengatur jadwal kerja bakti secara bergantian agar warga dengan jadwal kerja berbeda tetap memiliki kesempatan untuk berpartisipasi.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Menyarankan warga yang tidak dapat mengikuti kerja bakti untuk memberikan sumbangan dana sebagai pengganti keikutsertaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mempertahankan jadwal kerja bakti pada Minggu pagi karena sebagian besar warga dapat hadir pada waktu tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Meminta warga yang bekerja dengan sistem sif membersihkan bagian lingkungan di sekitar rumah masing-masing pada waktu luang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menyarankan warga yang bekerja dengan sistem sif untuk menukar jadwal kerja agar dapat mengikuti kerja bakti pada Minggu pagi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Soal ini menguji kemampuan memahami perbedaan kondisi sosial masyarakat dan menciptakan kesempatan berpartisipasi secara adil. Pilihan A memperoleh skor 5 karena mengakomodasi perbedaan jadwal kerja warga melalui pengaturan waktu yang lebih fleksibel sehingga kesempatan berkontribusi tidak hanya dimiliki oleh kelompok tertentu.\nPilihan B memperoleh skor 4 karena tetap memberikan alternatif kontribusi bagi warga yang berhalangan hadir, tetapi menggantikan partisipasi sosial dengan sumbangan dana. Pilihan D memperoleh skor 3 karena memberikan kesempatan kepada warga untuk berkontribusi secara mandiri, tetapi belum mendorong keterlibatan mereka dalam kegiatan bersama. Pilihan C memperoleh skor 2 karena mempertahankan jadwal yang dapat diikuti mayoritas warga, tetapi kurang mempertimbangkan kebutuhan kelompok dengan jadwal kerja berbeda. Sementara itu, pilihan E memperoleh skor 1 karena membebankan penyesuaian jadwal kepada warga yang bekerja sif, bukan mengupayakan jadwal kegiatan yang dapat mengakomodasi seluruh warga.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 4\nPilihan C = skor 2\nPilihan D = skor 1\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 22,
+    "ke": 22,
+    "dari": 45,
+    "soal": "Seorang warga mengalami musibah kebakaran yang mengakibatkan sebagian rumahnya rusak. Ketika Kemal, ketua RT, mengajak warga untuk memberikan bantuan, ia mendapati bahwa sebagian besar bantuan hanya berasal dari warga yang memiliki kesamaan daerah asal dengan korban. Sementara itu, warga lainnya kurang menunjukkan kepedulian terhadap musibah tersebut. Sebagai ketua RT, sikap yang sebaiknya Kemal lakukan adalah …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengumumkan daftar nama warga yang sudah berdonasi di grup pesan lingkungan agar mendorong partisipasi warga dari kelompok lain.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Menggunakan dana kas RT untuk menutup kekurangan biaya perbaikan rumah korban tanpa perlu meminta sumbangan tambahan kepada warga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak tokoh perwakilan setiap kelompok warga bermusyawarah untuk menggerakkan gotong royong lintas latar belakang demi membantu korban.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menegur warga yang belum menyumbang dalam pertemuan lingkungan karena sikap apatis tersebut mencederai rasa kekeluargaan bertetangga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengapresiasi warga yang telah berdonasi serta mengelola penyaluran bantuan yang terkumpul agar segera meringankan beban keluarga korban.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kepekaan sosial budaya dalam menjaga persatuan, empati, dan solidaritas di tengah masyarakat yang beragam tanpa memandang perbedaan latar belakang daerah. Langkah paling tepat adalah merangkul seluruh elemen warga secara inklusif untuk membangun kesadaran kebersamaan serta semangat gotong royong dalam membantu sesama yang tertimpa musibah. Oleh karena itu, pilihan C memperoleh skor 5 karena Kemal melibatkan tokoh perwakilan dari berbagai kelompok warga untuk menggerakkan solidaritas bersama lintas latar belakang sehingga kohesi sosial lingkungan tetap terjaga.\nPilihan E memperoleh skor 4 karena menunjukkan sikap bijak dalam menghargai kepedulian warga yang sudah membantu dan berfokus pada pemulihan korban, tetapi belum berupaya menjembatani kesenjangan kepedulian antar-kelompok warga di lingkungan tersebut. Pilihan B memperoleh skor 3 karena berinisiatif menyelesaikan kebutuhan mendesak korban secara cepat menggunakan kas bersama, namun melewatkan momentum membangun empati dan keterlibatan langsung warga secara setara. Pilihan A memperoleh skor 2 karena berpotensi memicu kecanggungan sosial maupun pembandingan antar-kelompok asal daerah meski bertujuan meningkatkan partisipasi. Sementara itu, pilihan D mendapatkan skor 1 karena menyampaikan teguran secara terbuka yang bersifat menghakimi dan berisiko memperlebar sekat sosial di tengah masyarakat.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 3\nPilihan C = skor 5\nPilihan D = skor 1\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 23,
+    "ke": 23,
+    "dari": 45,
+    "soal": "Pembangunan kawasan perkantoran baru membuat banyak rumah di sebuah kampung kota beralih fungsi menjadi tempat kos pekerja muda. Warga lama mulai merasa terasing karena para penghuni kos jarang bertegur sapa. Sebagai pengurus karang taruna setempat, Dimas ingin meredam ketegangan sosial tersebut. Tindakan yang sebaiknya Dimas lakukan adalah …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengadakan acara keakraban akhir pekan yang melibatkan warga lama dan penghuni kos untuk membangun komunikasi yang hangat.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Mengimbau penghuni kos agar lebih ramah dan membiasakan diri menyapa warga saat melintas di gang lingkungan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memasang poster imbauan di sudut-sudut gang lingkungan mengenai pentingnya menjaga keramahan dan keakraban bertetangga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengenalkan penghuni kos kepada warga lama secara bertahap sekaligus mengajak kedua pihak untuk membiasakan tegur sapa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Membiarkan kondisi tersebut karena perubahan sosial merupakan hal yang wajar dan semua warga akan akrab pada waktunya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Situasi tersebut menguji kepekaan sosial budaya dalam menjembatani hubungan dan menjaga keharmonisan antara warga lama dan penghuni kos baru. Langkah paling tepat adalah membuka ruang pertemuan yang santai dan melibatkan semua pihak agar keduanya bisa saling mengenal serta berbaur tanpa rasa canggung. Oleh karena itu, pilihan A memperoleh skor 5 karena Dimas mengadakan acara keakraban akhir pekan yang mempertemukan warga lama dan penghuni kos untuk membangun komunikasi yang hangat sehingga rasa terasing di lingkungan dapat mencair secara alami.\nPilihan D memperoleh skor 4 karena sudah melibatkan kedua belah pihak melalui perkenalan bertahap dan ajakan saling menyapa, namun dampaknya masih terbatas dibandingkan wadah kebersamaan langsung yang mempertemukan seluruh warga sekaligus. Pilihan C memperoleh skor 3 karena berupaya mengingatkan seluruh warga tentang pentingnya kerukunan melalui poster di gang lingkungan, namun cara ini masih bersifat satu arah dan belum membuka ruang obrolan nyata. Pilihan B memperoleh skor 2 karena terkesan hanya membebankan perubahan sikap kepada penghuni kos tanpa melibatkan peran aktif warga lama untuk saling membuka diri. Sementara itu, pilihan E mendapatkan skor 1 karena bersikap masa bodoh dan membiarkan jarak sosial terus berlanjut tanpa ada upaya penyelesaian.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 3\nPilihan D = skor 4\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 24,
+    "ke": 24,
+    "dari": 45,
+    "soal": "Nana sedang menyiapkan bahan sosialisasi mengenai persyaratan pengajuan bantuan pemerintah untuk dibagikan kepada masyarakat. Seorang rekan kerja mengirimkan infografis dari akun media sosial non resmi yang memuat daftar persyaratan dan tahapan pengajuan. Informasinya terlihat lengkap, tetapi tidak disertai sumber rujukan maupun keterangan kapan informasi tersebut diperbarui. Apa yang sebaiknya Nana lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan infografis tersebut karena tampilannya informatif dan memuat penjelasan yang mudah dipahami masyarakat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Meminta rekan kerja mencari infografis dari akun media sosial pemerintah yang memiliki lebih banyak pengikut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menggunakan sebagian informasi yang dianggap masih relevan dan menghilangkan bagian yang berpotensi berubah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Membandingkan informasi dalam infografis dengan beberapa unggahan media sosial lain sebelum menggunakannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Memeriksa persyaratan melalui dokumen atau kanal resmi terbaru sebelum menggunakan informasi tersebut dalam bahan sosialisasi.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Persyaratan bantuan pemerintah dapat berubah mengikuti kebijakan yang berlaku. Infografis yang menarik dan mudah dipahami belum tentu memuat informasi terbaru atau akurat. Oleh karena itu, informasi perlu diverifikasi menggunakan sumber resmi sebelum disampaikan kepada masyarakat. E benar karena menunjukkan kemampuan menilai keandalan informasi digital dan tanggung jawab dalam menyebarkan informasi.\nA: Tampilan yang informatif dapat membantu masyarakat memahami informasi. Namun, kualitas penyajian tidak menjamin kebenaran dan keakuratan isi.\nB: Memilih akun pemerintah sebagai sumber pembanding sudah tepat, tetapi tindakan ini belum memastikan informasi tersebut sesuai dengan ketentuan resmi yang berlaku.\nC: Menghilangkan informasi yang berpotensi berubah dapat mengurangi sebagian risiko kesalahan. Namun, informasi lainnya juga belum tentu sesuai dengan ketentuan terbaru.\nD: Membandingkan beberapa unggahan dapat memberikan gambaran mengenai konsistensi informasi. Namun, beberapa sumber media sosial belum tentu merujuk pada ketentuan resmi yang sama.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 3\nPilihan C = skor 2\nPilihan D = skor 4\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 25,
+    "ke": 25,
+    "dari": 45,
+    "soal": "Ardi dan timnya sedang menyusun laporan bersama dengan pegawai dari beberapa kantor cabang. Setiap anggota mengerjakan bagian laporan masing-masing, lalu mengirimkan hasilnya melalui email kepada Ardi untuk digabungkan. Proses ini sering menimbulkan beberapa versi dokumen dan memperlambat penyelesaian laporan. Apa yang sebaiknya Ardi lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan penggunaan dokumen kolaboratif berbasis cloud dengan pengaturan akses bagi setiap anggota tim.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Meminta seluruh anggota mengirimkan dokumen dalam format yang sama agar lebih mudah digabungkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menunjuk satu anggota sebagai penyusun utama yang bertugas menggabungkan seluruh dokumen dari anggota lainnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengatur jadwal pengiriman dokumen agar seluruh anggota mengirimkan hasil pekerjaan secara bersamaan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Membuat grup komunikasi khusus untuk membahas perubahan laporan sebelum dokumen dikirimkan melalui email.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Masalah utama dalam situasi ini adalah banyaknya versi dokumen yang beredar karena setiap anggota bekerja menggunakan berkas masing-masing. Ardi dapat memanfaatkan teknologi kolaborasi berbasis cloud agar seluruh anggota mengakses dan memperbarui dokumen yang sama. Pengaturan hak akses juga diperlukan agar dokumen hanya dapat diubah oleh pihak yang berwenang. A benar karena memanfaatkan teknologi untuk meningkatkan koordinasi, efisiensi, dan keterpaduan pekerjaan tim.\nB: Menyeragamkan format dokumen dapat mempermudah penyusunan laporan. Namun, setiap anggota tetap bekerja pada berkas masing-masing sehingga beberapa versi dokumen masih akan muncul.\nC: Menunjuk satu penyusun utama dapat memusatkan proses penggabungan. Namun, penyusun tersebut tetap harus mengumpulkan dan menyelaraskan perubahan dari berbagai berkas yang dikirimkan anggota.\nD: Menyeragamkan waktu pengiriman dapat membuat pengumpulan dokumen lebih teratur. Namun, cara ini tidak mencegah munculnya beberapa versi laporan selama anggota bekerja pada berkas terpisah.\nE: Grup komunikasi dapat mempermudah anggota menyampaikan perubahan. Namun, anggota tetap mengedit dokumen masing-masing sehingga risiko perbedaan versi dan pekerjaan penggabungan masih ada.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 3\nPilihan C = skor 2\nPilihan D = skor 1\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 26,
+    "ke": 26,
+    "dari": 45,
+    "soal": "Dewi menemukan sebuah aplikasi gratis yang dapat mengubah dokumen hasil pemindaian menjadi teks sehingga pekerjaan pengarsipan menjadi lebih cepat. Aplikasi tersebut meminta pengguna mengunggah dokumen ke server penyedia, sedangkan dokumen yang dikelola Dewi berisi informasi internal instansi. Apa yang sebaiknya Dewi lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan aplikasi tersebut untuk dokumen yang tidak terlalu penting agar pekerjaan pengarsipan lebih cepat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengunggah dokumen setelah menghapus nama pejabat dan informasi lain yang dianggap sensitif.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menggunakan aplikasi tersebut terlebih dahulu untuk menguji kecepatan dan ketepatan hasil konversinya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Berkonsultasi dengan pengelola teknologi informasi dan keamanan data instansi sebelum mengunggah dokumen kedinasan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan agar instansi menyediakan aplikasi serupa yang dapat digunakan tanpa koneksi internet.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Aplikasi tersebut memang berpotensi meningkatkan efisiensi pengarsipan. Namun, penggunaan teknologi tidak boleh mengabaikan keamanan informasi, terutama ketika dokumen harus diunggah ke server pihak ketiga. Dewi perlu memastikan bahwa aplikasi tersebut memenuhi standar keamanan dan diperbolehkan untuk digunakan dalam pengelolaan dokumen instansi. D benar karena mempertimbangkan manfaat teknologi sekaligus risiko keamanan informasi.\nA: Membatasi penggunaan aplikasi pada dokumen yang dianggap tidak penting belum menjamin keamanan. Tingkat sensitivitas informasi tetap harus ditentukan berdasarkan klasifikasi dokumen dan ketentuan instansi.\nB: Menghapus beberapa identitas dapat mengurangi sebagian risiko informasi tertentu bocor ke publik. Namun, informasi lain dalam dokumen mungkin tetap bersifat internal atau rahasia.\nC: Menguji aplikasi dapat memberikan gambaran mengenai kinerja dan ketepatan hasil konversi. Namun, mengunggah dokumen kedinasan sebelum memastikan keamanan aplikasi justru berisiko.\nE: Mengusulkan aplikasi yang dapat digunakan secara luring merupakan alternatif yang baik untuk mengurangi risiko pengiriman dokumen ke server eksternal. Namun, usulan tersebut belum memeriksa apakah sudah tersedia aplikasi yang disetujui instansi dan dapat memenuhi kebutuhan pekerjaan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 3\nPilihan C = skor 1\nPilihan D = skor 5\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 27,
+    "ke": 27,
+    "dari": 45,
+    "soal": "Sebuah laboratorium pengujian milik pemerintah menerima sampel dari berbagai unit kerja dan mengirimkan laporan hasil pemeriksaannya kepada unit pengirim. Meskipun laporan telah dibuat secara digital, dokumen tersebut masih harus dicetak dan ditandatangani secara manual. Padahal, sistem sudah menyediakan fitur pengesahan elektronik. Sebagai koordinator laboratorium, tindakan Anda adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta petugas tetap mencetak hasil pemeriksaan karena tanda tangan basah lebih mudah dikenali oleh unit penerima.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mempelajari ketentuan pengesahan elektronik dan menyusun prosedur penggunaannya agar dapat diterapkan oleh seluruh petugas.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengusulkan agar seluruh hasil pemeriksaan dikirimkan dalam bentuk PDF tanpa tanda tangan untuk mempercepat distribusi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Meminta bagian IT mengevaluasi sistem pengesahan elektronik sebelum fitur tersebut digunakan dalam proses pelaporan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menggunakan pengesahan elektronik untuk hasil pemeriksaan yang bersifat rutin dan mempertahankan tanda tangan basah untuk hasil lainnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Sistem laboratorium sebenarnya telah memiliki fitur pengesahan elektronik, tetapi belum dimanfaatkan sehingga masih terjadi proses pencetakan dan penandatanganan manual. Koordinator perlu memahami ketentuan penggunaan fitur tersebut dan memastikan unit penerima dapat menerima hasil yang disahkan secara digital. B paling tepat karena mengoptimalkan teknologi yang telah tersedia sekaligus memperhatikan ketentuan penggunaan fitur.\nA: Mempertahankan tanda tangan basah menjaga kebiasaan kerja yang sudah berjalan. Namun, hal ini menghambat pemanfaatan fitur digital yang telah tersedia.\nC: Mengirimkan PDF tanpa pengesahan dapat mempercepat distribusi, tetapi berpotensi mengurangi keabsahan dokumen hasil pemeriksaan.\nD: Evaluasi oleh bagian IT dapat membantu memastikan sistem berfungsi dengan baik. Namun, soal tidak menunjukkan adanya masalah teknis pada fitur tersebut. Hambatan yang terlihat justru belum dimanfaatkannya fitur yang tersedia.\nE: Menggunakan pengesahan elektronik secara terbatas menunjukkan upaya memanfaatkan teknologi. Namun, pembagian penggunaan berdasarkan sifat rutin atau tidaknya pemeriksaan belum tentu sesuai dengan ketentuan pengesahan yang berlaku.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 5\nPilihan C = skor 2\nPilihan D = skor 4\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 28,
+    "ke": 28,
+    "dari": 45,
+    "soal": "Bagas menggunakan AI generatif untuk membantu menyusun ringkasan hasil rapat yang akan dibagikan kepada beberapa unit. Hasilnya tersusun dengan baik, tetapi AI terkadang mengubah istilah teknis dan menyederhanakan beberapa keputusan rapat sehingga maknanya berbeda. Apa yang sebaiknya Bagas lakukan?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan hasil AI sebagai ringkasan utama dan meminta peserta rapat mengoreksi jika menemukan kekeliruan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Menghentikan penggunaan AI karena hasilnya belum mampu mempertahankan seluruh informasi rapat secara akurat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Meminta AI menyusun ulang ringkasan dengan instruksi agar tidak mengubah istilah teknis dan keputusan rapat.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menggunakan AI untuk menyusun bagian pembuka dan kesimpulan, sedangkan seluruh isi ringkasan ditulis secara manual.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menggunakan AI untuk menyusun ringkasan dan mempertahankan istilah yang digunakan AI selama inti pembahasan masih tersampaikan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "AI generatif dapat membantu mempercepat penyusunan ringkasan rapat. Namun, hasilnya tetap perlu disesuaikan dengan kebutuhan dan ketepatan informasi. Dalam kasus ini, AI mengubah istilah teknis dan menyederhanakan keputusan rapat sehingga berpotensi menimbulkan perbedaan makna. Bagas sebaiknya memperbaiki instruksi yang diberikan agar AI dapat menghasilkan ringkasan yang lebih sesuai dengan informasi rapat. C benar karena menunjukkan upaya mengoptimalkan penggunaan AI dengan memberikan instruksi yang lebih spesifik sesuai kebutuhan.\nA: Menggunakan hasil AI sebagai ringkasan utama dan mengandalkan koreksi peserta rapat kurang tepat karena kesalahan informasi seharusnya diperiksa sebelum dokumen dibagikan, bukan menunggu orang lain menemukannya.\nB: Menghentikan penggunaan AI merupakan respons yang terlalu jauh. Kekurangan hasil AI masih dapat diatasi dengan memperbaiki instruksi dan memeriksa hasilnya.\nD: Membatasi penggunaan AI hanya untuk bagian pembuka dan kesimpulan kurang efektif karena AI sebenarnya masih dapat membantu menyusun bagian utama ringkasan dengan instruksi yang tepat.\nE: Mempertahankan istilah yang digunakan AI selama inti pembahasan masih tersampaikan berisiko mengabaikan ketepatan istilah teknis dan keputusan rapat. Ringkasan harus mempertahankan makna informasi, bukan sekadar menyampaikan inti pembahasan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 4\nPilihan B = skor 3\nPilihan C = skor 5\nPilihan D = skor 2\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 29,
+    "ke": 29,
+    "dari": 45,
+    "soal": "Sebuah dinas lingkungan hidup melakukan pemantauan kualitas udara di beberapa titik kota. Selama ini, petugas harus mendatangi setiap lokasi untuk mengambil dan melaporkan hasil pengukuran. Instansi kemudian berencana menyediakan sensor yang dapat mengirimkan hasil pengukuran secara otomatis. Sebagai koordinator pemantauan, tindakan Anda adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan hasil pengukuran otomatis sebagai dasar laporan agar petugas dapat mengurangi kegiatan pemeriksaan lapangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan penggunaan sensor pada seluruh titik pemantauan agar pengumpulan data dapat dilakukan secara seragam.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mempelajari cara kerja sensor dan mengintegrasikan hasil pengukurannya dengan pemeriksaan lapangan untuk memastikan keakuratan data.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Meminta petugas tetap melakukan pengukuran secara manual sampai sensor terbukti menghasilkan data yang konsisten.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menugaskan petugas memeriksa hasil pengukuran sensor setiap hari sebelum data disampaikan kepada pimpinan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Karena instansi baru berencana menyediakan sensor, koordinator belum seharusnya langsung menganggap bahwa hasil pengukuran otomatis sudah cukup andal untuk menggantikan proses manual. Koordinator perlu mempelajari teknologi tersebut dan mengintegrasikannya dengan pemeriksaan lapangan. C benar karena menunjukkan kesiapan memanfaatkan teknologi baru sekaligus mempertimbangkan keakuratan hasilnya.\nA: Menggunakan hasil sensor dapat mempercepat penyusunan laporan. Namun, mengurangi pemeriksaan lapangan tanpa mengevaluasi keandalan sensor dapat menyebabkan kesalahan pengukuran tidak terdeteksi.\nB: Memperluas penggunaan sensor dapat meningkatkan cakupan pemantauan. Namun, penerapan menyeluruh sebaiknya didasarkan pada evaluasi kinerja teknologi terlebih dahulu.\nD: Pemeriksaan manual dapat menjadi pembanding untuk menguji keandalan sensor. Namun, mempertahankan seluruh proses manual sampai teknologi dianggap sepenuhnya konsisten kurang mengoptimalkan manfaat teknologi yang tersedia.\nE: Pemeriksaan harian dapat membantu mengidentifikasi hasil yang tidak wajar. Namun, tindakan ini belum menunjukkan upaya untuk memahami cara kerja dan mengintegrasikan teknologi tersebut ke dalam proses pemantauan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 3\nPilihan C = skor 5\nPilihan D = skor 1\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 30,
+    "ke": 30,
+    "dari": 45,
+    "soal": "Dinas tempat Kiki bekerja menggunakan sistem analisis berbasis data untuk menentukan prioritas perbaikan fasilitas umum. Namun, beberapa lokasi dengan jumlah laporan rendah justru memiliki kondisi kerusakan yang cukup parah karena akses masyarakat ke kanal pengaduan masih terbatas. Tindakan Kiki adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengusulkan agar hasil analisis sistem tetap menjadi dasar utama penentuan prioritas karena menggunakan data pengaduan yang terkumpul.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan penambahan kanal pengaduan digital agar masyarakat di wilayah tersebut lebih mudah menyampaikan laporan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menyarankan agar penentuan prioritas dilakukan melalui pertimbangan pimpinan dengan menggunakan hasil analisis sistem sebagai salah satu referensi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan agar sistem analisis diperbarui dengan memasukkan data tambahan dari petugas lapangan sebelum digunakan kembali.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan pemeriksaan lapangan pada lokasi yang diduga kurang terwakili dalam data sebelum prioritas perbaikan ditetapkan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Sistem analisis berbasis data membantu menentukan prioritas berdasarkan informasi yang terkumpul. Namun, dalam situasi ini, jumlah laporan yang rendah tidak selalu menunjukkan bahwa kerusakan fasilitas di suatu lokasi tidak parah. Keterbatasan akses masyarakat terhadap kanal pengaduan menyebabkan data yang digunakan sistem belum sepenuhnya menggambarkan kondisi di lapangan. Oleh karena itu, Kiki perlu menyadari keterbatasan data dan mencari informasi tambahan agar penentuan prioritas lebih akurat. Jadi, E benar. Pemeriksaan lapangan memungkinkan Kiki memperoleh gambaran langsung mengenai kondisi lokasi yang kurang terwakili dalam data.\nA: Mempertahankan hasil analisis sebagai dasar utama berarti tetap mengandalkan data yang diketahui belum sepenuhnya mewakili kondisi lapangan.\nB: Penambahan kanal pengaduan digital dapat memperluas akses masyarakat untuk menyampaikan laporan. Namun, langkah ini lebih berorientasi pada pengumpulan data untuk ke depannya dan belum mengatasi kekurangan informasi yang sudah terjadi.\nC: Melibatkan pertimbangan pimpinan dapat membantu menghindari ketergantungan penuh pada hasil sistem. Namun, tanpa informasi tambahan mengenai kondisi lokasi, keputusan tersebut belum tentu didasarkan pada gambaran yang akurat.\nD: Penambahan data dari petugas lapangan dapat memperbaiki kualitas analisis sistem sehingga penentuan prioritas menjadi lebih representatif. Namun, opsi ini belum secara spesifik memastikan bahwa lokasi yang diduga mengalami kerusakan parah diperiksa terlebih dahulu.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 3\nPilihan D = skor 4\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 31,
+    "ke": 31,
+    "dari": 45,
+    "soal": "Instansi Anda mulai menggunakan sistem otomatis untuk memproses permohonan layanan. Waktu penyelesaian menjadi lebih singkat, tetapi beberapa permohonan yang tidak sesuai format standar sering ditolak meskipun persyaratannya terpenuhi. Pimpinan meminta unit Anda meningkatkan penggunaan sistem tersebut. Tindakan Anda adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mempertahankan penggunaan sistem sesuai prosedur sambil mencatat permohonan yang ditolak untuk dilaporkan dalam evaluasi berkala.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan agar seluruh permohonan yang ditolak sistem diperiksa kembali oleh petugas sebelum pemohon diminta mengajukan ulang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengarahkan petugas untuk membantu pemohon menyesuaikan format permohonan agar dapat diproses oleh sistem yang tersedia.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengidentifikasi pola permohonan yang keliru ditolak dan mengusulkan penyesuaian sistem agar proses otomatis semakin baik.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menyarankan agar penggunaan sistem otomatis dibatasi sampai seluruh jenis permohonan dapat diproses tanpa kendala.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Sistem otomatis telah membantu mempercepat penyelesaian permohonan, tetapi masih memiliki keterbatasan dalam mengenali permohonan yang tidak mengikuti format standar. Akibatnya, permohonan yang sebenarnya memenuhi persyaratan justru ditolak. Situasi ini menunjukkan bahwa penggunaan teknologi perlu disertai evaluasi agar sistem dapat menjalankan fungsinya dengan lebih baik. Anda perlu mengambil inisiatif untuk mengidentifikasi kendala dan mendorong perbaikan sistem, bukan sekadar menyesuaikan pekerjaan dengan keterbatasan yang ada. Jadi, D paling tepat. Mengidentifikasi pola kesalahan penolakan membantu menemukan keterbatasan sistem secara lebih terarah.\nA: Mencatat permohonan yang ditolak dapat menjadi bahan evaluasi. Namun, hanya melaporkannya secara berkala belum cukup untuk mengidentifikasi penyebab kesalahan sistem dan mendorong perbaikannya.\nB: Pemeriksaan ulang oleh petugas dapat mencegah pemohon yang memenuhi persyaratan harus mengajukan ulang. Namun, cara ini menambah pekerjaan manual dan belum memperbaiki keterbatasan sistem otomatis.\nC: Membantu pemohon menyesuaikan format dapat membuat permohonan lebih mudah diproses. Namun, cara ini justru membebankan penyesuaian kepada pemohon, padahal sistem yang perlu diperbaiki agar dapat mengenali permohonan yang memenuhi persyaratan.\nE: Membatasi penggunaan sistem dapat menghindari sebagian kesalahan penolakan. Namun, keputusan tersebut mengurangi manfaat otomatisasi dan tidak mendorong pengembangan sistem agar mampu menangani variasi permohonan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 4\nPilihan C = skor 3\nPilihan D = skor 5\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 32,
+    "ke": 32,
+    "dari": 45,
+    "soal": "Dalam rapat teknis, Tania menyampaikan rekomendasi berdasarkan hasil pemeriksaan lapangan. Seorang pegawai senior tidak sependapat dan menyatakan bahwa pengalamannya selama bertahun-tahun menunjukkan kondisi yang berbeda. Tania akan ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mempertahankan rekomendasi karena telah disusun berdasarkan hasil pemeriksaan yang menjadi tanggung jawabnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mempertimbangkan pengalaman tersebut dan membandingkannya dengan data pemeriksaan sebelum menetapkan rekomendasi.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengikuti pendapat pegawai senior karena pengalamannya lebih luas dalam bidang tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan agar keputusan ditunda sampai seluruh anggota rapat memiliki pandangan yang sama.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Meminta pegawai senior menunjukkan bukti yang mendukung pendapatnya sebelum mengubah rekomendasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Dalam menyusun rekomendasi teknis, pengalaman kerja merupakan salah satu sumber pertimbangan, tetapi keputusan tetap harus didasarkan pada fakta dan data yang dapat dipertanggungjawabkan. Tania perlu terbuka terhadap masukan pegawai senior tanpa mengabaikan hasil pemeriksaan yang telah dilakukannya. Dengan membandingkan pengalaman tersebut dengan data pemeriksaan, ia dapat memastikan bahwa rekomendasi yang dihasilkan benar-benar objektif dan akurat. Jadi, B paling tepat.\nA: Sikap ini kurang terbuka terhadap masukan yang mungkin dapat memperkaya atau mengoreksi hasil analisis.\nC: Mengikuti pendapat pegawai senior hanya karena pengalamannya lebih luas menunjukkan ketergantungan pada otoritas, bukan penilaian berdasarkan bukti dan kompetensi profesional.\nD: Menunggu sampai semua anggota memiliki pandangan yang sama tidak menjamin rekomendasi menjadi lebih akurat. Kesamaan pendapat bukan syarat utama dalam pengambilan keputusan profesional.\nE: Meminta bukti pendukung merupakan langkah yang baik untuk menjaga objektivitas. Namun, tindakan ini belum secara langsung menunjukkan kesediaan Tania mengevaluasi kembali rekomendasinya berdasarkan keseluruhan informasi yang tersedia.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 5\nPilihan C = skor 2\nPilihan D = skor 1\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 33,
+    "ke": 33,
+    "dari": 45,
+    "soal": "Dinas tempat Anda bekerja mulai menggunakan perangkat pemetaan digital untuk mendukung pendataan wilayah. Anda ditunjuk mengoperasikan perangkat tersebut, tetapi belum memahami beberapa fitur penting yang akan digunakan. Sementara itu, kegiatan pendataan akan segera dimulai. Sikap Anda adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mempelajari panduan penggunaan perangkat dan mencoba fitur yang diperlukan sebelum kegiatan dimulai.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Meminta pegawai yang lebih berpengalaman mengambil alih seluruh pengoperasian perangkat.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menggunakan fitur yang sudah dikuasai dan menghindari fitur lain sampai ada pelatihan resmi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengikuti kegiatan sambil mempelajari perangkat secara bertahap berdasarkan kebutuhan di lapangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan agar jadwal kegiatan diubah sampai seluruh pegawai menguasai perangkat tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Profesionalisme menuntut seseorang memiliki kompetensi yang sesuai dengan tugasnya. Ketika menghadapi teknologi yang belum sepenuhnya dikuasai, Anda perlu berinisiatif mempelajari perangkat tersebut agar dapat menjalankan tanggung jawabnya dengan baik. Jadi, A paling tepat. Mempelajari panduan dan mencoba fitur yang diperlukan merupakan bentuk pengembangan kompetensi sekaligus persiapan agar pekerjaan dapat dilaksanakan sesuai tuntutan.\nA: Meminta pegawai lain mengambil alih seluruh pekerjaan menunjukkan kurangnya upaya untuk mengembangkan kemampuan sendiri. Bantuan boleh diminta, tetapi bukan berarti seluruh tanggung jawab dialihkan.\nC: Menggunakan fitur yang sudah dikuasai dapat mengurangi risiko kesalahan. Namun, menghindari fitur lain tanpa berusaha mempelajarinya menunjukkan kurangnya inisiatif dalam meningkatkan kompetensi.\nD: Belajar sambil bekerja menunjukkan kemauan untuk mengembangkan kemampuan. Namun, jika fitur tersebut penting untuk kelancaran dan ketepatan pendataan, mempelajarinya terlebih dahulu akan lebih baik.\nE: Mengusulkan penundaan kegiatan sampai seluruh pegawai menguasai perangkat kurang menunjukkan inisiatif.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 3\nPilihan D = skor 4\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 34,
+    "ke": 34,
+    "dari": 45,
+    "soal": "Dalam pemeriksaan aset kantor, Indah menemukan beberapa barang tercatat masih dalam kondisi baik, padahal secara fisik sudah tidak dapat digunakan. Rekan yang bertugas bersamanya menyarankan agar kondisi tersebut tidak dicatat dahulu karena proses penghapusan aset cukup rumit. Apa respons Indah?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membahas temuan tersebut dengan rekan agar dapat menentukan waktu yang tepat untuk memperbarui catatan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Melaporkan seluruh temuan kepada atasan tanpa melakukan perubahan pada data yang sedang diperiksa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Memisahkan barang yang rusak dari daftar pemeriksaan utama agar tidak menghambat penyelesaian inventarisasi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mempertahankan data lama sambil menunggu pemeriksaan aset berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mencatat kondisi sebenarnya dan mengusulkan tindak lanjut sesuai prosedur pengelolaan aset.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Pemeriksaan aset harus menggambarkan kondisi barang yang sebenarnya. Membiarkan informasi yang tidak sesuai dengan kondisi fisik dapat menghasilkan catatan inventaris yang tidak akurat dan mengganggu pertanggungjawaban pengelolaan aset. Indah harus mencatat temuan secara jujur dan menindaklanjutinya sesuai prosedur. Kerumitan proses penghapusan aset tidak dapat dijadikan alasan untuk menyembunyikan kondisi sebenarnya. E paling tepat.\nA: Membahas temuan dengan rekan dapat menjadi langkah awal untuk menentukan tindak lanjut. Namun, penentuan waktu yang tepat untuk memperbarui catatan tidak boleh menjadi alasan menunda pencatatan kondisi sebenarnya.\nB: Melaporkan temuan kepada atasan menunjukkan tanggung jawab dan transparansi. Namun, Indah sebenarnya dapat melakukan pencatatan temuan sesuai kewenangannya tanpa harus menunggu tindakan atasan.\nC: Memisahkan barang rusak dari pemeriksaan utama dapat membuat proses lebih mudah, tetapi berisiko mengabaikan informasi penting dalam hasil inventarisasi.\nD: Mempertahankan data lama meskipun mengetahui kondisi sebenarnya tidak sesuai menunjukkan kurangnya integritas dan tanggung jawab atas keakuratan data.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 4\nPilihan C = skor 2\nPilihan D = skor 1\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 35,
+    "ke": 35,
+    "dari": 45,
+    "soal": "Lola menjadi anggota tim penilai karya inovasi pegawai. Salah satu peserta merupakan pegawai yang pernah membantunya menyelesaikan pekerjaan penting. Ketika menilai karyanya, ia menemukan beberapa bagian yang belum memenuhi kriteria penilaian. Lola sebaiknya …",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memberikan nilai berdasarkan keseluruhan kesan positif terhadap kontribusi peserta tersebut selama ini.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menilai sesuai kriteria yang berlaku dan menyampaikan kekurangan karya berdasarkan bukti yang ditemukan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Meminta anggota tim lain memberikan penilaian awal agar ia memiliki pembanding sebelum menentukan nilai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Memberikan nilai sedikit lebih rendah dari hasil penilaian sebenarnya untuk menghindari anggapan pilih kasih.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mengundurkan diri dari seluruh proses penilaian karena memiliki hubungan profesional dengan peserta.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Dalam melakukan penilaian, Lola harus menggunakan kriteria yang telah ditetapkan, bukan mempertimbangkan hubungan pribadi atau bantuan yang pernah diterimanya dari peserta. Kontribusi peserta dalam pekerjaan sebelumnya tidak seharusnya memengaruhi penilaian terhadap karya inovasinya. B paling tepat. Dengan memberikan penilaian berdasarkan kriteria dan bukti yang ditemukan, Lola menunjukkan sikap objektif serta menjaga integritas dalam menjalankan tanggung jawab profesional.\nA: Memberikan nilai berdasarkan kesan positif terhadap kontribusi peserta sebelumnya menunjukkan penilaian yang subjektif. Lola mencampurkan hubungan profesional sebelumnya dengan tanggung jawabnya sebagai penilai.\nC: Meminta anggota tim lain memberikan penilaian awal dapat membantu memperoleh sudut pandang yang lebih objektif. Namun, Lola tetap harus bertanggung jawab melakukan penilaian berdasarkan kriteria, bukan sekadar mengandalkan penilaian orang lain.\nD: Memberikan nilai lebih rendah dari hasil penilaian sebenarnya justru merupakan bentuk ketidakobjektifan. Lola membiarkan kekhawatiran terhadap anggapan orang lain memengaruhi hasil penilaian.\nE: Mengundurkan diri dapat menjadi langkah untuk menghindari konflik kepentingan. Namun, hubungan profesional berupa bantuan pekerjaan sebelumnya tidak otomatis mengharuskan Lola mengundurkan diri dari seluruh proses penilaian. Ia masih dapat menjalankan tugas secara objektif berdasarkan kriteria yang berlaku.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 5\nPilihan C = skor 4\nPilihan D = skor 2\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 36,
+    "ke": 36,
+    "dari": 45,
+    "soal": "Citra ditugaskan menjadi petugas pencatat hasil pengujian laboratorium. Pada akhir giliran kerja, masih terdapat beberapa hasil pengujian yang belum dimasukkan ke sistem. Petugas pengganti sudah datang dan siap melanjutkan pekerjaan. Citra akan ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyelesaikan seluruh input terlebih dahulu meskipun harus melewati waktu pergantian giliran.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "B",
+        "teks": "Menyerahkan pekerjaan yang belum selesai kepada petugas berikutnya tanpa penjelasan karena semua data sudah tersedia.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menyampaikan progres, menjelaskan bagian yang belum selesai, dan memastikan serah terima dilakukan dengan pencatatan yang jelas.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Meminta petugas pengganti memasukkan seluruh hasil yang tersisa agar Anda dapat segera mengakhiri giliran kerja.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Memasukkan hasil yang paling penting terlebih dahulu dan meninggalkan sisanya untuk diperiksa kembali pada hari berikutnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Tanggung jawab profesional tidak hanya ditunjukkan dengan menyelesaikan pekerjaan sendiri, tetapi juga memastikan pekerjaan yang belum selesai dapat dilanjutkan dengan baik. Dalam situasi ini, Citra perlu memperhatikan kesinambungan pencatatan hasil pengujian agar tidak ada data yang terlewat atau tidak jelas statusnya. Serah terima yang disertai informasi mengenai progres dan pekerjaan yang belum selesai merupakan bentuk akuntabilitas dalam menjalankan tugas. C paling tepat.\nA: Menyelesaikan seluruh input menunjukkan tanggung jawab terhadap pekerjaan. Namun, memaksakan penyelesaian hingga melewati waktu pergantian giliran tidak selalu menjadi pilihan terbaik karena dapat mengabaikan mekanisme serah terima yang sudah tersedia.\nB: Menyerahkan pekerjaan tanpa penjelasan menunjukkan kurangnya tanggung jawab.\nD: Meminta petugas pengganti memasukkan seluruh hasil yang tersisa tanpa mempertimbangkan proses serah terima menunjukkan kecenderungan mengalihkan tanggung jawab.\nE: Memprioritaskan hasil yang paling penting dapat membantu menyelesaikan sebagian pekerjaan. Namun, meninggalkan data lainnya tanpa mekanisme serah terima yang jelas berisiko menghambat kelanjutan pekerjaan.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 4\nPilihan B = skor 1\nPilihan C = skor 5\nPilihan D = skor 2\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 37,
+    "ke": 37,
+    "dari": 45,
+    "soal": "Anda bertugas memeriksa kelayakan teknis suatu bangunan sebelum digunakan sebagai fasilitas umum. Hasil pemeriksaan menunjukkan bahwa salah satu persyaratan keselamatan belum terpenuhi. Pengelola bangunan meminta Anda tetap menyatakan bangunan layak karena acara peresmian sudah dijadwalkan. Anda akan ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyampaikan hasil pemeriksaan apa adanya dan menjelaskan persyaratan yang masih harus dipenuhi sebelum bangunan dinyatakan layak.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Memberikan rekomendasi kelayakan dengan catatan bahwa kekurangan tersebut perlu diperbaiki setelah acara peresmian.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Meminta atasan mengambil keputusan karena penundaan peresmian dapat menimbulkan persoalan bagi instansi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan pengelola mencari pendapat teknis dari pemeriksa lain sebelum hasil pemeriksaan ditetapkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menunda penerbitan hasil pemeriksaan sampai pengelola menyelesaikan persyaratan yang belum terpenuhi.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Pemeriksaan kelayakan teknis harus didasarkan pada persyaratan keselamatan yang berlaku, bukan pada kepentingan penyelenggaraan acara atau tekanan dari pihak tertentu. Jika salah satu persyaratan keselamatan belum terpenuhi, petugas tidak boleh menyatakan bangunan layak hanya untuk mengakomodasi jadwal peresmian. Jadi, A paling tepat. Menyampaikan hasil pemeriksaan secara jujur dan menjelaskan persyaratan yang harus dipenuhi menunjukkan integritas serta kepatuhan terhadap standar profesi.\nB: Memberikan rekomendasi layak meskipun persyaratan keselamatan belum terpenuhi merupakan pelanggaran terhadap tanggung jawab profesional.\nC: Meminta keputusan atasan menunjukkan bahwa petugas menyadari adanya persoalan. Namun, hasil pemeriksaan teknis harus tetap didasarkan pada fakta dan ketentuan, bukan diserahkan begitu saja kepada atasan untuk menentukan kelayakan.\nD: Mencari pendapat teknis dari pemeriksa lain dapat memberikan perspektif tambahan. Namun, tindakan ini belum menyelesaikan tanggung jawab petugas dalam menyampaikan hasil pemeriksaan yang sudah diperolehnya.\nE: Menunda penerbitan hasil sampai persyaratan dipenuhi menunjukkan kehati-hatian dan kepatuhan. Namun, opsi ini belum secara jelas menyampaikan hasil pemeriksaan dan alasan penundaan kepada pihak pengelola.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 1\nPilihan C = skor 2\nPilihan D = skor 3\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 38,
+    "ke": 38,
+    "dari": 45,
+    "soal": "Pretty telah menyelesaikan rancangan peta wilayah berdasarkan data dari beberapa sumber. Setelah rancangan diserahkan, seorang rekan menunjukkan adanya batas wilayah yang tidak sesuai dengan dokumen resmi. Kesalahan tersebut berasal dari data yang Pretty gunakan. Tindakan Pretty ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta rekan yang menemukan kesalahan membantu memperbaiki peta sebelum diserahkan kembali.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Mengonfirmasi temuan tersebut kepada atasan sebelum melakukan perubahan terhadap rancangan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menambahkan catatan pada peta bahwa batas wilayah masih memerlukan verifikasi lebih lanjut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengganti bagian yang keliru tanpa menjelaskan perubahan karena kesalahan tersebut sudah diperbaiki.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Memeriksa kembali sumber data, memperbaiki batas wilayah, dan menyampaikan revisi beserta perubahan yang dilakukan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Sebagai penyusun peta, Pretty bertanggung jawab memastikan informasi yang disajikan sesuai dengan sumber resmi. Ketika menemukan kesalahan akibat penggunaan data yang kurang tepat, ia perlu memeriksa kembali sumber data dan melakukan perbaikan. Selain itu, menyampaikan revisi beserta perubahan yang dilakukan merupakan bentuk pertanggungjawaban atas hasil pekerjaan. Profesionalisme tidak hanya ditunjukkan dengan mengakui kesalahan, tetapi juga dengan memastikan kesalahan tersebut diperbaiki secara tepat dan transparan. E paling tepat.\nA: Meminta bantuan rekan dapat mempercepat proses perbaikan. Namun, karena kesalahan berasal dari data yang digunakan Pretty, ia tetap harus bertanggung jawab memastikan hasil revisi akurat.\nB: Mengonfirmasi temuan kepada atasan dapat membantu memastikan bahwa perubahan dilakukan berdasarkan informasi yang benar. Namun, Pretty dapat terlebih dahulu memeriksa kembali sumber data dan menindaklanjuti kesalahan sesuai kewenangannya.\nC: Menambahkan catatan bahwa batas wilayah masih memerlukan verifikasi tidak menyelesaikan kesalahan yang sudah diketahui. Tindakan ini hanya menunjukkan adanya masalah tanpa memastikan perbaikannya.\nD: Mengganti bagian yang keliru tanpa menjelaskan perubahan menunjukkan kurangnya transparansi. Meskipun hasil peta telah diperbaiki, tidak adanya penjelasan membuat proses pertanggungjawaban atas revisi menjadi kurang jelas.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 4\nPilihan C = skor 2\nPilihan D = skor 1\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 39,
+    "ke": 39,
+    "dari": 45,
+    "soal": "Sekelompok pemuda di tempat tinggal Rendy mengajaknya bergabung dalam aksi untuk menentang kebijakan pemerintah. Mereka menyatakan bahwa demonstrasi biasa tidak akan membawa perubahan sehingga tindakan yang lebih keras diperlukan. Rendy sebaiknya ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menolak ajakan tersebut dan mengingatkan bahwa penyampaian aspirasi seharusnya dilakukan melalui cara yang damai dan sesuai hukum.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Tidak ikut serta karena merasa persoalan kebijakan pemerintah bukan tanggung jawabnya sebagai warga biasa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak mereka menyusun tuntutan secara tertulis dan menyampaikannya melalui pihak yang berwenang.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan agar mereka mempertimbangkan kembali rencana tersebut dengan mendiskusikan dampaknya terhadap masyarakat sekitar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengikuti pertemuan kelompok tersebut terlebih dahulu untuk memahami alasan mereka memilih cara yang lebih keras sebelum menentukan sikap.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Dalam kehidupan berdemokrasi, setiap warga negara memiliki hak untuk menyampaikan pendapat dan mengkritik kebijakan pemerintah. Namun, kebebasan tersebut harus dijalankan dengan tetap menghormati hukum dan tidak menggunakan kekerasan. Ketika sekelompok pemuda menganggap bahwa demonstrasi biasa tidak lagi efektif dan mengusulkan tindakan yang lebih keras, terdapat indikasi bahwa mereka mulai membenarkan cara-cara yang berpotensi mengarah pada kekerasan. Rendy perlu menunjukkan sikap tegas dengan menolak ajakan tersebut sekaligus mengingatkan pentingnya menyampaikan aspirasi secara damai dan sesuai hukum. A benar.\nB: Menghindari keterlibatan, tetapi menunjukkan kurangnya kepedulian terhadap potensi tindakan kekerasan di lingkungan.\nC: Menawarkan alternatif penyampaian aspirasi yang damai dan konstruktif, tetapi belum secara tegas menolak ajakan kekerasan.\nD: Menunjukkan upaya persuasif, tetapi belum memberikan alternatif penyelesaian yang jelas.\nE: Berusaha memahami situasi, tetapi berisiko memberi ruang bagi ajakan kekerasan tanpa menunjukkan penolakan yang tegas.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 3\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 40,
+    "ke": 40,
+    "dari": 45,
+    "soal": "Tirta menjadi anggota tim seleksi tenaga administrasi di sebuah lembaga. Setelah proses wawancara, salah satu kandidat memperoleh nilai tertinggi. Namun, atasan meminta Tirta mempertimbangkan kembali hasil tersebut karena kandidat memiliki latar belakang keyakinan yang berbeda dari sebagian besar pegawai. Menurutnya, kesamaan latar belakang akan mempermudah penyesuaian di lingkungan kerja. Tirta sebaiknya ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjelaskan bahwa kandidat tersebut memenuhi kualifikasi, tetapi mengikuti keputusan akhir atasan karena menjadi kewenangannya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "B",
+        "teks": "Mengusulkan agar penilaian kandidat ditinjau bersama dengan mempertimbangkan kesesuaian kompetensi dan kebutuhan lembaga.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyampaikan keberatan karena latar belakang keyakinan tidak seharusnya menjadi dasar untuk mengesampingkan hasil seleksi yang objektif.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan agar kandidat tersebut dipertimbangkan untuk posisi lain yang memiliki interaksi lebih terbatas dengan pegawai.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Meminta atasan memberikan pertimbangan tertulis mengenai perubahan hasil seleksi agar keputusan dapat dipertanggungjawabkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      }
+    ],
+    "pembahasan": "Persoalan utama dalam situasi ini adalah adanya upaya membedakan kesempatan kerja berdasarkan identitas keyakinan, padahal kandidat telah memenuhi kriteria seleksi. Sikap antiradikalisme tidak hanya ditunjukkan dengan menghindari konflik, tetapi juga dengan menolak perlakuan diskriminatif yang dapat membatasi hak seseorang. Oleh karena itu, C paling tepat karena menunjukkan ketegasan dalam menolak diskriminasi dan mempertahankan prinsip kesetaraan dalam proses seleksi.\nA: Mengakui kompetensi kandidat, tetapi tetap membiarkan keputusan diskriminatif dilakukan oleh atasan.\nB: Mengarahkan keputusan kembali pada kriteria objektif, tetapi belum secara tegas menyampaikan keberatan terhadap penggunaan identitas keyakinan sebagai pertimbangan.\nD: Memindahkan kandidat ke posisi lain justru mempertahankan perlakuan berbeda berdasarkan identitasnya.\nE: Mendorong akuntabilitas keputusan, tetapi belum secara langsung menyikapi dasar pertimbangan yang diskriminatif.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 2\nPilihan B = skor 4\nPilihan C = skor 5\nPilihan D = skor 1\nPilihan E = skor 3\nJadi, pilihan yang memiliki skor paling tinggi adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 41,
+    "ke": 41,
+    "dari": 45,
+    "soal": "Sebuah komunitas mengadakan penggalangan dana untuk membantu korban bencana. Seorang donatur bersedia memberikan sumbangan dalam jumlah besar, tetapi mensyaratkan agar bantuan hanya diberikan kepada korban yang berasal dari kelompok tertentu. Sementara itu, kebutuhan bantuan di lokasi cukup mendesak. Anda sebagai koordinator kegiatan ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menerima sumbangan tersebut dengan meminta donatur mempertimbangkan kembali persyaratan yang diajukan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Menjelaskan prinsip penyaluran bantuan kepada donatur dan mengupayakan kesepakatan tanpa membatasi penerima berdasarkan identitas.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menolak sumbangan tersebut karena persyaratannya bertentangan dengan prinsip kemanusiaan dalam penyaluran bantuan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Meminta pendapat anggota komunitas sebelum memutuskan apakah persyaratan donatur dapat diterima.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menerima sumbangan dengan membatasi penggunaannya untuk kebutuhan korban dari kelompok yang disyaratkan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Dalam penyaluran bantuan kemanusiaan, setiap korban berhak memperoleh bantuan berdasarkan kebutuhan, bukan identitas kelompoknya. Sebagai koordinator, Anda perlu menjaga prinsip keadilan tanpa mengabaikan kebutuhan bantuan yang mendesak. Oleh karena itu, langkah yang tepat adalah B. Tindakan ini menjaga keadilan bagi seluruh korban sekaligus berusaha mempertahankan kontribusi donatur.\nA: Meminta donatur mempertimbangkan kembali persyaratannya merupakan langkah awal yang baik. Namun, belum menunjukkan sikap yang tegas mengenai prinsip penyaluran bantuan apabila donatur tetap mempertahankan persyaratan tersebut.\nC: Menolak persyaratan yang diskriminatif menunjukkan komitmen terhadap prinsip kemanusiaan. Namun, langsung menolak sumbangan dapat menghilangkan peluang untuk memperoleh bantuan yang sebenarnya masih dapat diupayakan tanpa syarat tersebut.\nD: Melibatkan anggota komunitas dalam pengambilan keputusan merupakan bentuk partisipasi. Namun, prinsip keadilan dalam penyaluran bantuan tidak seharusnya bergantung pada persetujuan mayoritas anggota.\nE: Membatasi bantuan berdasarkan identitas kelompok tetap merupakan tindakan diskriminatif, meskipun bantuan tersebut digunakan untuk membantu korban bencana.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 5\nPilihan C = skor 4\nPilihan D = skor 2\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 42,
+    "ke": 42,
+    "dari": 45,
+    "soal": "Anda diminta membantu menyusun materi pameran sejarah daerah. Saat memeriksa salah satu naskah, Anda menemukan narasi yang menggambarkan kelompok masyarakat tertentu sebagai penyebab utama kemunduran daerah pada masa lalu. Beberapa sumber sejarah justru menunjukkan bahwa peristiwa tersebut melibatkan berbagai faktor. Anda ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mempertahankan narasi tersebut karena sudah menjadi bagian dari naskah awal yang disusun tim.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "B",
+        "teks": "Menghapus bagian tersebut agar pameran tidak memunculkan perdebatan mengenai kelompok masyarakat tertentu.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengganti narasi dengan penjelasan yang lebih netral tanpa perlu menelusuri kembali sumber sejarahnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Memeriksa kembali sumber sejarah dan memperbaiki narasi agar menggambarkan peristiwa secara berimbang tanpa menyudutkan kelompok tertentu.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Meminta pendapat tokoh masyarakat dari kelompok yang disebutkan sebelum memutuskan apakah narasi tersebut perlu diubah.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Penyusunan materi pameran sejarah perlu memperhatikan ketepatan informasi dan keberimbangan dalam menggambarkan peristiwa masa lalu. Narasi yang menyalahkan satu kelompok masyarakat, padahal sumber sejarah menunjukkan adanya berbagai faktor, berisiko membentuk pemahaman yang keliru sekaligus memperkuat prasangka terhadap kelompok tersebut. Karena itu, diperlukan penelusuran sumber dan penyajian sejarah secara objektif. D paling tepat.\nA: Mempertahankan narasi hanya karena sudah tercantum dalam naskah awal menunjukkan kurangnya sikap kritis terhadap isi materi.\nB: Menghapus bagian tersebut dapat menghindari munculnya perdebatan, tetapi tidak menyelesaikan persoalan ketidakakuratan narasi. Informasi sejarah seharusnya diperbaiki berdasarkan bukti, bukan dihilangkan hanya karena berpotensi menimbulkan perbedaan pendapat.\nC: Menggunakan bahasa yang lebih netral merupakan langkah positif untuk menghindari penyudutan kelompok tertentu. Namun, tanpa memeriksa kembali sumber sejarah, perbaikan tersebut belum menjamin bahwa narasi yang disajikan benar dan berimbang.\nE: keputusan untuk mengubah narasi tetap perlu didasarkan pada penelusuran sumber sejarah, bukan semata-mata pada pendapat tokoh masyarakat.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 1\nPilihan B = skor 2\nPilihan C = skor 3\nPilihan D = skor 5\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 43,
+    "ke": 43,
+    "dari": 45,
+    "soal": "Sebuah unggahan di media sosial yang memperlihatkan tindakan seorang anggota komunitas tertentu menjadi viral. Dalam waktu singkat, banyak pengguna mulai menyalahkan seluruh anggota komunitas tersebut dan mengajak orang lain menghindari produk maupun kegiatan yang berkaitan dengan mereka. Beberapa teman Parto ikut menyebarkan unggahan itu karena menganggapnya sebagai bentuk kepedulian. Parto sebaiknya ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Tidak ikut menyebarkan unggahan tersebut karena informasi yang beredar belum tentu menggambarkan kondisi sebenarnya.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Memeriksa konteks kejadian dan mengingatkan teman-teman agar tidak menggeneralisasi tindakan individu kepada seluruh anggota komunitas.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membagikan informasi dari sumber lain yang menjelaskan bahwa tidak semua anggota komunitas tersebut memiliki perilaku serupa.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak teman-teman menunggu klarifikasi dari pihak terkait sebelum memberikan penilaian terhadap kejadian tersebut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Melaporkan unggahan yang berisi ajakan menyerang atau mengancam anggota komunitas kepada pengelola platform.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      }
+    ],
+    "pembahasan": "Situasi ini menguji kemampuan menghadapi polarisasi dan prasangka yang berkembang melalui media sosial. Tindakan seseorang tidak dapat dijadikan dasar untuk menghakimi seluruh kelompok yang memiliki identitas serupa. Peserta perlu menunjukkan sikap kritis terhadap informasi sekaligus mencegah generalisasi yang dapat memicu intoleransi. Jadi, B paling tepat.\nA: Menghindari penyebaran informasi yang belum jelas, tetapi belum membantu meluruskan prasangka yang sudah berkembang.\nC: Memberikan informasi penyeimbang, tetapi belum memastikan konteks kejadian yang menjadi sumber perdebatan.\nD: Menunjukkan kehati-hatian, tetapi belum menyikapi ajakan untuk mengucilkan seluruh anggota komunitas.\nE: Pelaporan merupakan tindakan yang tepat jika terdapat konten yang mengancam, tetapi dalam situasi ini tindakan tersebut saja tidak menjawab persoalan generalisasi yang sedang terjadi.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 5\nPilihan C = skor 4\nPilihan D = skor 2\nPilihan E = skor 1\nJadi, pilihan yang memiliki skor paling tinggi adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 44,
+    "ke": 44,
+    "dari": 45,
+    "soal": "Sebuah usaha kuliner di lingkungan Pak Adnan menjadi sasaran ajakan boikot karena pemiliknya dituduh mendukung kelompok yang sedang kontroversial. Ajakan tersebut kemudian berkembang menjadi penyebaran alamat rumah pemilik dan seruan untuk mendatangi tokonya. Warga menganggap tindakan tersebut sebagai bentuk solidaritas antar sesama warga. Sebagai salah satu pengurus grup warga, Pak Adnan ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengingatkan warga bahwa boikot merupakan hak konsumen, tetapi intimidasi terhadap pemilik usaha tidak dapat dibenarkan.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Meminta anggota menghentikan pembahasan tentang usaha tersebut sampai pemilik memberikan klarifikasi atas tuduhan yang beredar.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menghubungi pemilik usaha untuk meminta penjelasan dan menyampaikan hasilnya kepada anggota grup agar mereka dapat menentukan sikap.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menghapus informasi alamat yang dibagikan dan mengingatkan anggota agar tidak melakukan tindakan yang dapat mengganggu ketertiban lingkungan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Melaporkan unggahan yang menyebarkan alamat pribadi kepada platform dan meminta anggota tidak ikut menyebarkannya kembali.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      }
+    ],
+    "pembahasan": "Situasi ini menguji kemampuan membedakan ekspresi pendapat atau pilihan konsumen dengan tindakan intimidatif. Masyarakat boleh menyampaikan kritik dan menentukan pilihan konsumsi, tetapi hal tersebut tidak membenarkan penyebaran informasi pribadi atau tindakan yang mengancam keselamatan seseorang. Jadi, A paling tepat. Membedakan hak konsumen dari tindakan intimidasi menunjukkan pemahaman yang utuh tentang kebebasan berekspresi dan batasannya. Respons ini juga secara langsung mengingatkan warga agar tidak melakukan tindakan yang membahayakan orang lain.\nB: Menghentikan pembahasan dapat mengurangi ketegangan, tetapi menggantungkan penyelesaian pada klarifikasi pemilik usaha berisiko membenarkan tekanan terhadapnya.\nC: Meminta penjelasan dapat membantu memperoleh informasi tambahan. Namun, hal itu tidak boleh menjadi syarat untuk menghentikan penyebaran alamat atau ajakan yang berpotensi mengintimidasi.\nD: Menghapus alamat dan mengingatkan anggota merupakan tindakan langsung untuk mengurangi risiko. Namun, belum secara jelas membedakan kritik yang sah dari intimidasi sehingga batas perilaku yang dapat diterima belum dijelaskan secara utuh.\nE: Melaporkan unggahan merupakan langkah yang relevan, tetapi respons ini terlalu terbatas pada penanganan konten digital dan belum menangani ajakan warga untuk mendatangi pemilik usaha.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 5\nPilihan B = skor 2\nPilihan C = skor 1\nPilihan D = skor 3\nPilihan E = skor 4\nJadi, pilihan yang memiliki skor paling tinggi adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 45,
+    "ke": 45,
+    "dari": 45,
+    "soal": "Saat membantu mengelola grup komunitas, Martin menerima pesan dari anggota yang menyebutkan rencana menyerang sebuah fasilitas umum sebagai bentuk protes. Ia menyertakan lokasi dan ajakan agar beberapa orang ikut bergabung. Anggota lain menganggap pesan tersebut hanya luapan emosi. Apa tindakan Martin?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menghapus pesan tersebut agar tidak memicu kepanikan di grup.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 3
+      },
+      {
+        "label": "B",
+        "teks": "Menghubungi pengirim pesan untuk memastikan apakah rencana tersebut benar-benar akan dilakukan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengingatkan anggota grup agar tidak menanggapi ajakan yang mengandung kekerasan.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Meminta pengurus komunitas membahas pesan tersebut sebelum mengambil tindakan lebih lanjut.",
+        "gambar": [],
+        "kunci": false,
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menyimpan bukti pesan dan segera melaporkan dugaan ancaman tersebut kepada pihak berwenang.",
+        "gambar": [],
+        "kunci": true,
+        "poin": 5
+      }
+    ],
+    "pembahasan": "Situasi ini menguji respons terhadap indikasi rencana kekerasan yang menyebutkan sasaran dan ajakan untuk terlibat. Ketika ancaman sudah konkret, tindakan yang tepat adalah melaporkannya, bukan menunggu kepastian sendiri. Jadi, E paling tepat. Menyimpan bukti dan segera melapor memungkinkan pihak berwenang menilai serta menangani ancaman tersebut.\nA: Menghapus pesan dapat membatasi penyebarannya, tetapi berisiko menghilangkan bukti penting dan tidak menangani masalah ancaman.\nB: Memastikan informasi dapat membantu memahami situasi, tetapi menghubungi pengirim sendiri bukan langkah yang tepat ketika terdapat dugaan ancaman konkret.\nC: Mengingatkan anggota merupakan langkah pencegahan yang baik, tetapi belum menangani ancaman yang sudah menyebutkan sasaran.\nD: Membahasnya terlebih dahulu dapat menunda pelaporan terhadap dugaan ancaman yang berpotensi membahayakan keselamatan publik.\nPenilaian menggunakan skala nilai skor berikut.\nPilihan A = skor 3\nPilihan B = skor 2\nPilihan C = skor 4\nPilihan D = skor 1\nPilihan E = skor 5\nJadi, pilihan yang memiliki skor paling tinggi adalah E.",
+    "gambarPembahasan": []
+  }
+]

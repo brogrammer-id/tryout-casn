@@ -1,0 +1,1717 @@
+[
+  {
+    "nomor": 1,
+    "ke": 1,
+    "dari": 35,
+    "soal": "Dalam laporan kegiatan, pengurus perpustakaan kota menyampaikan bahwa kuota pengunjung perpustakaan dinaikkan dari 400 orang menjadi 600 orang untuk tiap harinya. Selain itu, pengurus juga berencana untuk membuka daftar tunggu untuk pengunjung hari berikutnya.\nManakah pernyataan berikut yang didukung oleh teks?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Panitia membuka daftar tunggu karena kuota 600 pengunjung per hari diperkirakan tidak cukup.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Pengurus menambah kuota pengunjung dengan harapan dapat meningkatkan minat baca masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mayoritas pengunjung berasal dari kalangan pelajar SMA.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Tren minat masyarakat terhadap kegiatan membaca saat ini sedang meningkat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Diperkirakan tren pengunjung akan terus menurun setelah dua siklus pendaftaran terakhir.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Teks menyebutkan dua fakta utama:\nKuota pengunjung perpustakaan kota dinaikkan dari 400 menjadi 600 orang per hari.\nPengurus berencana untuk membuka daftar tunggu untuk pengunjung hari berikutnya.\nUntuk menemukan pernyataan yang didukung oleh teks, kita harus mencari inferensi yang paling logis dari kedua fakta tersebut.\nA. Panitia membuka daftar tunggu karena kuota 600 pengunjung per hari diperkirakan tidak cukup.\nIni adalah kesimpulan yang paling kuat. Jika kuota 600 orang sudah dianggap cukup, tidak akan ada alasan untuk membuat daftar tunggu. Adanya daftar tunggu menyiratkan bahwa permintaan melebihi kuota yang baru dinaikkan.\nB. Pengurus menambah kuota pengunjung dengan harapan dapat meningkatkan minat baca masyarakat.\nTeks tidak memberikan informasi tentang motivasi pengurus. Kenaikan kuota bisa jadi respons terhadap tingginya permintaan, bukan untuk \"meningkatkan minat baca masyarakat\". Ini hanyalah asumsi.\nC. Mayoritas pengunjung berasal dari kalangan pelajar SMA.\nTeks tidak menyebutkan demografi pengunjung sama sekali.\nD. Tren minat masyarakat terhadap kegiatan membaca saat ini sedang meningkat.\nTeks tidak secara eksplisit menyatakan tren ini. Peningkatan kuota dan adanya daftar tunggu lebih mengindikasikan bahwa minat pengunjung sudah tinggi, bukan bahwa minat itu sedang meningkat. Teks tidak membandingkan data dari periode waktu yang berbeda.\nE. Diperkirakan tren pengunjung akan terus menurun setelah dua siklus pendaftaran terakhir.\nPernyataan ini bertentangan dengan fakta bahwa pengurus menaikkan kuota dan membuat daftar tunggu. Kedua tindakan ini menunjukkan adanya permintaan yang kuat, bukan penurunan.\nDengan demikian, dari semua pilihan, hanya opsi A yang merupakan kesimpulan logis dan langsung didukung oleh informasi yang diberikan dalam teks.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 2,
+    "ke": 2,
+    "dari": 35,
+    "soal": "Dua orang ahli berdebat mengenai material insulasi terbaik untuk kantung tidur (sleeping bag) yang digunakan di berbagai kondisi.\nPemandu gunung (1) menyatakan, \"Untuk pendakian di dataran tinggi yang dingin dan kering, isian down (bulu angsa) adalah pilihan superior karena memiliki rasio kehangatan-terhadap-berat yang paling efisien, sehingga sangat ringan saat dibawa.\"\n\nPakar keselamatan tropis (2) berpendapat, \"Untuk kegiatan di hutan hujan atau area lembap, isian sintetis jauh lebih aman karena tetap bisa memberikan kehangatan meskipun dalam kondisi basah, tidak seperti down yang akan kehilangan kemampuan insulasinya.\"\nSebuah riset pasar pada kelompok usia 18-25 tahun menunjukkan bahwa bentuk menyerupai mumi pada sleeping bag lebih disukai daripada bentuk persegi panjang karena dianggap lebih modern dan ringkas.\nBerdasarkan data baru tersebut, manakah hubungan antara hasil riset dengan pernyataan pakar yang tepat?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memperkuat pernyataan (1), tetapi memperlemah pernyataan (2).",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memperlemah pernyataan (1), tetapi memperkuat pernyataan (2).",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperkuat pernyataan (1) dan pernyataan (2).",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memperlemah pernyataan (1) dan pernyataan (2).",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tidak relevan dengan pernyataan (1) maupun pernyataan (2).",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Analisis Pernyataan:\nPernyataan (1) berfokus pada performa material down terkait rasio kehangatan dan berat. Argumennya adalah tentang efisiensi material.\n\nPernyataan (2) berfokus pada performa material sintetis terkait kemampuan insulasi saat basah. Argumennya adalah tentang keamanan material di iklim tertentu.\n\nInti dari kedua pernyataan adalah jenis material isian (insulasi) dan kinerja fungsionalnya.\nAnalisis Data Baru:\nData baru berbicara tentang preferensi konsumen terhadap bentuk atau desain (mummy vs. persegi panjang) sebuah sleeping bag.\nHubungan Data dan Pernyataan:\nApakah preferensi konsumen terhadap bentuk sleeping bag memiliki hubungan logis dengan rasio kehangatan-terhadap-berat dari material down? Tidak.\n\nApakah preferensi konsumen terhadap bentuk sleeping bag memiliki hubungan logis dengan kemampuan insulasi saat basah dari material sintetis? Tidak.\nKesimpulan:\nData yang disajikan membahas variabel yang sama sekali berbeda (desain/bentuk) dari variabel yang diperdebatkan dalam kedua pernyataan (kinerja material isian). Oleh karena itu, data tersebut tidak memberikan informasi apa pun yang bisa memperkuat ataupun memperlemah kedua argumen tersebut.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 3,
+    "ke": 3,
+    "dari": 35,
+    "soal": "Sebuah pusat pelatihan kerja mengamati hasil dari tiga metode berbeda. Peserta yang belajar menggunakan simulasi komputer interaktif menunjukkan pemahaman materi yang tinggi. Kelompok lain yang mengikuti sesi praktik langsung juga menunjukkan penguasaan keahlian yang sangat baik. Namun, kelompok yang hanya mengikuti kelas ceramah dan membaca modul standar menunjukkan tingkat penguasaan terendah di akhir pelatihan.\nBerdasarkan informasi di atas, manakah pernyataan berikut yang PALING MUNGKIN BENAR?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Simulasi komputer adalah metode yang paling disukai oleh semua peserta pelatihan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Biaya pelatihan menggunakan modul standar jauh lebih murah daripada simulasi interaktif.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Metode pelatihan yang melibatkan partisipasi aktif atau pengalaman langsung lebih efektif untuk penguasaan keahlian.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Pelatihan berbasis ceramah dan membaca modul terbukti tidak memberikan manfaat apa pun.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Peserta yang belajar dengan simulasi dan praktik langsung menunjukkan hasil yang baik.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Analisis Teks (Generalisasi Pola): Teks menyajikan tiga hasil pengamatan yang harus dicari pola umumnya:\n\nKasus 1 (Berhasil): Simulasi komputer (interaktif, partisipasi aktif).\n\nKasus 2 (Berhasil): Praktik langsung (pengalaman langsung, partisipasi aktif).\n\nKasus 3 (Gagal): Ceramah & modul (pasif, hanya menerima informasi).\n\nLogika Generalisasi: \"Benang merah\" yang menyatukan Kasus 1 dan 2 adalah sifatnya yang aktif, interaktif, dan berbasis pengalaman. Hal ini berkebalikan dengan Kasus 3 yang bersifat pasif. Kesimpulan generalisasinya adalah bahwa metode aktif lebih unggul daripada metode pasif untuk kasus ini.\n\nAnalisis Pilihan Jawaban:\n\nA. Salah. Ini adalah asumsi di luar teks. Teks membahas hasil (penguasaan keahlian), bukan preferensi atau \"rasa suka\" peserta.\n\nB. Salah. Ini asumsi di luar teks. Teks sama sekali tidak membahas \"biaya\" pelatihan.\n\nC. Benar. Ini adalah generalisasi yang paling tepat. Pernyataan ini berhasil menarik kesimpulan abstrak (\"partisipasi aktif atau pengalaman langsung\") yang secara akurat merangkum pola keberhasilan dari Kasus 1 dan Kasus 2, dan membedakannya dari Kasus 3.\n\nD. Salah. Ini adalah interpretasi yang berlebihan. Teks menyatakan hasilnya \"terendah\", bukan \"tidak memberikan manfaat apa pun\" (nol).\n\nE. Salah (Jebakan: Hanya Ringkasan). Pernyataan ini benar secara fakta, tetapi ini adalah ringkasan, bukan generalisasi. Seperti yang dijelaskan di materi Anda, ringkasan hanya mengulang fakta (Kasus 1 + Kasus 2 = hasil baik). Opsi D lebih kuat karena memberikan prinsip atau pola umum yang menjelaskannya.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 4,
+    "ke": 4,
+    "dari": 35,
+    "soal": "Sebuah penelitian jangka panjang tentang dampak pembangunan taman kota di area padat penduduk menunjukkan beberapa hasil positif. Di sekitar taman-taman kota tersebut, tingkat polutan udara seperti nitrogen dioksida (NO₂) tercatat menurun secara signifikan. Suhu rata-rata di area taman dan sekitarnya juga terbukti lebih sejuk beberapa derajat dibandingkan blok perkantoran yang berdekatan. Selain itu, taman-taman ini dengan cepat menjadi pusat aktivitas sosial baru bagi warga, ditandai dengan meningkatnya interaksi komunitas.\nBerdasarkan informasi di atas, manakah pernyataan berikut yang PALING MUNGKIN BENAR?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Taman kota adalah satu-satunya solusi efektif untuk mengatasi semua masalah polusi udara di perkotaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Peningkatan interaksi komunitas di taman kota secara langsung menyebabkan penurunan tingkat kriminalitas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kehadiran taman kota dapat membuat suhu di pusat kota menjadi sama sejuknya dengan area pedesaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pembangunan taman kota memberikan manfaat ekologis dan sosial bagi lingkungan perkotaan di sekitarnya.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Biaya pembangunan taman kota jauh lebih rendah dibandingkan membangun fasilitas publik lainnya.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Analisis Teks: Teks memberikan tiga contoh spesifik mengenai manfaat taman kota:\nManfaat Udara: Penurunan polutan NO₂.\n\nManfaat Suhu: Area lebih sejuk.\n\nManfaat Sosial: Peningkatan interaksi komunitas.\nJenis Penalaran yang Diuji: Kemampuan untuk menyatukan beberapa fakta spesifik ke dalam sebuah konsep umum (generalisasi) yang akurat dan tidak berlebihan.\nAnalisis Pilihan Jawaban:\nA. Salah (Klaim Berlebihan). Kata \"satu-satunya solusi\" dan \"semua masalah polusi\" adalah generalisasi yang terlalu ekstrem. Teks hanya menyebutkan penurunan pada satu jenis polutan, bukan semua.\n\nB. Salah (Asumsi di Luar Teks). Ini adalah lompatan logika. Teks menyebutkan adanya peningkatan interaksi sosial, tetapi tidak pernah menghubungkannya dengan penurunan tingkat kriminalitas.\n\nC. Salah (Interpretasi yang Berlebihan). Teks hanya menyatakan suhu menjadi \"lebih sejuk beberapa derajat\" dibandingkan blok perkantoran di dekatnya. Membuat perbandingan dengan \"area pedesaan\" adalah asumsi yang tidak didukung data dan merupakan klaim yang berlebihan.\n\nD. Benar. Ini adalah generalisasi yang paling tepat. Penurunan polusi dan suhu adalah contoh manfaat ekologis. Peningkatan interaksi komunitas adalah contoh manfaat sosial. Pernyataan ini secara akurat merangkum semua poin yang disebutkan dalam teks ke dalam dua kategori yang sesuai.\n\nE. Salah (Memasukkan Faktor Eksternal). Teks sama sekali tidak membahas \"biaya pembangunan\" atau membandingkannya dengan fasilitas lain. Ini adalah informasi dari luar teks.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 5,
+    "ke": 5,
+    "dari": 35,
+    "soal": "Seorang pengamat teknologi gawai menyatakan bahwa penggunaan teknologi fast charging (pengisian daya cepat) pada ponsel pintar modern secara signifikan mempercepat degradasi atau kerusakan baterai. Ia berargumen bahwa arus listrik tinggi yang dialirkan dalam waktu singkat menghasilkan panas berlebih, yang merupakan musuh utama sel lithium-ion, sehingga mengurangi umur pakai baterai secara keseluruhan.\n\n \n\nManakah pernyataan berikut yang TIDAK MEMPERLEMAH pernyataan pengamat teknologi tersebut?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Studi independen menunjukkan bahwa tingkat kerusakan baterai antara ponsel yang diisi daya normal dengan fast charging setelah dua tahun penggunaan tidak menunjukkan perbedaan statistik yang signifikan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Produsen ponsel pintar kini menyertakan chip manajemen termal canggih yang secara aktif mengatur suhu baterai selama siklus fast charging.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Penurunan kesehatan baterai pada ponsel pintar modern lebih dominan disebabkan oleh kebiasaan pengguna yang membiarkan daya hingga 0% atau mengisi daya hingga 100% terus-menerus.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Sebagian besar model ponsel pintar yang mendukung fast charging menggunakan kabel USB-C yang juga memungkinkan transfer data lebih cepat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Sebuah inovasi baterai solid-state yang sedang dikembangkan terbukti tahan terhadap suhu tinggi dan tidak terpengaruh oleh arus pengisian daya yang besar.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Klaim Utama: Fast charging (Sebab) → mempercepat kerusakan baterai (Akibat), karena menghasilkan panas berlebih.\nTugas: Cari pernyataan yang TIDAK MEMPERLEMAH klaim tersebut. Artinya, kita mencari satu pernyataan yang bersifat memperkuat atau tidak relevan, sementara empat lainnya pasti memperlemah. Dalam soal ini, jawaban yang benar adalah yang tidak relevan.\nMari kita analisis setiap opsi:\n(A) Studi independen menunjukkan bahwa tingkat kerusakan baterai antara ponsel yang diisi daya normal dengan fast charging setelah dua tahun penggunaan tidak menunjukkan perbedaan statistik yang signifikan.\n\nDampak: Memperlemah. Ini adalah bukti tandingan (counter-evidence) yang sangat kuat. Jika studi menunjukkan tidak ada perbedaan signifikan, maka klaim bahwa fast charging \"secara signifikan mempercepat degradasi\" langsung terbantahkan.\n\n(B) Produsen ponsel pintar kini menyertakan chip manajemen termal canggih yang secara aktif mengatur suhu baterai selama siklus fast charging.\n\nDampak: Memperlemahal. Ini menyerang premis argumen. Klaimnya adalah fast charging merusak baterai karena menghasilkan panas berlebih. Pernyataan ini menunjukkan adanya teknologi (chip termal) yang secara spesifik dirancang untuk mencegah panas berlebih. Ini membuat alasan di balik klaim tersebut menjadi tidak valid.\n\n(C) Penurunan kesehatan baterai pada ponsel pintar modern lebih dominan disebabkan oleh kebiasaan pengguna yang membiarkan daya hingga 0% atau mengisi daya hingga 100% terus-menerus.\n\nDampak: Memperlemah. Pernyataan ini menyajikan penyebab alternatif yang disebut \"lebih dominan\". Jika ada faktor lain yang lebih berpengaruh terhadap kerusakan baterai, maka klaim bahwa fast charging adalah penyebab utamanya menjadi lemah.\n\n(D) Sebagian besar model ponsel pintar yang mendukung fast charging menggunakan kabel USB-C yang juga memungkinkan transfer data lebih cepat.\n\nDampak: Tidak Relevan (Tidak Memperlemah). Pernyataan ini menghubungkan dua fitur yang seringkali datang bersamaan pada sebuah kabel (fast charging dan transfer data cepat), tetapi tidak ada hubungan logis antara keduanya. Kemampuan kabel untuk mentransfer data tidak memiliki pengaruh apa pun terhadap bagaimana proses pengisian daya cepat memengaruhi kesehatan baterai. Pernyataan ini berada dalam konteks yang sama (teknologi ponsel), tetapi tidak menyentuh inti argumen sama sekali.\n\n(E) Sebuah inovasi baterai solid-state yang sedang dikembangkan terbukti tahan terhadap suhu tinggi dan tidak terpengaruh oleh arus pengisian daya yang besar.\n\nDampak: Memperlemah. Ini menunjukkan bahwa masalah panas pada baterai akibat fast charging adalah masalah teknologi lama yang solusinya sudah ada (baterai solid-state). Ini melemahkan argumen dengan menyiratkan bahwa klaim tersebut tidak lagi berlaku untuk teknologi baterai masa depan atau yang lebih baru.\nOpsi (D) adalah satu-satunya yang tidak memiliki dampak logis terhadap argumen. Sementara opsi lain secara aktif menyerang argumen dari berbagai sudut (bukti tandingan, serangan premis, penyebab alternatif, dan solusi teknologi), opsi (D) hanya menyajikan fakta sampingan yang tidak relevan. Oleh karena itu, (D) adalah jawaban yang benar.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 6,
+    "ke": 6,
+    "dari": 35,
+    "soal": "Selama empat tahun masa kuliahnya, Budi memiliki kebiasaan untuk selalu berjalan kaki dari kosnya menuju kampus setiap hari. Jarak yang ia tempuh sekitar 2 kilometer sekali jalan, dan ia melakukannya secara konsisten dalam berbagai kondisi cuaca.\nSetelah lulus, manakah dari pilihan berikut yang PALING MUNGKIN menjadi akibat dari kebiasaan Budi tersebut?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Daya tahan tubuh Budi meningkat drastis sehingga ia tidak pernah sakit sama sekali selama empat tahun.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Budi menjadi sangat pandai mengelola keuangan karena terbiasa tidak mengeluarkan ongkos transportasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Budi menjadi tokoh yang sangat dihormati dan disegani oleh semua warga di sepanjang rutenya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Budi menjadi seorang ahli dalam memperbaiki sol sepatu yang aus akibat terlalu sering berjalan kaki.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Budi memiliki pemahaman mendetail tentang rutenya, termasuk letak toko-toko kecil dan jalan pintas.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Struktur Argumen Teks: Teks menyajikan sebuah aksi yang spesifik (berjalan kaki di rute yang sama berulang kali) dan meminta kita menentukan akibat yang juga spesifik dan paling logis.\n\nJenis Penalaran yang Diuji: Kemampuan untuk menghubungkan sebab dengan akibat yang paling relevan dan proporsional, serta mengeliminasi hubungan sebab-akibat yang tidak logis atau berlebihan.\n\nAnalisis Pilihan Jawaban:\n\nA. Salah. Ini adalah klaim yang berlebihan. Berjalan kaki memang menyehatkan, tetapi mengklaim seseorang \"tidak pernah sakit sama sekali\" adalah hal yang mustahil dan tidak bisa dijamin hanya dengan berjalan kaki.\n\nB. Salah. Ini adalah hubungan sebab-akibat yang tidak logis. Kebiasaan berjalan kaki tidak secara otomatis membuat seseorang menjadi ahli dalam mengelola keuangan secara umum.\n\nC. Salah. Ini adalah klaim sosial yang berlebihan. Meskipun mungkin dikenal oleh beberapa orang, menjadi \"tokoh yang sangat dihormati dan disegani\" hanya karena berjalan kaki setiap hari adalah hal yang sulit terjadi.\n\nD. Salah. Ini adalah kesimpulan yang lompatannya terlalu jauh. Mengalami sepatu rusak tidak secara otomatis membuat seseorang menjadi ahli dalam memperbaikinya.\n\nE. Benar. Ini adalah akibat yang paling logis dan spesifik. Melakukan perjalanan yang sama berulang kali sambil berjalan kaki akan membuat seseorang sangat hafal dan sadar akan detail lingkungannya. Ini adalah konsekuensi langsung dari pengalaman tersebut.\n\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 7,
+    "ke": 7,
+    "dari": 35,
+    "soal": "Diketahui:\nSemua pengawas ujian adalah orang yang teliti.\nSebagian pegawai Unit X adalah pengawas ujian.\nKesimpulan yang tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Semua pegawai Unit X adalah orang yang teliti.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Sebagian orang teliti bukan pengawas ujian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Tidak ada pegawai Unit X yang menjadi pengawas ujian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Semua pengawas ujian merupakan pegawai Unit X.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Sebagian pegawai Unit X adalah orang yang teliti.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Misalkan:\n- Pengawas ujian → teliti.\n- Sebagian pegawai Unit X → pengawas ujian.\nKarena pengawas ujian pasti teliti, maka sebagian pegawai Unit X tersebut juga teliti.\nNamun, kita tidak dapat menyimpulkan bahwa seluruh pegawai Unit X teliti.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 8,
+    "ke": 8,
+    "dari": 35,
+    "soal": "Diketahui:\n1. Tidak ada ahli statistik yang mengabaikan data.\n2. Sebagian peneliti adalah ahli statistik.\nKesimpulan yang benar adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Semua peneliti merupakan ahli statistik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Sebagian ahli statistik bukan peneliti.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Sebagian peneliti tidak mengabaikan data.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Tidak ada peneliti yang mengabaikan data.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Sebagian peneliti mengabaikan data.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pernyataan pertama berarti:\nSemua ahli statistik tidak mengabaikan data.\nPernyataan kedua menyebutkan bahwa sebagian peneliti adalah ahli statistik. Dengan demikian, sebagian peneliti tersebut juga tidak mengabaikan data.\nKita tidak dapat menyatakan bahwa seluruh peneliti tidak mengabaikan data karena hanya sebagian yang diketahui sebagai ahli statistik.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 9,
+    "ke": 9,
+    "dari": 35,
+    "soal": "Jika arsip telah diverifikasi, maka dokumen tersebut disetujui. Faktanya, dokumen tersebut tidak disetujui.\nKesimpulan yang tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Arsip belum diverifikasi.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Arsip telah diverifikasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Dokumen pasti akan disetujui kemudian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Arsip dan persetujuan tidak memiliki hubungan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tidak dapat ditarik kesimpulan apa pun.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Bentuk logikanya:\n- Jika  P , maka  Q .\n- Tidak  Q .\n- Jadi, tidak  P .\nDalam soal:\n-  P : arsip telah diverifikasi.\n-  Q : dokumen disetujui.\n- Dokumen tidak disetujui.\nDengan modus tollens, disimpulkan bahwa arsip belum diverifikasi.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": [
+      "img/tiu-9-bahas1.png",
+      "img/tiu-9-bahas2.png",
+      "img/tiu-9-bahas3.png",
+      "img/tiu-9-bahas4.png",
+      "img/tiu-9-bahas5.png",
+      "img/tiu-9-bahas6.png"
+    ]
+  },
+  {
+    "nomor": 10,
+    "ke": 10,
+    "dari": 35,
+    "soal": "Diketahui:\n1. Semua peserta yang lulus pemeriksaan kesehatan boleh mengikuti pendidikan.\n2. Semua peserta yang boleh mengikuti pendidikan memperoleh kartu peserta.\n3. Raka lulus pemeriksaan kesehatan.\nKesimpulan yang tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Raka belum tentu boleh mengikuti pendidikan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Raka memperoleh kartu kesehatan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Semua pemegang kartu peserta lulus pemeriksaan kesehatan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Raka memperoleh kartu peserta",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Raka menjadi petugas pemeriksaan kesehatan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Rangkaian silogismenya:\n- Lulus pemeriksaan kesehatan → boleh mengikuti pendidikan.\n- Boleh mengikuti pendidikan → memperoleh kartu peserta.\n- Raka lulus pemeriksaan kesehatan.\nMaka:\nRaka boleh mengikuti pendidikan dan memperoleh kartu peserta.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 11,
+    "ke": 11,
+    "dari": 35,
+    "soal": "Diketahui:\n1. Tidak ada kendaraan listrik yang menghasilkan emisi gas buang.\n2. Semua kendaraan dinas Unit A adalah kendaraan listrik.\nKesimpulan yang tepat adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Sebagian kendaraan listrik bukan kendaraan dinas Unit A.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Tidak ada kendaraan dinas Unit A yang menghasilkan emisi gas buang.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Semua kendaraan tanpa emisi adalah kendaraan dinas Unit A.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Sebagian kendaraan dinas Unit A menggunakan bahan bakar minyak.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kendaraan Unit A pasti tidak menggunakan energi apa pun.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hubungannya:\n- Kendaraan listrik → tidak menghasilkan emisi gas buang.\n- Kendaraan dinas Unit A → kendaraan listrik.\nDengan demikian:\nKendaraan dinas Unit A → tidak menghasilkan emisi gas buang.\nPilihan A tidak dapat dipastikan karena tidak ada informasi mengenai kendaraan listrik di luar Unit A.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 12,
+    "ke": 12,
+    "dari": 35,
+    "soal": "Diketahui:\n1. Jika pegawai mengikuti pelatihan intensif, kompetensinya meningkat.\n2. Jika kompetensi pegawai meningkat, jumlah kesalahan kerjanya menurun.\n3. Data menunjukkan bahwa jumlah kesalahan kerja pegawai tidak menurun.\nKesimpulan yang paling logis adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pegawai mengikuti pelatihan, tetapi tidak serius.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Jumlah kesalahan kerja pasti meningkat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kompetensi pegawai pasti menurun.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pelatihan tidak berhubungan dengan kompetensi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Pegawai tidak mengikuti pelatihan intensif.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Rangkaian Implikasi\nPelatihan→Kompetensi meningkatKompetensi meningkat→Kesalahan Menurun\nGabungannya:\nPelatihan →Kesalahan menurun\nFaktanya, kesalahan tidak menurun. Dengan modus tollens:\nKesalahan tidak menurun→Tidak mengikuti pelatihan\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": [
+      "img/tiu-12-bahas1.png",
+      "img/tiu-12-bahas2.png",
+      "img/tiu-12-bahas3.png"
+    ]
+  },
+  {
+    "nomor": 13,
+    "ke": 13,
+    "dari": 35,
+    "soal": "Lima orang Alif, Bima, Citra, Deni, dan Elsa melakukan presentasi secara berurutan. Ketentuannya:\n1. Alif tampil sebelum Citra.\n2. Bima tampil tepat setelah Deni.\n3. Elsa tampil terakhir.\n4. Citra tampil setelah Bima.\nUrutan yang mungkin adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Deni–Bima–Citra–Alif–Elsa",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Alif–Citra–Deni–Bima–Elsa",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Alif–Deni–Bima–Citra–Elsa",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Deni–Bima–Alif–Elsa–Citra",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Alif–Bima–Deni–Citra–Elsa",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Periksa pilihan C:\n- Alif sebelum Citra: benar.\n- Bima tepat setelah Deni: Deni urutan kedua dan Bima ketiga, benar.\n- Elsa terakhir: benar.\n- Citra setelah Bima: benar.\nPilihan lain melanggar minimal satu ketentuan.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 14,
+    "ke": 14,
+    "dari": 35,
+    "soal": "Enam orang Farah, Gita, Hadi, Intan, Joko, dan Kiki duduk berderet menghadap utara. Ketentuannya:\n1. Hadi tepat di sebelah kanan Gita.\n2. Intan duduk pada salah satu ujung.\n3. Farah berada dua posisi di sebelah kiri Joko.\n4. Kiki tidak duduk bersebelahan dengan Intan.\nUrutan dari kiri ke kanan yang mungkin adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Intan–Gita–Hadi–Farah–Kiki–Joko",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Intan–Hadi–Gita–Farah–Kiki–Joko",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Intan–Gita–Hadi–Joko–Kiki–Farah",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Gita–Hadi–Intan–Farah–Kiki–Joko",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Intan–Gita–Hadi–Farah–Joko–Kiki",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A:\nHadi tepat di kanan Gita: posisi 3 di kanan posisi 2.\nIntan berada di ujung kiri.\nFarah pada posisi 4 dan Joko posisi 6, sehingga Farah dua posisi di kiri Joko.\nKiki pada posisi 5, tidak bersebelahan dengan Intan.\nSemua ketentuan terpenuhi.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 15,
+    "ke": 15,
+    "dari": 35,
+    "soal": "Andi, Bela, Citra, Dodi, Eka, dan Farhan duduk melingkar menghadap pusat. Ketentuannya:\n1. Andi berhadapan dengan Dodi.\n2. Bela tepat searah jarum jam dari Andi.\n3. Citra berhadapan dengan Bela.\n4. Eka tidak bersebelahan dengan Dodi.\nSiapakah yang duduk tepat searah jarum jam dari Dodi?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Andi",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Bela",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Eka",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Citra",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Farhan",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Tetapkan Andi pada satu posisi.\nDodi berada tepat berhadapan dengan Andi.\nBela tepat searah jarum jam dari Andi.\nCitra berhadapan dengan Bela.\nDua kursi yang tersisa ditempati Eka dan Farhan.\nKarena Eka tidak boleh bersebelahan dengan Dodi, posisi Eka dapat ditentukan pada kursi yang bersebelahan dengan Andi.\nPosisi tepat searah jarum jam dari Dodi ditempati Citra.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 16,
+    "ke": 16,
+    "dari": 35,
+    "soal": "Pilih gambar yang tepat untuk melanjutkan pola adalah...",
+    "gambarSoal": [
+      "img/tiu-16-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "",
+        "gambar": [
+          "img/tiu-16-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "",
+        "gambar": [
+          "img/tiu-16-B1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "",
+        "gambar": [
+          "img/tiu-16-C1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "",
+        "gambar": [
+          "img/tiu-16-D1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "",
+        "gambar": [
+          "img/tiu-16-E1.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Bentuk L berputar 90° searah jarum jam.\nIsi bentuk bergantian hitam–bergaris.\nLingkaran berpindah mengelilingi empat sudut.\nTahap berikutnya kembali berupa L hitam dengan lingkaran di kiri atas.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 17,
+    "ke": 17,
+    "dari": 35,
+    "soal": "Pola gambar yang tepat untuk melengkapi tanda tanya adalah...",
+    "gambarSoal": [
+      "img/tiu-17-soal1.png",
+      "img/tiu-17-soal2.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "",
+        "gambar": [
+          "img/tiu-17-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "",
+        "gambar": [
+          "img/tiu-17-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "",
+        "gambar": [
+          "img/tiu-17-C1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "",
+        "gambar": [
+          "img/tiu-17-D1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "",
+        "gambar": [
+          "img/tiu-17-E1.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Seluruh susunan diputar 90° berlawanan arah jarum jam.\nBentuk hitam berubah menjadi kosong.\nBentuk kosong berubah menjadi hitam.\nBentuk bergaris tetap bergaris.\nSetelah aturan diterapkan pada gambar kedua, hasilnya sesuai pilihan D.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 18,
+    "ke": 18,
+    "dari": 35,
+    "soal": "Perhatikan gambar berikut!\nGambar yang tepat untuk mengisi kotak kosong (?) adalah ....",
+    "gambarSoal": [
+      "img/tiu-18-soal1.jpeg"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "",
+        "gambar": [
+          "img/tiu-18-A1.jpeg"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "",
+        "gambar": [
+          "img/tiu-18-B1.jpeg"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "",
+        "gambar": [
+          "img/tiu-18-C1.jpeg"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "",
+        "gambar": [
+          "img/tiu-18-D1.jpeg"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "",
+        "gambar": [
+          "img/tiu-18-E1.jpeg"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hubungan yang berlaku adalah:\nJumlah ujung bintang = titik hitam + lingkaran kosong + 3\nPemeriksaan:\n- Gambar I:  2+2+3=7 .\n- Gambar II:  3+2+3=8 .\n- Gambar III:  3+3+3=9 .\n- Gambar IV:  4+3+3=10 .\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": [
+      "img/tiu-18-bahas1.png",
+      "img/tiu-18-bahas2.png",
+      "img/tiu-18-bahas3.png",
+      "img/tiu-18-bahas4.png",
+      "img/tiu-18-bahas5.jpeg"
+    ]
+  },
+  {
+    "nomor": 19,
+    "ke": 19,
+    "dari": 35,
+    "soal": "Pola yang tepat untuk melengkapi tanda tanya adalah...",
+    "gambarSoal": [
+      "img/tiu-19-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "",
+        "gambar": [
+          "img/tiu-19-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "",
+        "gambar": [
+          "img/tiu-19-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "",
+        "gambar": [
+          "img/tiu-19-C1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "",
+        "gambar": [
+          "img/tiu-19-D1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "",
+        "gambar": [
+          "img/tiu-19-E1.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kotak ketiga merupakan gabungan dua kotak sebelumnya.\n- Bentuk yang hanya muncul sekali tetap kosong.\n- Bentuk pada posisi yang sama berubah menjadi hitam.\nPada baris terakhir:\n1. Arah timur muncul pada kedua kotak sehingga menjadi hitam.\n2. Arah utara, selatan, dan barat hanya muncul sekali sehingga tetap kosong.\n3. Susunan tersebut terdapat pada pilihan C.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 20,
+    "ke": 20,
+    "dari": 35,
+    "soal": "Tentukan jumlah kelopak dan garis pada gambar yang hilang",
+    "gambarSoal": [
+      "img/tiu-20-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "",
+        "gambar": [
+          "img/tiu-20-A1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "",
+        "gambar": [
+          "img/tiu-20-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "",
+        "gambar": [
+          "img/tiu-20-C1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "",
+        "gambar": [
+          "img/tiu-20-D1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "",
+        "gambar": [
+          "img/tiu-20-E1.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pada setiap baris, kotak ketiga merupakan penjumlahan dua kotak sebelumnya.\nJumlah kelopak:\n 2+3=53+4=7\nMaka pada baris ketiga:\n2+5=7\nJumlah garis tengah:\n1+1=21+2=3\nMaka:\n2+1=3\nJadi, gambar yang hilang memiliki tujuh kelopak dan tiga garis, yaitu A.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": [
+      "img/tiu-20-bahas1.png",
+      "img/tiu-20-bahas2.png",
+      "img/tiu-20-bahas3.png",
+      "img/tiu-20-bahas4.png"
+    ]
+  },
+  {
+    "nomor": 21,
+    "ke": 21,
+    "dari": 35,
+    "soal": "7, 12, 17, 22,...",
+    "gambarSoal": [
+      "img/tiu-21-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "25",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "27",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "28",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "30",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "32",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Selisih setiap suku adalah 5:\n12-7=517-12=522-17=5\nMaka suku berikutnya:\n22+5=27\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": [
+      "img/tiu-21-bahas1.png",
+      "img/tiu-21-bahas2.png"
+    ]
+  },
+  {
+    "nomor": 22,
+    "ke": 22,
+    "dari": 35,
+    "soal": "3, 5, 10, 12, 24, 26, ...",
+    "gambarSoal": [
+      "img/tiu-22-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "28",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "39",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "48",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "50",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "52",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Operasi dilakukan secara bergantian:\n3+2=55×2=1010+2=1212×2=2424+2=26\nOperasi berikutnya adalah dikali 2:\n26×2=52\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": [
+      "img/tiu-22-bahas1.png",
+      "img/tiu-22-bahas2.png"
+    ]
+  },
+  {
+    "nomor": 23,
+    "ke": 23,
+    "dari": 35,
+    "soal": "Perhatikan tabel berikut.\nJika perubahan nilainya tetap, nilai  x  adalah....",
+    "gambarSoal": [
+      "img/tiu-23-soal1.png",
+      "img/tiu-23-soal2.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "46",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "48",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "50",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "52",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "54",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Dari suku ke-3 menuju suku ke-7 terdapat empat langkah:\n7-3=4\n\nPerubahan nilainya:\n30-14=16\n\nMaka kenaikan setiap satu langkah:\n16÷4=4\n\nDari suku ke-7 menuju suku ke-12 terdapat lima langkah:\n12-7=5\nNilainya bertambah:\n5×4=20\nSehingga:\nx=30+20=50\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": [
+      "img/tiu-23-bahas1.png",
+      "img/tiu-23-bahas2.png",
+      "img/tiu-23-bahas3.png",
+      "img/tiu-23-bahas4.png",
+      "img/tiu-23-bahas5.png",
+      "img/tiu-23-bahas6.png"
+    ]
+  },
+  {
+    "nomor": 24,
+    "ke": 24,
+    "dari": 35,
+    "soal": "Perhatikan tabel berikut\nNilai  x  adalah...",
+    "gambarSoal": [
+      "img/tiu-24-soal1.png",
+      "img/tiu-24-soal2.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "35",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "32",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "30",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "40",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "45",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Perhatikan hubungan :\n1(1+2)=32(2+2)=84(4+2)=246(6+2)=48\nRumusnya:\nNilai = n(n+2)\nUntuk  n=5:\nx=5(5+2)x=5×7=35\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": [
+      "img/tiu-24-bahas1.png",
+      "img/tiu-24-bahas2.png",
+      "img/tiu-24-bahas3.png",
+      "img/tiu-24-bahas4.png"
+    ]
+  },
+  {
+    "nomor": 25,
+    "ke": 25,
+    "dari": 35,
+    "soal": "Sebuah distributor membagi sejumlah barang secara merata ke beberapa toko. Pasangan pembagian yang menghasilkan jumlah barang per toko yang sama adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1.152÷32  sama dengan  1.400÷40",
+        "gambar": [
+          "img/tiu-25-A1.png",
+          "img/tiu-25-A2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.485÷33  sama dengan  1.610÷35",
+        "gambar": [
+          "img/tiu-25-B1.png",
+          "img/tiu-25-B2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "1.728÷36  sama dengan  1.940÷40",
+        "gambar": [
+          "img/tiu-25-C1.png",
+          "img/tiu-25-C2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "1.848÷42  sama dengan  2.376÷54",
+        "gambar": [
+          "img/tiu-25-D1.png",
+          "img/tiu-25-D2.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "2.520÷56  sama dengan  2.688÷56",
+        "gambar": [
+          "img/tiu-25-E1.png",
+          "img/tiu-25-E2.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Hitung nilai pada pilihan D.\n1.848÷42=44\nKarena:\n42×44=1.848\nSementara itu:\n2.376÷54=44\nKarena:\n54×44=2.376\nJadi, kedua pembagian bernilai 44.\nPilihan lainnya:\nA:  36≠35\nB:  45≠46\nC:  48≠48,5\nE:  45≠48\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": [
+      "img/tiu-25-bahas1.png",
+      "img/tiu-25-bahas2.png",
+      "img/tiu-25-bahas3.png",
+      "img/tiu-25-bahas4.png",
+      "img/tiu-25-bahas5.png",
+      "img/tiu-25-bahas6.png",
+      "img/tiu-25-bahas7.png",
+      "img/tiu-25-bahas8.png"
+    ]
+  },
+  {
+    "nomor": 26,
+    "ke": 26,
+    "dari": 35,
+    "soal": "Sebuah tempat pembibitan menata bibit cabai ke dalam beberapa baki. Pada setiap pembagian, bilangan pertama menunjukkan jumlah bibit yang tersedia, sedangkan bilangan kedua menunjukkan jumlah baki. Seluruh bibit dibagi rata tanpa sisa.\nPasangan pembagian manakah yang menghasilkan jumlah bibit per baki yang sama?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1.456÷28  sama dengan  1.870÷34",
+        "gambar": [
+          "img/tiu-26-A1.png",
+          "img/tiu-26-A2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1.512÷36  sama dengan  1.763÷41",
+        "gambar": [
+          "img/tiu-26-B1.png",
+          "img/tiu-26-B2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "1.760÷40  sama dengan  1.935÷45",
+        "gambar": [
+          "img/tiu-26-C1.png",
+          "img/tiu-26-C2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "2.112÷48  sama dengan  2.385÷53",
+        "gambar": [
+          "img/tiu-26-D1.png",
+          "img/tiu-26-D2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "1.944÷54  sama dengan  2.592÷72",
+        "gambar": [
+          "img/tiu-26-E1.png",
+          "img/tiu-26-E2.png"
+        ],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Untuk mengetahui isi setiap baki, bagi jumlah bibit dengan jumlah baki. Lalu bandingkan kedua hasil pembagian pada setiap opsi.\nKedua pembagian pada opsi E menghasilkan 36 bibit per baki.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": [
+      "img/tiu-26-bahas1.png"
+    ]
+  },
+  {
+    "nomor": 27,
+    "ke": 27,
+    "dari": 35,
+    "soal": "Pasangan perkalian yang menghasilkan nilai sama adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "2,4 × 125  sama dengan  3,75×80",
+        "gambar": [
+          "img/tiu-27-A1.png",
+          "img/tiu-27-A2.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "1,8 × 240  sama dengan  2,4×175",
+        "gambar": [
+          "img/tiu-27-B1.png",
+          "img/tiu-27-B2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "3,2 × 150  sama dengan  4,5×108",
+        "gambar": [
+          "img/tiu-27-C1.png",
+          "img/tiu-27-C2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "6,25 × 64  sama dengan  8×52",
+        "gambar": [
+          "img/tiu-27-D1.png",
+          "img/tiu-27-D2.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "12,5 × 48  sama dengan  15×42",
+        "gambar": [
+          "img/tiu-27-E1.png",
+          "img/tiu-27-E2.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Ruas pertama:\n2,4 × 125\nubah  2,4 menjadi:\n2,4 =(24)/(10)\nMaka:\n2,4×125=(24×125)/(10)\nKarena:\n125×24=3.000\nMaka:\n(3.000)/(10)=300\nRuas kedua:\n3,75×80\nKarena:\n3,75×8=30\nDengan demikian:\n2,4×125=3,75×80=300\nPilihan lain:\nB:  432≠420\nC: 480≠486\nD: 400≠416\nE: 600≠630\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": [
+      "img/tiu-27-bahas1.png",
+      "img/tiu-27-bahas2.png",
+      "img/tiu-27-bahas3.png",
+      "img/tiu-27-bahas4.png",
+      "img/tiu-27-bahas5.png",
+      "img/tiu-27-bahas6.png",
+      "img/tiu-27-bahas7.png",
+      "img/tiu-27-bahas8.png",
+      "img/tiu-27-bahas9.png",
+      "img/tiu-27-bahas10.png",
+      "img/tiu-27-bahas11.png",
+      "img/tiu-27-bahas12.png",
+      "img/tiu-27-bahas13.png"
+    ]
+  },
+  {
+    "nomor": 28,
+    "ke": 28,
+    "dari": 35,
+    "soal": "Nilai dari  (√(3)+√(2))-(√(3)-√(2))  adalah...",
+    "gambarSoal": [
+      "img/tiu-28-soal1.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "√(2)",
+        "gambar": [
+          "img/tiu-28-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "√(3)",
+        "gambar": [
+          "img/tiu-28-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "2",
+        "gambar": [
+          "img/tiu-28-C1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "2√(3)",
+        "gambar": [
+          "img/tiu-28-D1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "2√(2)",
+        "gambar": [
+          "img/tiu-28-E1.png"
+        ],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "(√(3)+√(2))-(√(3)-√(2))=√(3)+√(2)-√(3)+√(2)=2√(2)\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": [
+      "img/tiu-28-bahas1.png"
+    ]
+  },
+  {
+    "nomor": 29,
+    "ke": 29,
+    "dari": 35,
+    "soal": "Diketahui  n  merupakan bilangan bulat dan  n>1\nP=n+(1)/(n)\nQ=n+1\nHubungan yang benar adalah....",
+    "gambarSoal": [
+      "img/tiu-29-soal1.png",
+      "img/tiu-29-soal2.png",
+      "img/tiu-29-soal3.png",
+      "img/tiu-29-soal4.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "P>Q",
+        "gambar": [
+          "img/tiu-29-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "P=Q",
+        "gambar": [
+          "img/tiu-29-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "P=2Q",
+        "gambar": [
+          "img/tiu-29-C1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "P<Q",
+        "gambar": [
+          "img/tiu-29-D1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Hubungan tidak dapat ditentukan",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Karena\nn>1,  maka\n(1)/(n)<1\nTambahkan  n  pada kedua ruas:\nn+(1)/(n)<n+1\nDengan demikian:\nP<Q\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": [
+      "img/tiu-29-bahas1.png",
+      "img/tiu-29-bahas2.png",
+      "img/tiu-29-bahas3.png",
+      "img/tiu-29-bahas4.png",
+      "img/tiu-29-bahas5.png"
+    ]
+  },
+  {
+    "nomor": 30,
+    "ke": 30,
+    "dari": 35,
+    "soal": "Diketahui  a  dan  b merupakan bilangan positif yang memenuhi:\na+b=12\ndan\nab=27\nPerhatikan dua kuantitas berikut.\nx\t y\n a^(2)+b^(2)\t 90\nHubungan yang benar antara  x  dan  y  adalah....",
+    "gambarSoal": [
+      "img/tiu-30-soal1.png",
+      "img/tiu-30-soal2.png",
+      "img/tiu-30-soal3.png",
+      "img/tiu-30-soal4.png",
+      "img/tiu-30-soal5.png",
+      "img/tiu-30-soal6.png",
+      "img/tiu-30-soal7.png",
+      "img/tiu-30-soal8.png",
+      "img/tiu-30-soal9.png",
+      "img/tiu-30-soal10.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "x>y",
+        "gambar": [
+          "img/tiu-30-A1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "x<y",
+        "gambar": [
+          "img/tiu-30-B1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "x=y",
+        "gambar": [
+          "img/tiu-30-C1.png"
+        ],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "x=-y",
+        "gambar": [
+          "img/tiu-30-D1.png"
+        ],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Hubungan  x  dan  y  tidak dapat ditentukan",
+        "gambar": [
+          "img/tiu-30-E1.png",
+          "img/tiu-30-E2.png"
+        ],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Gunakan identitas:\n(a+b)^(2)=a^(2)+2ab+b^(2)\nMaka:\na^(2)+b^(2)=(a+b)^(2)-2ab\nSubtitusikan  a+b=12  dan  ab=27:\nx=12^(2)-2(27)\nx=144-54=90\nSementara itu:\nY=90\nDengan demikian:\nx=y\nKita tidak perlu mencari nilai  a  dan  b  satu per satu karena jumlah dan hasil kalinya sudah cukup untuk menentukan  a^(2)+b^(2) .\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": [
+      "img/tiu-30-bahas1.png",
+      "img/tiu-30-bahas2.png",
+      "img/tiu-30-bahas3.png",
+      "img/tiu-30-bahas4.png",
+      "img/tiu-30-bahas5.png",
+      "img/tiu-30-bahas6.png",
+      "img/tiu-30-bahas7.png",
+      "img/tiu-30-bahas8.png",
+      "img/tiu-30-bahas9.png",
+      "img/tiu-30-bahas10.png",
+      "img/tiu-30-bahas11.png"
+    ]
+  },
+  {
+    "nomor": 31,
+    "ke": 31,
+    "dari": 35,
+    "soal": "Delapan mesin pencetak mampu mencetak 2.400 halaman dalam 15 menit. Dengan kemampuan yang sama, banyak halaman yang dapat dicetak 12 mesin dalam 25 menit adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "5.000 halaman",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "6.000 halaman",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "6.400 halaman",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "7.200 halaman",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "7.500 halaman",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Jumlah halaman berbanding lurus dengan jumlah mesin dan waktu.\nH=2.400×(12)/(8)×(25)/(15)\nSederhanakan:\nH=2.400×(3)/(2)×(5)/(3)H=2.400×(5)/(2)H=6.000\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": [
+      "img/tiu-31-bahas1.png",
+      "img/tiu-31-bahas2.png"
+    ]
+  },
+  {
+    "nomor": 32,
+    "ke": 32,
+    "dari": 35,
+    "soal": "Diketahui:\n2x+y=13x-2y=1\nNilai  x+3y adalah...",
+    "gambarSoal": [
+      "img/tiu-32-soal1.png",
+      "img/tiu-32-soal2.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "8",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "10",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "11",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "12",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "14",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Dari persamaan pertama:\ny=13-2x\nSubstitusikan ke persamaan kedua:\nx-2(13-2x)=-1x-26+4x=-15x=25x=5\nKemudian:\ny=13-2(5)=3\nMaka:\nx+3y=5+3(3) =5+9=14\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": [
+      "img/tiu-32-bahas1.png",
+      "img/tiu-32-bahas2.png",
+      "img/tiu-32-bahas3.png",
+      "img/tiu-32-bahas4.png"
+    ]
+  },
+  {
+    "nomor": 33,
+    "ke": 33,
+    "dari": 35,
+    "soal": "Ayah memiliki sebuah bak mandi di rumah yang berbentuk balok dengan ukuran panjang 120 cm, lebar 80 cm, dan tinggi 75 cm. Jika bak mandi tersebut akan diisi air hingga penuh, berapakah volume air yang dibutuhkan dalam satuan liter?",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "650 L",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "700 L",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "720 L",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "840 L",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "880 L",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "V=p×l×t\nV=120×80×75\nV=9.600×75=720.000 cm^(3)\nKonversi ke satuan liter ( 1 liter=1 dm^(3)=1.000 cm^(3) ):\nV=(720.000)/(1.000)=720 liter\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": [
+      "img/tiu-33-bahas1.png",
+      "img/tiu-33-bahas2.png",
+      "img/tiu-33-bahas3.png",
+      "img/tiu-33-bahas4.png",
+      "img/tiu-33-bahas5.png"
+    ]
+  },
+  {
+    "nomor": 34,
+    "ke": 34,
+    "dari": 35,
+    "soal": "Berapa kecepatan rata-rata mobil Rina dalam suatu perjalanan?\n1. Mobil menempuh jarak 180 km dalam waktu 3 jam.\n2. Mobil tiba di tujuan pada pukul 10.00.",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Masing-masing pernyataan cukup untuk menjawab pertanyaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Kedua pernyataan tidak cukup",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Uji pernyataan (1):\nv=(s)/(t)v=(180)/(3)=60 km/jam\nUji pernyataan (2):\nInformasi waktu tiba saja tidak memberikan jarak dan lama perjalanan. Karena itu, kecepatan tidak dapat dihitung.\nPernyataan (2) tidak cukup.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": [
+      "img/tiu-34-bahas1.png"
+    ]
+  },
+  {
+    "nomor": 35,
+    "ke": 35,
+    "dari": 35,
+    "soal": "Sebuah persegi memiliki panjang sisi  s . Apakah luas persegi tersebut lebih dari  64 cm^(2) ?\n1. Keliling persegi lebih dari 32 cm.\n2. Panjang diagonal persegi lebih dari  8√(2) cm .",
+    "gambarSoal": [
+      "img/tiu-35-soal1.png",
+      "img/tiu-35-soal2.png",
+      "img/tiu-35-soal3.png"
+    ],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Masing-masing pernyataan cukup untuk menjawab pertanyaan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Kedua pernyataan tidak cukup.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pertanyaan dapat dijawab jika dapat dipastikan bahwa:\ns^(2)>64⇒s>8\nPernyataan (1):\n4s>32s>8\nMaka:\ns^(2)>64\nPernyataan (1) cukup.\nPernyataan (2):\nDiagonal persegi:\nd=s√(2)\nDiketahui:\ns√(2)>8√(2)\nbagi kedua ruas dengan √(2) :\ns>8\nDengan demikian:\ns^(2)>64\nPernyataan (2) juga cukup.\nJadi, masing-masing pernyataan dapat menjawab pertanyaan secara mandiri.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": [
+      "img/tiu-35-bahas1.png",
+      "img/tiu-35-bahas2.png",
+      "img/tiu-35-bahas3.png",
+      "img/tiu-35-bahas4.png",
+      "img/tiu-35-bahas5.png",
+      "img/tiu-35-bahas6.png",
+      "img/tiu-35-bahas7.png",
+      "img/tiu-35-bahas8.png"
+    ]
+  }
+]

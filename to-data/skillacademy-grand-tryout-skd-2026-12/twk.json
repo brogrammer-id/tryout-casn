@@ -1,0 +1,1232 @@
+[
+  {
+    "nomor": 1,
+    "ke": 1,
+    "dari": 30,
+    "soal": "Pancasila sila kedua menjadi salah satu landasan dalam penyelenggaraan kehidupan berbangsa dan bernegara. Penerapan nilai sila tersebut tercermin dalam kebijakan ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membuka ruang bagi berbagai kelompok masyarakat untuk menyampaikan pandangan sebelum pemerintah menetapkan kebijakan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyalurkan bantuan sosial berdasarkan tingkat kebutuhan warga sesuai dengan kondisi kehidupan masing-masing.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Mengutamakan kesepakatan bersama dalam menentukan kebijakan yang melibatkan berbagai kepentingan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menyesuaikan pelaksanaan program pembangunan dengan pembagian kewenangan antara pemerintah pusat dan daerah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memberikan kesempatan kepada seluruh warga untuk menentukan pemimpin melalui mekanisme pemilihan umum.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan B tepat karena sila kedua menekankan penghormatan terhadap harkat dan martabat manusia dalam kehidupan bermasyarakat dan bernegara. Penyaluran bantuan berdasarkan kondisi serta kebutuhan warga menunjukkan bahwa kebijakan publik mempertimbangkan keadaan manusia secara nyata. Perlakuan yang adil tidak selalu berarti memberikan sesuatu dalam jumlah yang sama, tetapi memastikan setiap orang memperoleh hak dan bantuan sesuai dengan kebutuhannya. Kebijakan tersebut juga perlu dilaksanakan tanpa membedakan latar belakang penerima.\nPilihan A kurang tepat karena membuka ruang bagi masyarakat untuk menyampaikan pandangan lebih berkaitan dengan partisipasi dalam pengambilan keputusan.\nPilihan C kurang tepat karena mengutamakan kesepakatan bersama merupakan bentuk penerapan nilai musyawarah dalam sila keempat.\nPilihan D kurang tepat karena pembagian kewenangan antara pemerintah pusat dan daerah berkaitan dengan penyelenggaraan pemerintahan dan otonomi daerah.\nPilihan E kurang tepat karena pemilihan pemimpin melalui pemilu merupakan salah satu bentuk pelaksanaan kedaulatan rakyat yang berkaitan dengan sila keempat.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 2,
+    "ke": 2,
+    "dari": 30,
+    "soal": "Perbedaan latar belakang masyarakat kerap memengaruhi cara pandang terhadap suatu persoalan nasional. Dalam kondisi tersebut, nilai sila ketiga Pancasila, “Persatuan Indonesia,” perlu menjadi pedoman agar keberagaman tidak berkembang menjadi perpecahan. Perilaku yang paling sesuai dengan nilai tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Perusahaan menetapkan sistem promosi berdasarkan masa kerja dan pencapaian karyawan selama menjalankan tugas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Sebuah ormas mengajukan pengelolaan fasilitas umum secara mandiri agar kebutuhan lingkungan lebih mudah dipenuhi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Peserta kompetisi olahraga tetap mendukung kontingen Indonesia meskipun atlet yang bertanding berasal dari daerah berbeda.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Pemerintah daerah menyusun prioritas pembangunan berdasarkan potensi ekonomi dan kebutuhan masing-masing wilayah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Organisasi pemuda memilih pengurus berdasarkan kesamaan visi agar pelaksanaan program berjalan sesuai tujuan organisasi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan C tepat karena sila ketiga menekankan kesadaran sebagai satu bangsa yang memiliki kepentingan dan identitas nasional bersama. Dukungan terhadap atlet Indonesia tanpa membedakan asal daerah menunjukkan bahwa identitas kebangsaan ditempatkan di atas identitas kedaerahan. Sikap tersebut mencerminkan rasa kebersamaan dan kebanggaan sebagai bagian dari bangsa Indonesia.\nPilihan A kurang tepat karena sistem promosi berdasarkan masa kerja dan pencapaian lebih berkaitan dengan penerapan prinsip profesionalitas dan penghargaan terhadap kinerja.\nPilihan B kurang tepat karena pengelolaan fasilitas secara mandiri lebih menekankan pemenuhan kebutuhan lingkungan setempat.\nPilihan D kurang tepat karena penyusunan prioritas berdasarkan potensi dan kebutuhan wilayah berkaitan dengan perencanaan pembangunan.\nPilihan E kurang tepat karena kesamaan visi dalam pemilihan pengurus lebih berorientasi pada efektivitas pengelolaan organisasi.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 3,
+    "ke": 3,
+    "dari": 30,
+    "soal": "Nilai-nilai Pancasila menjadi pedoman dalam membangun hubungan sosial yang harmonis di tengah kehidupan masyarakat. Salah satu penerapannya terlihat pada perilaku ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pengurus lingkungan menyusun jadwal ronda dengan mempertimbangkan kesediaan warga yang memiliki pekerjaan berbeda.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pemilik usaha memberikan penghargaan kepada karyawan berdasarkan pencapaian dan kedisiplinan selama bekerja.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Warga menyampaikan usulan perbaikan fasilitas umum melalui pertemuan rutin bersama pengurus lingkungan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Siswa mengadakan penggalangan dana untuk membantu teman yang mengalami kesulitan biaya pendidikan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Panitia kegiatan membagi tugas berdasarkan kemampuan dan pengalaman masing-masing anggota.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan D tepat karena mencerminkan nilai kemanusiaan dalam Pancasila, khususnya kepedulian terhadap sesama dan sikap saling membantu. Penggalangan dana untuk membantu teman yang mengalami kesulitan pendidikan menunjukkan adanya solidaritas sosial dan kesediaan untuk meringankan beban orang lain. Tindakan tersebut juga mencerminkan penghormatan terhadap hak setiap orang untuk memperoleh kesempatan pendidikan.\nPilihan A kurang tepat karena lebih menonjolkan pengaturan tanggung jawab bersama dengan mempertimbangkan kondisi masing-masing warga.\nPilihan B kurang tepat karena pemberian penghargaan berdasarkan pencapaian dan kedisiplinan mencerminkan penerapan prinsip profesionalitas dalam bekerja.\nPilihan C kurang tepat karena penyampaian usulan melalui pertemuan bersama lebih mencerminkan nilai kerakyatan dan partisipasi dalam pengambilan keputusan.\nPilihan E kurang tepat karena pembagian tugas berdasarkan kemampuan dan pengalaman lebih berkaitan dengan efektivitas kerja sama dalam organisasi.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 4,
+    "ke": 4,
+    "dari": 30,
+    "soal": "Pemerintah sedang mengevaluasi pelaksanaan program pendidikan nasional untuk menentukan langkah perbaikan pada tahun anggaran berikutnya. Beberapa usulan diajukan oleh lembaga terkait, mulai dari peningkatan kompetensi guru hingga pembaruan sarana pembelajaran. Kebijakan yang paling sesuai dengan ketentuan konstitusi adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Pemerintah meningkatkan pengawasan terhadap pengelolaan fasilitas pendidikan untuk menjaga kualitas sarana pembelajaran.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Pemerintah memperluas program pelatihan tenaga pendidik untuk meningkatkan kemampuan dalam menerapkan metode pembelajaran.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Pemerintah menetapkan standar evaluasi nasional sebagai acuan untuk mengukur pencapaian pembelajaran peserta didik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Pemerintah mengembangkan kurikulum yang mengintegrasikan kebutuhan dunia kerja dengan perkembangan teknologi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Pemerintah mengalokasikan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD sesuai ketentuan yang berlaku.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pilihan E tepat karena Pasal 31 ayat (4) UUD NRI Tahun 1945 mengamanatkan negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD. Ketentuan ini menunjukkan bahwa pendidikan merupakan salah satu bidang yang wajib memperoleh perhatian dalam pengelolaan keuangan negara. Alokasi tersebut menjadi instrumen penting untuk mendukung penyelenggaraan dan pengembangan pendidikan nasional.\nPilihan A kurang tepat karena pengawasan fasilitas pendidikan lebih berkaitan dengan tata kelola dan pemeliharaan sarana pembelajaran.\nPilihan B kurang tepat karena pelatihan tenaga pendidik merupakan upaya peningkatan kompetensi profesional, tetapi tidak secara langsung mencerminkan ketentuan mengenai besaran anggaran pendidikan.\nPilihan C kurang tepat karena evaluasi nasional berkaitan dengan pengukuran capaian pembelajaran, bukan prioritas alokasi anggaran negara.\nPilihan D kurang tepat karena pengembangan kurikulum merupakan bagian dari penyesuaian sistem pembelajaran terhadap kebutuhan masyarakat dan perkembangan zaman.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 5,
+    "ke": 5,
+    "dari": 30,
+    "soal": "Dalam pelaksanaan tugasnya, seorang menteri mengeluarkan kebijakan yang dinilai bertentangan dengan undang-undang. Sejumlah anggota DPR kemudian meminta agar kebijakan tersebut dievaluasi karena berpotensi merugikan masyarakat. Berdasarkan ketentuan UUD NRI Tahun 1945, tindakan DPR yang sesuai dengan kewenangan kelembagaannya adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta keterangan pemerintah mengenai kebijakan yang diterbitkan oleh kementerian terkait.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Mengajukan perubahan terhadap undang-undang yang menjadi dasar pelaksanaan kebijakan kementerian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meminta Presiden mempertimbangkan kembali kedudukan menteri yang menerbitkan kebijakan tersebut.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menetapkan keputusan untuk menghentikan pelaksanaan kebijakan sampai persoalan memperoleh penyelesaian.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Mengajukan pengujian terhadap kebijakan tersebut kepada Mahkamah Konstitusi agar memperoleh kepastian hukum.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A tepat karena DPR memiliki kewenangan pengawasan terhadap pelaksanaan undang-undang dan kebijakan pemerintah sebagaimana diatur dalam Pasal 20A ayat (1) UUD NRI Tahun 1945. Permintaan keterangan kepada pemerintah merupakan salah satu cara bagi DPR untuk memperoleh penjelasan mengenai kebijakan yang menjadi perhatian publik. Melalui mekanisme tersebut, DPR dapat menilai pelaksanaan pemerintahan tanpa mengambil alih kewenangan lembaga eksekutif.\nPilihan B kurang tepat karena perubahan undang-undang merupakan langkah pembentukan peraturan, sedangkan persoalan yang dihadapi berkaitan dengan pelaksanaan kebijakan oleh pemerintah.\nPilihan C kurang tepat karena pengangkatan dan pemberhentian menteri merupakan kewenangan Presiden sebagaimana diatur dalam Pasal 17 UUD NRI Tahun 1945.\nPilihan D kurang tepat karena DPR tidak memiliki kewenangan untuk secara langsung menghentikan kebijakan kementerian melalui keputusan sepihak.\nPilihan E kurang tepat karena Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD, bukan menguji kebijakan menteri terhadap undang-undang.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 6,
+    "ke": 6,
+    "dari": 30,
+    "soal": "Pemerintah berencana mengubah sistem pencatatan administrasi kependudukan agar data warga dapat terintegrasi secara nasional. Sejumlah daerah mengusulkan penggunaan format data yang berbeda karena memiliki kebutuhan administrasi dan karakteristik penduduk yang tidak sama. Apabila setiap daerah menerapkan sistem sendiri tanpa standar yang saling terhubung, dampak yang paling perlu diantisipasi terhadap prinsip NKRI adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Berkurangnya keleluasaan daerah dalam menentukan prioritas pelayanan administrasi sesuai kebutuhan penduduk.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Terhambatnya pertukaran informasi antarlembaga sehingga koordinasi penyelenggaraan urusan nasional jadi kurang efektif.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Meningkatnya ketergantungan masyarakat terhadap layanan administrasi yang disediakan oleh pemerintah setempat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Bertambahnya beban penyesuaian data bagi lembaga yang menjalankan pelayanan berdasarkan karakteristik wilayah.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Munculnya perbedaan prosedur pencatatan yang dapat memperpanjang proses pembaruan dokumen kependudukan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan B tepat karena prinsip NKRI menghendaki adanya keterpaduan penyelenggaraan urusan nasional, termasuk dalam pengelolaan administrasi kependudukan. Sistem pencatatan yang saling terhubung memungkinkan pertukaran informasi antarlembaga dan mendukung koordinasi lintas wilayah. Perbedaan kebutuhan daerah tetap dapat diakomodasi tanpa menghilangkan keterpaduan sistem administrasi secara nasional.\nPilihan A kurang tepat karena keleluasaan daerah dalam menyesuaikan pelayanan bukan dampak utama dari tidak terintegrasinya sistem pencatatan. Penyesuaian kebutuhan daerah tetap dapat dilakukan dengan standar nasional yang saling terhubung.\nPilihan C kurang tepat karena ketergantungan masyarakat terhadap layanan setempat tidak secara langsung menunjukkan terganggunya keterpaduan penyelenggaraan negara.\nPilihan D kurang tepat karena beban penyesuaian data lebih berkaitan dengan persoalan teknis administrasi, bukan dampak paling mendasar terhadap kesatuan sistem nasional.\nPilihan E kurang tepat karena perbedaan prosedur memang dapat memperlambat pelayanan, tetapi persoalan tersebut lebih berkaitan dengan efisiensi administrasi daripada koordinasi nasional secara menyeluruh.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 7,
+    "ke": 7,
+    "dari": 30,
+    "soal": "Setelah pengakuan kedaulatan pada 1949, Indonesia menghadapi berbagai pergolakan yang mengancam keutuhan negara. Pergolakan tersebut menunjukkan bahwa tantangan mempertahankan kemerdekaan tidak hanya berasal dari kekuatan asing, tetapi juga dari ancaman terhadap kesepakatan kebangsaan di dalam negeri. Berdasarkan pengalaman sejarah tersebut, langkah yang paling tepat untuk memperkuat ikatan masyarakat terhadap NKRI pada masa sekarang adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memperluas keterlibatan masyarakat dalam penyelenggaraan kehidupan nasional agar rasa memiliki terhadap negara makin kuat.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memperkuat koordinasi antarlembaga dalam menangani persoalan keamanan yang berpotensi berkembang menjadi konflik bersenjata.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meningkatkan pemerataan pembangunan agar perbedaan kondisi sosial ekonomi antarwilayah tidak berkembang menjadi sumber ketidakpuasan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengembangkan mekanisme penyelesaian konflik melalui perundingan dengan melibatkan tokoh masyarakat dari wilayah yang bersangkutan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan pemahaman sejarah nasional agar masyarakat memiliki pandangan yang sama mengenai perjalanan pembentukan negara.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A tepat karena keterlibatan masyarakat dalam penyelenggaraan kehidupan nasional dapat memperkuat rasa memiliki, tanggung jawab, dan keterikatan terhadap negara. Pengalaman pemberontakan DI/TII memperlihatkan bahwa keutuhan NKRI membutuhkan dukungan masyarakat terhadap kesepakatan kebangsaan yang telah dibangun. Partisipasi warga dalam kehidupan bernegara menjadi salah satu cara untuk memelihara kesatuan tersebut.\nPilihan B kurang tepat karena koordinasi antarlembaga lebih berfokus pada penanganan aspek keamanan. Langkah tersebut penting, tetapi belum secara langsung memperkuat keterikatan masyarakat terhadap negara.\nPilihan C kurang tepat karena pemerataan pembangunan merupakan upaya mengurangi kesenjangan antarwilayah, tetapi tidak secara langsung menjawab persoalan melemahnya keterikatan masyarakat terhadap kesepakatan kebangsaan.\nPilihan D kurang tepat karena perundingan merupakan mekanisme penyelesaian konflik, tetapi tidak dengan sendirinya membangun keterlibatan masyarakat dalam kehidupan nasional secara berkelanjutan.\nPilihan E kurang tepat karena pemahaman sejarah dapat memperkuat wawasan kebangsaan, tetapi kesamaan pandangan mengenai sejarah belum tentu mencerminkan keterlibatan aktif masyarakat dalam menjaga keutuhan negara.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 8,
+    "ke": 8,
+    "dari": 30,
+    "soal": "Perkembangan media sosial membuat perdebatan mengenai isu sosial dan politik semakin terbuka. Namun, muncul kecenderungan sebagian pengguna hanya mengikuti akun yang memiliki pandangan serupa dan menghindari interaksi dengan kelompok yang berbeda latar belakang. Jika kebiasaan tersebut meluas, hambatan yang paling berpotensi muncul dalam penerapan Bhinneka Tunggal Ika adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Terbatasnya pertukaran informasi karena masyarakat menggunakan sumber rujukan yang berbeda.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Meningkatnya persaingan antarkelompok dalam mempertahankan pengaruh di ruang diskusi publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Terbentuknya lingkungan pergaulan tertutup yang membatasi interaksi dengan kelompok berbeda.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Beralihnya perhatian masyarakat pada persoalan kelompok dibandingkan kepentingan bersama.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menurunnya keterlibatan masyarakat dalam kegiatan sosial yang melibatkan berbagai kelompok.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan C tepat karena kebiasaan membatasi interaksi dengan orang yang memiliki pandangan atau latar belakang berbeda dapat membentuk lingkungan sosial yang tertutup. Kondisi tersebut mengurangi kesempatan masyarakat untuk saling memahami, menghargai perbedaan, dan membangun hubungan antarkelompok. Hal ini menjadi hambatan bagi penerapan Bhinneka Tunggal Ika yang menempatkan keberagaman sebagai bagian dari kehidupan bersama.\nPilihan A kurang tepat karena perbedaan sumber informasi tidak selalu menghambat hubungan antarkelompok selama masyarakat tetap terbuka untuk bertukar pandangan dan memeriksa informasi.\nPilihan B kurang tepat karena persaingan mempertahankan pengaruh dalam diskusi publik merupakan dinamika interaksi sosial, tetapi tidak selalu menyebabkan kelompok menghindari hubungan dengan pihak yang berbeda.\nPilihan D kurang tepat karena perhatian terhadap persoalan kelompok masing-masing tidak secara langsung menunjukkan penolakan terhadap keberagaman.\nPilihan E kurang tepat karena menurunnya keterlibatan dalam kegiatan sosial dapat disebabkan berbagai faktor, tidak selalu berkaitan dengan kecenderungan membatasi interaksi berdasarkan perbedaan pandangan.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 9,
+    "ke": 9,
+    "dari": 30,
+    "soal": "Unit pelayanan menerima keluhan masyarakat karena hasil pendataan penerima bantuan tidak sesuai dengan kondisi di lapangan. Setelah dilakukan pemeriksaan, ditemukan bahwa beberapa data telah diubah oleh petugas tanpa disertai catatan mengenai alasan dan sumber perubahannya. Sebagai ASN yang bertanggung jawab terhadap kualitas pelayanan, tindakan yang paling mencerminkan nilai akuntabilitas adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta petugas memperbaiki data yang keliru sebelum hasil pendataan disampaikan kepada masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menyusun laporan koreksi berdasarkan hasil pemeriksaan agar perubahan data dapat ditelusuri dan dipertanggungjawabkan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Mengadakan pemeriksaan ulang terhadap seluruh data untuk memastikan tidak ada penerima yang terlewat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menunda pengumuman hasil pendataan sampai seluruh petugas menyepakati daftar penerima bantuan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menginformasikan hasil pemeriksaan kepada pimpinan agar penanganan keluhan dapat segera ditindaklanjuti.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan B tepat karena akuntabilitas ASN menuntut setiap pelaksanaan tugas dan perubahan data memiliki dasar yang jelas serta dapat dipertanggungjawabkan. Penyusunan laporan koreksi berdasarkan hasil pemeriksaan menyediakan jejak dokumentasi mengenai perubahan yang dilakukan, sehingga proses pelayanan dapat ditelusuri, dievaluasi, dan diawasi. Hal ini mencerminkan tanggung jawab ASN dalam mengelola informasi publik secara transparan dan dapat dipertanggungjawabkan.\nPilihan A kurang tepat karena memperbaiki data memang diperlukan, tetapi tanpa dokumentasi mengenai alasan dan sumber perubahan, proses koreksi tetap tidak dapat ditelusuri secara memadai.\nPilihan C kurang tepat karena pemeriksaan ulang dapat meningkatkan ketepatan data, tetapi belum menjawab persoalan pertanggungjawaban atas perubahan yang sebelumnya dilakukan tanpa catatan.\nPilihan D kurang tepat karena kesepakatan seluruh petugas bukan dasar utama untuk menentukan kebenaran data maupun memastikan setiap perubahan dapat dipertanggungjawabkan.\nPilihan E kurang tepat karena penyampaian informasi kepada pimpinan merupakan bagian dari koordinasi, tetapi belum memastikan adanya dokumentasi dan penjelasan atas perubahan data yang ditemukan.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 10,
+    "ke": 10,
+    "dari": 30,
+    "soal": "Seorang ASN ditugaskan menyusun laporan hasil survei kepuasan masyarakat terhadap pelayanan administrasi. Hasil survei menunjukkan adanya penurunan penilaian pada beberapa aspek pelayanan. Sikap yang paling mencerminkan nilai akuntabilitas ASN dalam menyusun laporan tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menyajikan hasil survei berdasarkan aspek pelayanan dengan mengutamakan indikator yang memiliki tingkat kepuasan tertinggi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengelompokkan tanggapan masyarakat berdasarkan tingkat kepuasan untuk memudahkan pimpinan menentukan prioritas perbaikan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Membandingkan hasil survei dengan periode sebelumnya agar penurunan penilaian dapat diketahui berdasarkan perkembangannya.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Meminta petugas terkait memberikan klarifikasi sebelum hasil survei digunakan sebagai bahan penilaian kinerja pelayanan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyajikan seluruh hasil survei sesuai data yang diperoleh, termasuk penilaian negatif, sebagai dasar evaluasi pelayanan.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pilihan E tepat karena akuntabilitas ASN menuntut penyampaian informasi yang jujur, objektif, dan sesuai dengan kondisi sebenarnya. Laporan kinerja harus mencerminkan hasil pelaksanaan tugas secara utuh, bukan hanya informasi yang menguntungkan organisasi. Penyajian seluruh hasil survei memungkinkan pimpinan mengidentifikasi kekurangan pelayanan dan menetapkan perbaikan berdasarkan bukti yang dapat dipertanggungjawabkan.\nPilihan A kurang tepat karena penekanan pada indikator dengan kepuasan tertinggi dapat memberikan gambaran yang tidak utuh apabila aspek dengan penilaian rendah tidak disampaikan.\nPilihan B kurang tepat karena pengelompokan tanggapan memang membantu analisis, tetapi tidak menjamin seluruh informasi disajikan secara transparan dalam laporan.\nPilihan C kurang tepat karena perbandingan antarperiode dapat menunjukkan perkembangan kinerja, tetapi tidak menggantikan kewajiban menyampaikan hasil survei secara lengkap.\nPilihan D kurang tepat karena klarifikasi petugas dapat memberikan informasi tambahan, tetapi hasil survei masyarakat tetap harus disampaikan secara objektif tanpa bergantung pada persetujuan pihak yang dinilai.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 11,
+    "ke": 11,
+    "dari": 30,
+    "soal": "Mohammad Hatta dikenal sebagai tokoh yang menjunjung tinggi kesederhanaan dan kejujuran dalam kehidupan pribadi maupun ketika menjalankan tugas kenegaraan. Ia tetap menjaga prinsip tersebut meskipun memiliki kedudukan penting dalam pemerintahan. Apabila nilai keteladanan tersebut diterapkan oleh ASN dalam menjalankan pelayanan publik, perilaku yang paling mencerminkan integritas dan akuntabilitas adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan fasilitas kedinasan sesuai kebutuhan pekerjaan dan mencatat pemanfaatannya berdasarkan ketentuan yang berlaku.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menolak pemberian dari masyarakat setelah seluruh urusan pelayanan selesai dilaksanakan tanpa meminta imbalan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menyelesaikan pekerjaan sesuai target yang ditetapkan agar penilaian kinerja tetap memenuhi standar organisasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengutamakan kepentingan masyarakat ketika menentukan prioritas pelayanan dibandingkan kepentingan pribadi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Menyampaikan hasil pelaksanaan tugas secara terbuka, termasuk penggunaan sumber daya dan kendala yang terjadi.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pilihan E tepat karena keteladanan Mohammad Hatta dalam menjunjung kejujuran dan kesederhanaan mencerminkan pentingnya mempertanggungjawabkan setiap tindakan dan penggunaan amanah. Dalam konteks ASN, nilai tersebut diwujudkan melalui keterbukaan dalam melaporkan hasil pekerjaan, penggunaan sumber daya, serta kendala yang dihadapi. Dengan demikian, pelaksanaan tugas dapat dinilai secara objektif dan dipertanggungjawabkan kepada masyarakat maupun organisasi.\nPilihan A kurang tepat karena penggunaan fasilitas sesuai ketentuan merupakan bentuk kepatuhan terhadap aturan, tetapi belum mencakup keterbukaan pertanggungjawaban atas keseluruhan pelaksanaan tugas.\nPilihan B kurang tepat karena menolak pemberian merupakan bentuk integritas dalam menghindari gratifikasi, tetapi tidak secara langsung menggambarkan pertanggungjawaban atas hasil pekerjaan.\nPilihan C kurang tepat karena pencapaian target merupakan bagian dari kinerja, tetapi pemenuhan standar organisasi tidak dengan sendirinya menunjukkan keterbukaan dan pertanggungjawaban.\nPilihan D kurang tepat karena mengutamakan kepentingan masyarakat mencerminkan orientasi pelayanan, tetapi belum secara khusus menunjukkan pertanggungjawaban atas pelaksanaan tugas dan penggunaan sumber daya.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 12,
+    "ke": 12,
+    "dari": 30,
+    "soal": "Penggunaan kecerdasan buatan (AI) dalam penyusunan dokumen pemerintahan semakin berkembang. Seorang PNS diminta menyiapkan bahan laporan untuk kegiatan instansi. Ia menemukan bahwa beberapa rekan menggunakan aplikasi AI untuk menghasilkan data pendukung, tetapi tidak memeriksa kembali informasi yang dihasilkan. Sikap yang paling mencerminkan penerapan Kode Etik PNS dalam situasi tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menggunakan hasil AI sebagai bahan awal dengan menyesuaikan isi laporan berdasarkan kebutuhan unit kerja.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Membandingkan hasil dari beberapa aplikasi AI untuk memperoleh informasi yang memiliki kesesuaian paling tinggi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meminta rekan yang lebih berpengalaman meninjau hasil AI sebelum informasi tersebut dimasukkan ke dalam laporan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menelaah kesesuaian informasi yang dihasilkan AI dengan konteks dan kebutuhan penyusunan laporan kedinasan.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Menggunakan informasi AI yang sesuai dengan dokumen terdahulu agar penyusunan laporan tetap konsisten.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan D tepat karena mencerminkan nilai integritas berupa tanggung jawab, yaitu kesediaan menjalankan tugas secara sungguh-sungguh dan mempertimbangkan dampak dari setiap tindakan. PNS harus bertanggung jawab atas informasi yang digunakan dalam dokumen kedinasan, termasuk menelaah kesesuaiannya dengan konteks pekerjaan sebelum dijadikan bahan laporan. Sikap tersebut juga mencerminkan profesionalisme dalam memanfaatkan teknologi untuk mendukung pelaksanaan tugas.\nPilihan A kurang tepat karena penyesuaian isi laporan berdasarkan kebutuhan unit kerja belum tentu menjamin bahwa informasi yang digunakan sesuai dengan kondisi sebenarnya.\nPilihan B kurang tepat karena kesesuaian hasil dari beberapa aplikasi AI tidak selalu menunjukkan bahwa informasi tersebut dapat dipercaya.\nPilihan C kurang tepat karena peninjauan oleh rekan kerja dapat membantu proses penyusunan laporan, tetapi tanggung jawab untuk menelaah informasi tetap melekat pada PNS yang menggunakannya.\nPilihan E kurang tepat karena kesesuaian dengan dokumen terdahulu belum tentu menjamin bahwa informasi tersebut masih relevan dengan kondisi saat ini.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 13,
+    "ke": 13,
+    "dari": 30,
+    "soal": "Sebuah instansi menerima tawaran dari perusahaan swasta untuk menjadi sponsor kegiatan seminar nasional. Perusahaan tersebut bersedia menanggung sebagian biaya kegiatan, tetapi meminta agar salah satu pejabat instansi memberikan sambutan khusus yang mempromosikan produknya. Panitia menilai tawaran tersebut dapat membantu pembiayaan kegiatan. Sikap yang paling tepat dalam menghadapi situasi tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Meminta perusahaan menyampaikan penawaran tertulis untuk ditelaah pimpinan sebelum kerja sama disepakati.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Menerima tawaran sponsor dengan membatasi durasi promosi agar tidak mendominasi rangkaian acara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menyetujui kerja sama dengan membatasi keterlibatan perusahaan dalam penentuan narasumber dan materi seminar.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengarahkan panitia mencari sponsor lain yang bersedia mendukung kegiatan tanpa mengajukan persyaratan khusus.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Membahas tawaran bersama panitia untuk menentukan bentuk kerja sama yang sesuai dengan tujuan kegiatan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A tepat karena mencerminkan akuntabilitas dan etika dalam mengelola kegiatan instansi, yaitu memastikan setiap bentuk kerja sama memiliki dasar yang jelas dan dapat dipertanggungjawabkan. Tawaran dari pihak swasta perlu ditelaah secara transparan, terutama apabila disertai persyaratan yang berpotensi memengaruhi independensi instansi. Pelibatan pimpinan dalam proses pertimbangan juga membantu memastikan keputusan diambil sesuai kewenangan dan ketentuan yang berlaku.\nPilihan B kurang tepat karena pembatasan durasi promosi belum menyelesaikan persoalan mengenai persyaratan yang diajukan oleh sponsor.\nPilihan C kurang tepat karena pembatasan keterlibatan perusahaan belum tentu menghilangkan potensi konflik kepentingan dalam kerja sama.\nPilihan D kurang tepat karena mencari sponsor pengganti belum menjawab kebutuhan untuk menilai tawaran berdasarkan ketentuan yang berlaku.\nPilihan E kurang tepat karena pembahasan internal belum cukup untuk memastikan keputusan kerja sama sesuai mekanisme dan kewenangan yang berlaku.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 14,
+    "ke": 14,
+    "dari": 30,
+    "soal": "Perhatikan pernyataan-pernyataan berikut ini!\nMenyampaikan hasil evaluasi kegiatan kepada pimpinan meskipun terdapat kekurangan dalam pelaksanaannya.\nMemberikan kesempatan kepada seluruh penyedia barang untuk mengikuti proses pengadaan sesuai ketentuan.\nMenyesuaikan catatan penggunaan anggaran agar selaras dengan rencana awal yang telah disetujui.\nMenyimpan dokumen pertanggungjawaban kegiatan agar hanya dapat diakses oleh panitia inti.\nMenetapkan pembagian tugas berdasarkan kompetensi dan tanggung jawab masing-masing anggota panitia.\nBerdasarkan pernyataan di atas, tindakan yang mencerminkan akuntabilitas dan etika dalam mengelola pelaksanaan kegiatan instansi ditunjukkan oleh nomor ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "1), 2), dan 3)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "1), 2), dan 5)",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "1), 3), dan 4)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "2), 3), dan 5)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "2), 4), dan 5)",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan B tepat karena pernyataan 1), 2), dan 5) mencerminkan akuntabilitas serta etika dalam mengelola kegiatan instansi. Penyampaian hasil evaluasi secara terbuka menunjukkan tanggung jawab terhadap pelaksanaan kegiatan, sedangkan pemberian kesempatan yang setara dalam proses pengadaan mencerminkan prinsip keadilan. Pembagian tugas berdasarkan kompetensi juga mendukung pelaksanaan kegiatan yang profesional dan dapat dipertanggungjawabkan.\nPernyataan 1) benar karena kekurangan dalam pelaksanaan kegiatan tetap perlu disampaikan sebagai bagian dari pertanggungjawaban.\nPernyataan 2) benar karena proses pengadaan harus memberikan kesempatan yang adil kepada penyedia sesuai ketentuan.\nPernyataan 3) salah karena catatan penggunaan anggaran harus menggambarkan realisasi sebenarnya, bukan disesuaikan agar terlihat sama dengan rencana.\nPernyataan 4) salah karena dokumen pertanggungjawaban harus dapat diakses oleh pihak yang berwenang untuk kepentingan pemeriksaan.\nPernyataan 5) benar karena pembagian tugas berdasarkan kompetensi dan tanggung jawab mendukung efektivitas serta profesionalisme kerja panitia.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 15,
+    "ke": 15,
+    "dari": 30,
+    "soal": "Kemajuan suatu negara tidak hanya ditentukan oleh kebijakan pemerintah, tetapi juga oleh kesediaan warga negaranya mengambil bagian dalam menghadapi berbagai persoalan bersama. Hal tersebut terlihat ketika sekelompok pemuda dengan latar belakang keahlian berbeda secara sukarela terlibat dalam program pemulihan wilayah yang terdampak bencana. Mereka mengatur bantuan, memperbaiki sarana umum, dan membantu masyarakat kembali menjalankan aktivitas sehari-hari. Nilai nasionalisme yang paling menonjol dari tindakan tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Rela berkorban karena kepentingan bersama ditempatkan di atas kenyamanan pribadi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Cinta tanah air karena kepedulian diwujudkan melalui perhatian terhadap kondisi lingkungan nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Patriotisme karena semangat pengabdian diwujudkan melalui tindakan nyata untuk kepentingan bangsa.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Kesadaran berbangsa dan bernegara karena keterlibatan masyarakat menunjukkan pemahaman terhadap tanggung jawab sosial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Persatuan nasional karena perbedaan latar belakang tidak menghalangi kerja sama dalam menyelesaikan persoalan bersama.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan C tepat karena patriotisme merupakan semangat untuk mengabdi dan memberikan kontribusi bagi bangsa dan negara. Keterlibatan para pemuda dalam pemulihan wilayah menunjukkan bahwa rasa kebangsaan tidak berhenti pada sikap atau perasaan, tetapi diwujudkan melalui tindakan yang bermanfaat bagi masyarakat. Pengabdian tersebut juga dapat dilakukan oleh setiap warga negara sesuai kemampuan dan bidang keahliannya.\nPilihan A kurang tepat karena kesediaan meninggalkan kenyamanan pribadi memang menunjukkan pengorbanan, tetapi inti tindakan dalam narasi lebih menonjolkan semangat pengabdian bagi kepentingan bangsa.\nPilihan B kurang tepat karena kepedulian terhadap kondisi lingkungan merupakan bagian dari kecintaan terhadap tanah air, tetapi belum sepenuhnya menggambarkan semangat pengabdian yang menjadi fokus tindakan tersebut.\nPilihan D kurang tepat karena pemahaman terhadap tanggung jawab sosial merupakan bentuk kesadaran kewarganegaraan, tetapi tidak secara khusus menekankan semangat pengabdian.\nPilihan E kurang tepat karena kerja sama antarpemuda dengan latar belakang berbeda memang memperkuat persatuan, tetapi hal tersebut lebih merupakan cara mereka bekerja daripada nilai utama yang ditunjukkan.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 16,
+    "ke": 16,
+    "dari": 30,
+    "soal": "Pada masa awal kemerdekaan, Indonesia belum memiliki sistem pemerintahan dan perangkat negara yang sepenuhnya mapan. Di tengah keterbatasan tersebut, para tokoh bangsa berupaya membangun lembaga pemerintahan serta menyatukan berbagai kekuatan politik agar negara yang baru merdeka dapat berjalan. Makna nasionalisme yang tercermin dari upaya tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengutamakan kesamaan pandangan politik sebagai dasar pembentukan pemerintahan nasional.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Menempatkan kepentingan mempertahankan kekuasaan negara di atas aspirasi kelompok masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mengembangkan kesadaran bahwa kemerdekaan harus diikuti tanggung jawab membangun kehidupan bernegara.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mengutamakan pembentukan pemerintahan yang kuat sebelum membuka ruang partisipasi masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memusatkan perhatian pada pengakuan internasional agar kedudukan Indonesia semakin diperhitungkan.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan C tepat karena nasionalisme pada masa awal kemerdekaan tidak hanya diwujudkan melalui perjuangan memperoleh kemerdekaan, tetapi juga melalui tanggung jawab bersama untuk membangun negara. Pembentukan lembaga pemerintahan dan upaya menyatukan kekuatan bangsa menunjukkan kesadaran bahwa kemerdekaan perlu diisi dengan penyelenggaraan kehidupan bernegara yang teratur dan berlandaskan kepentingan nasional.\nPilihan A kurang tepat karena persatuan bangsa tidak mensyaratkan kesamaan pandangan politik, melainkan kemampuan mengelola perbedaan untuk mencapai tujuan bersama.\nPilihan B kurang tepat karena kepentingan mempertahankan negara tidak dapat dijadikan alasan untuk mengesampingkan aspirasi masyarakat.\nPilihan D kurang tepat karena pembangunan pemerintahan yang kuat tetap perlu disertai keterlibatan masyarakat dalam kehidupan bernegara.\nPilihan E kurang tepat karena pengakuan internasional memang penting, tetapi pembangunan kehidupan bernegara merupakan bagian yang tidak terpisahkan dari upaya mengisi kemerdekaan.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 17,
+    "ke": 17,
+    "dari": 30,
+    "soal": "Pada masa pergerakan nasional, perkembangan pendidikan melahirkan kelompok terpelajar yang mulai terlibat dalam organisasi modern. Mereka tidak hanya memperjuangkan kepentingan pendidikan, tetapi juga menggunakan surat kabar, diskusi, dan pertemuan organisasi untuk menyampaikan gagasan mengenai masa depan bangsa. Perubahan tersebut memberikan pengaruh penting terhadap perjuangan nasional karena ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Membuka ruang bagi masyarakat terdidik untuk memperoleh kedudukan dalam struktur pemerintahan kolonial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Memperluas penggunaan gagasan modern sebagai dasar untuk memperbaiki kehidupan sosial masyarakat pribumi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Mendorong terbentuknya kesadaran politik yang lebih luas melalui penyebaran gagasan dan komunikasi antarkelompok.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "Mengalihkan perhatian organisasi pergerakan dari persoalan sosial menuju tuntutan perubahan dalam pemerintahan kolonial.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memperkuat kemampuan kelompok terpelajar dalam mengelola organisasi sebagai sarana memperjuangkan kepentingan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan C tepat karena perkembangan pendidikan dan organisasi modern membantu menyebarkan gagasan kebangsaan kepada masyarakat yang lebih luas. Melalui surat kabar, diskusi, dan pertemuan, kaum terpelajar dapat membangun kesadaran mengenai kondisi bangsa serta pentingnya perubahan politik. Hal tersebut menjadi salah satu faktor berkembangnya nasionalisme modern yang kemudian memperkuat perjuangan menuju kemerdekaan.\nPilihan A kurang tepat karena peningkatan kesempatan memperoleh kedudukan dalam pemerintahan kolonial bukan tujuan utama perkembangan kesadaran nasional melalui organisasi pergerakan.\nPilihan B kurang tepat karena gagasan modern memang memengaruhi perubahan sosial, tetapi pengaruh yang dibahas dalam narasi lebih berkaitan dengan tumbuhnya kesadaran politik kebangsaan.\nPilihan D kurang tepat karena perjuangan organisasi pergerakan tidak sepenuhnya meninggalkan persoalan sosial, melainkan mengembangkan berbagai bidang perjuangan secara bersamaan.\nPilihan E kurang tepat karena kemampuan mengelola organisasi merupakan perkembangan penting, tetapi dampak yang lebih luas adalah penyebaran kesadaran politik kepada masyarakat.\nJadi, jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 18,
+    "ke": 18,
+    "dari": 30,
+    "soal": "Praktik korupsi dalam proses penerimaan pegawai masih ditemukan, misalnya melalui pemberian uang atau fasilitas kepada pihak tertentu agar seseorang memperoleh posisi yang diinginkan. Jika praktik semacam ini terus berlangsung, ancaman terhadap nasionalisme yang paling mungkin muncul adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menurunnya kepercayaan terhadap mekanisme seleksi sebagai sarana memperoleh pekerjaan di sektor publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Bergesernya orientasi masyarakat dari pengabdian kepada negara menuju pencarian keuntungan melalui jabatan publik.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Menurunnya penghargaan masyarakat terhadap profesi aparatur akibat penyimpangan dalam proses penerimaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Meningkatnya kecenderungan masyarakat menggunakan hubungan personal untuk memperoleh akses pekerjaan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Tumbuhnya rasa ketidakadilan akibat perbedaan perlakuan terhadap warga dalam memperoleh kesempatan yang sama.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pilihan E tepat karena korupsi dalam proses penerimaan pegawai merusak prinsip keadilan dan kesetaraan warga negara. Kesempatan yang seharusnya diperoleh berdasarkan kemampuan justru dipengaruhi oleh uang atau kedekatan dengan pihak tertentu. Jika praktik tersebut terus berlangsung, masyarakat dapat merasa bahwa hak dan kesempatan tidak diberikan secara adil. Kondisi ini berpotensi melemahkan rasa persatuan dan kepercayaan terhadap nilai-nilai kebangsaan.\nPilihan A kurang tepat karena menurunnya kepercayaan terhadap mekanisme seleksi lebih berkaitan dengan kredibilitas sistem penerimaan pegawai.\nPilihan B kurang tepat karena pergeseran orientasi pengabdian menunjukkan persoalan etika individu dalam memandang jabatan publik.\nPilihan C kurang tepat karena penurunan penghargaan terhadap profesi aparatur lebih berkaitan dengan citra pekerjaan dan lembaga pemerintahan.\nPilihan D kurang tepat karena kecenderungan menggunakan hubungan personal merupakan perubahan perilaku masyarakat dalam memperoleh pekerjaan, bukan dampak utama terhadap prinsip kesetaraan warga negara.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 19,
+    "ke": 19,
+    "dari": 30,
+    "soal": "Semangat nasionalisme yang berkembang sejak masa pergerakan kemerdekaan mendorong berbagai kelompok masyarakat untuk memperjuangkan tujuan bersama. Nilai tersebut masih dibutuhkan ketika Indonesia menghadapi persaingan ekonomi global, terutama saat kepentingan nasional berhadapan dengan kepentingan pihak luar. Pengaruh nasionalisme yang paling relevan dalam menghadapi kondisi tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mendorong bangsa Indonesia menentukan arah pembangunan berdasarkan kepentingan nasional tanpa menutup kerja sama dengan negara lain.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memperkuat kemampuan negara dalam mengurangi keterlibatan pihak asing pada sektor-sektor yang berkaitan dengan kebutuhan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Meningkatkan keberanian bangsa untuk mempertahankan kebijakan nasional meskipun menimbulkan perbedaan kepentingan dengan negara lain.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengarahkan masyarakat untuk mengutamakan pemanfaatan sumber daya dalam negeri dibandingkan pilihan yang berasal dari luar negeri.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Memperluas kemandirian bangsa melalui pengembangan kemampuan nasional agar mampu bersaing dalam hubungan ekonomi internasional.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A tepat karena nasionalisme mendorong bangsa Indonesia untuk menempatkan kepentingan nasional sebagai dasar dalam menentukan arah pembangunan dan kebijakan negara. Nilai ini merupakan kelanjutan dari semangat perjuangan kemerdekaan, yaitu keinginan untuk menentukan nasib sendiri tanpa berada di bawah kendali bangsa lain. Dalam perkembangan saat ini, nasionalisme tidak berarti menolak hubungan internasional, tetapi memastikan bahwa kerja sama dengan negara lain tetap mempertimbangkan kedaulatan dan kepentingan bangsa.\nPilihan B kurang tepat karena mengurangi keterlibatan pihak asing bukan satu-satunya bentuk mempertahankan kepentingan nasional. Kerja sama internasional tetap dapat dilakukan selama tidak merugikan bangsa.\nPilihan C kurang tepat karena keberanian mempertahankan kebijakan memang diperlukan, tetapi perbedaan kepentingan dengan negara lain tidak selalu harus menjadi ukuran keberhasilan nasionalisme.\nPilihan D kurang tepat karena mengutamakan sumber daya dalam negeri secara mutlak dapat mengabaikan manfaat pertukaran dan kerja sama internasional.\nPilihan E kurang tepat karena peningkatan kemampuan nasional merupakan bagian penting dari pembangunan, tetapi belum secara langsung menekankan prinsip kemandirian dalam menentukan kepentingan dan arah bangsa.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 20,
+    "ke": 20,
+    "dari": 30,
+    "soal": "Perkembangan industri kreatif Indonesia membuat karya lokal semakin dikenal di pasar internasional. Namun, sebagian pelaku usaha mulai menyesuaikan seluruh identitas produknya dengan tren luar negeri agar lebih mudah diterima konsumen global, termasuk menghilangkan unsur budaya lokal yang menjadi ciri khas produknya. Sikap yang paling mencerminkan nasionalisme dalam menghadapi kondisi tersebut adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mengembangkan produk dengan standar pasar internasional tanpa menghilangkan karakter dan identitas budaya Indonesia.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "Memprioritaskan penggunaan unsur budaya nasional agar produk lokal memiliki pembeda dari produk negara lain.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperluas pemasaran produk lokal melalui kerja sama dengan pelaku industri kreatif dari berbagai negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mempertahankan ciri khas produk tradisional agar tidak mengalami perubahan akibat perkembangan selera konsumen.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan daya saing produk nasional melalui penggunaan teknologi dan strategi pemasaran yang mengikuti perkembangan global.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan A tepat karena nasionalisme pada era modern tidak berarti menolak pengaruh dan perkembangan dari luar negeri, melainkan mampu beradaptasi tanpa kehilangan jati diri bangsa. Pengembangan produk dengan standar internasional yang tetap mempertahankan karakter budaya Indonesia menunjukkan kebanggaan terhadap identitas nasional sekaligus kemampuan untuk bersaing secara global.\nPilihan B kurang tepat karena penggunaan unsur budaya nasional memang dapat memperkuat identitas produk, tetapi tidak berarti seluruh pengembangan produk harus selalu mengutamakan unsur tersebut.\nPilihan C kurang tepat karena kerja sama internasional merupakan strategi pengembangan usaha, tetapi belum secara langsung menunjukkan upaya mempertahankan identitas nasional.\nPilihan D kurang tepat karena mempertahankan ciri khas produk tidak harus berarti menolak perubahan dan inovasi yang dibutuhkan untuk mengikuti perkembangan zaman.\nPilihan E kurang tepat karena peningkatan daya saing melalui teknologi dan pemasaran merupakan langkah strategis, tetapi belum mempertimbangkan pelestarian identitas nasional dalam proses pengembangannya.\nJadi, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 21,
+    "ke": 21,
+    "dari": 30,
+    "soal": "Indonesia memiliki kekayaan budaya yang beragam dan sebagian di antaranya mulai diklaim sebagai warisan budaya negara lain. Kondisi tersebut memunculkan perdebatan mengenai cara terbaik melindungi warisan budaya nasional di tengah hubungan antarnegara yang semakin terbuka. Jika dikaitkan dengan nilai bela negara, pendekatan yang paling tepat adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Memperkuat pengakuan internasional terhadap warisan budaya melalui dokumentasi dan pencatatan resmi agar kepemilikannya memiliki dasar yang jelas.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengembangkan pendidikan budaya kepada generasi muda melalui pengenalan sejarah, praktik tradisi, dan keterlibatan masyarakat dalam pelestariannya.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Memprioritaskan perlindungan hukum terhadap warisan budaya yang berpotensi dikomersialkan oleh pihak asing tanpa izin.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Memperluas promosi budaya nasional melalui kegiatan diplomasi dan kerja sama dengan komunitas budaya di berbagai negara.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan dukungan terhadap pelaku budaya lokal agar tradisi daerah tetap memiliki nilai ekonomi dan daya tarik bagi masyarakat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan B tepat karena nilai cinta tanah air dalam bela negara diwujudkan melalui kepedulian untuk mengenal, menghargai, dan melestarikan identitas bangsa. Pengenalan budaya kepada generasi muda tidak hanya menjaga keberlanjutan tradisi, tetapi juga membangun kesadaran bahwa warisan budaya merupakan bagian dari jati diri nasional yang perlu dijaga lintas generasi.\nPilihan A kurang tepat karena pencatatan resmi membantu memperkuat pengakuan terhadap warisan budaya, tetapi lebih berfokus pada aspek administrasi dan perlindungan secara formal.\nPilihan C kurang tepat karena perlindungan hukum diperlukan untuk mencegah penyalahgunaan warisan budaya, tetapi belum secara langsung menjamin keberlanjutan praktik budaya dalam kehidupan masyarakat.\nPilihan D kurang tepat karena diplomasi budaya dapat memperkuat posisi Indonesia di tingkat internasional, tetapi pengenalan budaya ke luar negeri tidak otomatis menjamin pewarisan nilai budaya kepada generasi berikutnya.\nPilihan E kurang tepat karena dukungan ekonomi dapat membantu keberlangsungan pelaku budaya, tetapi pelestarian budaya tidak semata-mata bergantung pada nilai komersialnya.\nJadi, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 22,
+    "ke": 22,
+    "dari": 30,
+    "soal": "Perubahan pola konsumsi masyarakat dalam beberapa tahun terakhir turut memengaruhi jumlah sampah yang dihasilkan. Penggunaan kemasan sekali pakai meningkat seiring berkembangnya layanan pesan antar dan perdagangan elektronik. Kondisi tersebut menjadi salah satu tantangan dalam menjaga kualitas lingkungan hidup di Indonesia.\nBerdasarkan informasi tersebut, pemahaman nilai bela negara yang paling relevan adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Kesediaan menempatkan kepentingan bersama di atas kepentingan pribadi dalam kehidupan bermasyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Kesadaran bahwa kemajuan bangsa perlu didukung oleh penguasaan ilmu pengetahuan dan teknologi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Keyakinan bahwa perbedaan kondisi sosial merupakan bagian dari dinamika kehidupan berbangsa.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Tanggung jawab warga negara dalam menjaga keberlangsungan kehidupan dan lingkungan bagi generasi mendatang.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Komitmen untuk mempertahankan kebudayaan nasional di tengah perubahan pola kehidupan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan D tepat karena bela negara tidak hanya berkaitan dengan pertahanan dan keamanan, tetapi juga mencakup tanggung jawab warga negara dalam menjaga keberlangsungan kehidupan bangsa. Lingkungan yang sehat merupakan salah satu modal penting bagi kesejahteraan masyarakat dan generasi mendatang. Kesadaran menjaga lingkungan mencerminkan kepedulian terhadap tanah air serta tanggung jawab dalam mempertahankan kualitas kehidupan nasional.\nPilihan A kurang tepat karena mengutamakan kepentingan bersama merupakan sikap positif, tetapi pernyataan tersebut lebih menekankan hubungan antara kepentingan individu dan masyarakat.\nPilihan B kurang tepat karena penguasaan ilmu pengetahuan dan teknologi mendukung kemajuan bangsa, tetapi tidak secara khusus berkaitan dengan persoalan keberlanjutan lingkungan.\nPilihan C kurang tepat karena penerimaan terhadap perbedaan sosial merupakan bagian dari kehidupan yang beragam, tetapi tidak menjadi pokok persoalan dalam informasi tersebut.\nPilihan E kurang tepat karena pelestarian kebudayaan penting untuk menjaga identitas nasional, tetapi tidak berkaitan langsung dengan tantangan lingkungan yang dibahas.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 23,
+    "ke": 23,
+    "dari": 30,
+    "soal": "Perubahan sistem pelayanan publik mendorong berbagai instansi memanfaatkan teknologi digital untuk mempercepat proses administrasi. Namun, tidak semua kelompok masyarakat memiliki akses perangkat dan kemampuan digital yang setara. Kondisi ini menimbulkan tantangan dalam memastikan manfaat kemajuan teknologi dapat dirasakan secara luas.\nSituasi tersebut dapat dikaitkan dengan salah satu wujud bela negara, yaitu ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Menjaga kesinambungan pembangunan dengan mendukung penerapan inovasi pada berbagai sektor kehidupan.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mengembangkan kemandirian bangsa melalui peningkatan kemampuan dalam memanfaatkan teknologi modern.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperkuat persatuan nasional dengan membangun kesamaan akses terhadap perkembangan informasi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Menempatkan kepentingan seluruh warga sebagai pertimbangan dalam mewujudkan kemajuan bangsa.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan daya saing nasional melalui penyesuaian masyarakat terhadap perubahan teknologi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Pilihan D tepat karena bela negara juga diwujudkan melalui kepedulian terhadap kepentingan seluruh warga negara dalam proses pembangunan. Kemajuan tidak semestinya hanya dinikmati oleh kelompok yang memiliki sumber daya lebih baik, tetapi perlu mempertimbangkan kondisi masyarakat secara menyeluruh. Orientasi tersebut mencerminkan kesadaran berbangsa dan bernegara serta tanggung jawab untuk mewujudkan kehidupan nasional yang berkeadilan.\nPilihan A kurang tepat karena kesinambungan pembangunan memang penting, tetapi dukungan terhadap inovasi belum tentu mempertimbangkan kelompok yang menghadapi keterbatasan akses.\nPilihan B kurang tepat karena kemandirian teknologi merupakan bagian dari upaya memajukan bangsa, tetapi lebih berorientasi pada penguasaan kemampuan daripada pemerataan manfaat.\nPilihan C kurang tepat karena kesamaan akses informasi dapat memperkuat hubungan antarmasyarakat, tetapi tidak sepenuhnya mencakup persoalan pemerataan manfaat pembangunan.\nPilihan E kurang tepat karena peningkatan daya saing diperlukan dalam menghadapi perubahan, tetapi penyesuaian teknologi saja belum menjamin seluruh warga memperoleh manfaat yang setara.\nJadi, jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 24,
+    "ke": 24,
+    "dari": 30,
+    "soal": "Perkembangan ilmu pengetahuan dan teknologi membuat sejumlah pekerjaan yang sebelumnya dilakukan manusia mulai digantikan oleh sistem otomatis. Perubahan ini menimbulkan kekhawatiran mengenai kesiapan tenaga kerja nasional dalam menghadapi persaingan dan perubahan kebutuhan dunia kerja.\nBerdasarkan fenomena tersebut, sikap yang mencerminkan nilai bela negara adalah ....",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Mempertahankan keterampilan yang telah dikuasai agar tenaga kerja tetap memiliki keahlian khusus.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Mendorong penggunaan teknologi nasional untuk mengurangi ketergantungan terhadap produk luar negeri.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "Memperkuat perlindungan tenaga kerja agar perubahan teknologi tidak mengurangi kesejahteraan masyarakat.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Mengutamakan pemerataan kesempatan kerja agar seluruh kelompok masyarakat memperoleh akses ekonomi.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Meningkatkan kemampuan diri secara berkelanjutan agar dapat berkontribusi menghadapi tantangan bangsa.",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Pilihan E tepat karena kemampuan awal bela negara tidak hanya berkaitan dengan kesiapan fisik, tetapi juga kesiapan mental, pengetahuan, dan keterampilan dalam menghadapi berbagai tantangan. Meningkatkan kapasitas diri secara berkelanjutan merupakan bentuk tanggung jawab warga negara untuk mendukung kemajuan dan ketahanan bangsa. Kontribusi tersebut dapat diwujudkan melalui kompetensi yang dimiliki dalam bidang pekerjaan masing-masing.\nPilihan A kurang tepat karena mempertahankan keterampilan tertentu dapat menjaga keahlian, tetapi tidak cukup untuk menghadapi perubahan kebutuhan dan perkembangan teknologi.\nPilihan B kurang tepat karena pengembangan teknologi nasional dapat memperkuat kemandirian bangsa, tetapi tidak secara langsung menggambarkan kesiapan individu dalam menghadapi perubahan.\nPilihan C kurang tepat karena perlindungan tenaga kerja merupakan bagian penting dari kebijakan kesejahteraan, tetapi lebih menekankan tanggung jawab penyelenggara negara.\nPilihan D kurang tepat karena pemerataan kesempatan kerja mendukung keadilan sosial, tetapi tidak secara khusus menunjukkan kesiapan warga negara dalam menghadapi tantangan.\nJadi, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 25,
+    "ke": 25,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) Indonesia masih darurat femisida. (2) .... (3) Sebagian besar dari angka ini pun hanya merupakan kasus yang telah terpublikasi di media massa, belum kasus yang tidak diberitakan atau belum terungkap. (4) Femisida merupakan pembunuhan seorang perempuan yang dilakukan oleh laki-laki. (5) Tindakan ini umumnya dilatarbelakangi oleh rasa benci atau dendam terhadap perempuan. (6) Namun, femisida juga tidak jarang terjadi karena pelaku memiliki rasa kepemilikan yang berlebih pada perempuan sehingga pelaku menganggap bahwa ia boleh bertindak sesukanya pada perempuan tersebut. (7) Menurut Komnas Perempuan, femisida merupakan produk budaya patriarkis atau misoginis dan hal ini bisa terjadi baik di ranah privat, komunitas, maupun negara. (8) Oleh sebab itulah, Komnas Perempuan, dalam Siaran Pers Komnas Perempuan tentang Femisida pada tahun 2020, menyatakan bahwa femisida berbeda dari pembunuhan biasa karena tindakan ini mengandung aspek ketidaksetaraan gender, dominasi, agresi, atau opresi.\n(9) Hampir semua kasus femisida yang terjadi di Indonesia yaitu femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya). (10) Hal ini menjadi sebuah ironi karena umumnya, perempuan seharusnya bisa merasa aman dengan orang-orang tersebut, terutama  suami atau pacarnya. (11) Oleh sebab itu, Komisioner Komnas Perempuan, Siti Aminah Tardi, mengharapkan negara untuk segera membangun mekanisme pencegahan agar kekerasan dalam relasi personal ini tidak berakhir dengan kematian dan mengingatkan bahwa relasi pernikahan dan pacaran bisa menjadi salah satu relasi yang tidak aman bagi perempuan.\nKalimat yang memiliki pola dasar yang sama dengan kalimat (6) adalah ...",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Ada mitos yang mengatakan bahwa memberikan sepatu kepada pasangan bisa membuat hubungan putus.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "Warna sepatu dapat memudar apabila sepatu sering dijemur di bawah sinar matahari secara langsung.",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "Orang yang sering mengenakan high heels berpeluang mengalami masalah kesehatan di kaki dan punggung.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "Sol sepatu lari biasanya dibuat lebih tebal agar bisa mengurangi risiko benturan di persendian kaki ketika penggunanya sedang berlari.",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "Jika orang menjemur sepatunya terlalu lama di bawah sinar matahari secara langsung, lem pada sepatunya bisa menjadi tidak rekat lagi.",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Soal menanyakan pola dasar kalimat. Pola kalimat ditentukan oleh unsur-unsur yang membentuk kalimat tersebut, mulai dari subjek (S), predikat (P), objek (O), pelengkap (Pel), dan keterangan (K). Sementara itu, pola dasar dibentuk dari unsur yang wajib ada dalam kalimat, yaitu subjek dan predikat. Objek dan/atau pelengkap juga dapat menjadi pola dasar apabila dibutuhkan oleh predikatnya. Sementara itu, unsur keterangan tidak termasuk ke dalam pola dasar.\nPerhatikan analisis unsur kalimat pada kalimat (6) berikut!\nNamun (Konj), femisida (S) juga tidak jarang terjadi (P) karena pelaku memiliki rasa kepemilikan yang berlebih pada perempuan (K) sehingga pelaku menganggap bahwa ia boleh bertindak sesukanya pada perempuan tersebut (K).\nStruktur kalimat (6) adalah Konj-S-P-K-K. Pola dasarnya adalah S-P. Berikut adalah analisis struktur kalimat di kelima opsi.\nPilihan jawaban A\nAda (P) mitos yang mengatakan bahwa memberikan sepatu kepada pasangan bisa membuat hubungan putus (S). Pola dasar kalimatnya adalah P-S.\nPilihan jawaban B\nWarna sepatu (S) dapat memudar (P) apabila sepatu sering dijemur di bawah sinar matahari secara langsung (K). Pola dasar kalimatnya adalah S-P.\nPilihan jawaban C\nOrang yang sering mengenakan high heels (S) berpeluang (P) mengalami masalah kesehatan di kaki dan punggung (Pel). Pola dasar kalimatnya adalah S-P-Pel.\nPilihan jawaban D\nSol sepatu lari (S) biasanya (K) dibuat (P) lebih tebal (Pel) agar bisa mengurangi risiko benturan di persendian kaki (K) ketika penggunanya sedang berlari (K). Pola dasar kalimatnya adalah S-P-Pel.\nPilihan jawaban E\nJika orang menjemur sepatunya terlalu lama di bawah sinar matahari secara langsung (K), lem pada sepatunya (S) bisa menjadi (P) tidak rekat lagi (Pel). Pola dasar kalimatnya adalah S-P-Pel.\nJadi, pilihan jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 26,
+    "ke": 26,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) Indonesia masih darurat femisida. (2) …. (3) Sebagian besar dari angka ini pun hanya merupakan kasus yang telah terpublikasi di media massa, belum kasus yang tidak diberitakan atau belum terungkap. (4) Femisida merupakan pembunuhan seorang perempuan yang dilakukan oleh laki-laki. (5) Tindakan ini umumnya dilatarbelakangi oleh rasa benci atau dendam terhadap perempuan. (6) Namun, femisida juga tidak jarang terjadi karena pelaku memiliki rasa kepemilikan yang berlebih pada perempuan sehingga pelaku menganggap bahwa ia boleh bertindak sesukanya pada perempuan tersebut. (7) Menurut Komnas Perempuan, femisida merupakan produk budaya patriarkis atau misoginis dan hal ini bisa terjadi baik di ranah privat, komunitas, maupun negara. (8) Oleh sebab itulah, Komnas Perempuan, dalam Siaran Pers Komnas Perempuan tentang Femisida pada tahun 2020, menyatakan bahwa femisida berbeda dari pembunuhan biasa karena tindakan ini mengandung aspek ketidaksetaraan gender, dominasi, agresi, atau opresi.\n(9) Hampir semua kasus femisida yang terjadi di Indonesia yaitu femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya). (10) Hal ini menjadi sebuah ironi karena umumnya, perempuan seharusnya bisa merasa aman dengan orang-orang tersebut, terutama  suami atau pacarnya. (11) Oleh sebab itu, Komisioner Komnas Perempuan, Siti Aminah Tardi, mengharapkan negara untuk segera membangun mekanisme pencegahan agar kekerasan dalam relasi personal ini tidak berakhir dengan kematian dan mengingatkan bahwa relasi pernikahan dan pacaran bisa menjadi salah satu relasi yang tidak aman bagi perempuan.\nKata yang dapat menggantikan kata intim pada kalimat (9) adalah ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "akur",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "baik",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "personal",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "rapat",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "E",
+        "teks": "sah",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Soal menanyakan kata atau frasa yang bisa digunakan untuk menggantikan kata intim yang terdapat pada kalimat (9). Oleh sebab itu, soal ini berkaitan dengan sinonim, yakni hubungan makna yang mirip atau sama antara satu kata dengan kata lainnya.\nKata intim terdapat pada kalimat (9), yakni Hampir semua kasus femisida yang terjadi di Indonesia yaitu femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya). Dalam Kamus Besar Bahasa Indonesia (KBBI), kata intim bermakna ‘akrab; karib; rapat’.\nBerdasarkan penjelasan di atas, kata intim pada kalimat (9) dapat digantikan dengan kata rapat. Sementara itu, opsi jawaban A, B, C, dan E salah karena kata akur, baik, personal, dan sah tidak bersinonim dengan kata intim.\nJadi, pilihan jawaban yang tepat adalah D.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 27,
+    "ke": 27,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) Indonesia masih darurat femisida. (2) …. (3) Sebagian besar dari angka ini pun hanya merupakan kasus yang telah terpublikasi di media massa, belum kasus yang tidak diberitakan atau belum terungkap. (4) Femisida merupakan pembunuhan seorang perempuan yang dilakukan oleh laki-laki. (5) Tindakan ini umumnya dilatarbelakangi oleh rasa benci atau dendam terhadap perempuan. (6) Namun, femisida juga tidak jarang terjadi karena pelaku memiliki rasa kepemilikan yang berlebih pada perempuan sehingga pelaku menganggap bahwa ia boleh bertindak sesukanya pada perempuan tersebut. (7) Menurut Komnas Perempuan, femisida merupakan produk budaya patriarkis atau misoginis dan hal ini bisa terjadi baik di ranah privat, komunitas, maupun negara. (8) Oleh sebab itulah, Komnas Perempuan, dalam Siaran Pers Komnas Perempuan tentang Femisida pada tahun 2020, menyatakan bahwa femisida berbeda dari pembunuhan biasa karena tindakan ini mengandung aspek ketidaksetaraan gender, dominasi, agresi, atau opresi.\n(9) Hampir semua kasus femisida yang terjadi di Indonesia yaitu femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya). (10) Hal ini menjadi sebuah ironi karena umumnya, perempuan seharusnya bisa merasa aman dengan orang-orang tersebut, terutama  suami atau pacarnya. (11) Oleh sebab itu, Komisioner Komnas Perempuan, Siti Aminah Tardi, mengharapkan negara untuk segera membangun mekanisme pencegahan agar kekerasan dalam relasi personal ini tidak berakhir dengan kematian dan mengingatkan bahwa relasi pernikahan dan pacaran bisa menjadi salah satu relasi yang tidak aman bagi perempuan.\nKalimat yang tidak efektif pada teks di atas adalah ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "kalimat (7)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "kalimat (8)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "kalimat (9)",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "D",
+        "teks": "kalimat (10)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "kalimat (11)",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Sebuah kalimat harus efektif agar tujuannya dapat tersampaikan pada pembaca dengan baik. Untuk dikatakan efektif, sebuah kalimat harus memenuhi syarat kalimat efektif, yaitu kelengkapan dan ketepatan struktur, kelogisan, kehematan, kecermatan, dan kesejajaran kalimat.\nKalimat yang tidak efektif pada pilihan jawaban terdapat pada kalimat (9) yang berbunyi Hampir semua kasus femisida yang terjadi di Indonesia (S) yaitu femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya) (K).\nKalimat tersebut menjadi tidak efektif karena struktur kalimatnya tidak lengkap Suatu kalimat yang efektif minimal harus terdiri atas unsur subjek dan predikat. Namun, kalimat (9) tidak memiliki unsur predikat sehingga kalimat tersebut menjadi tidak efektif. Untuk memperbaiki kalimat (9), kita bisa mengubah konjungsi subordinatif yaitu menjadi adalah sehingga setelah diperbaiki, struktur kalimat (9) berubah menjadi sebagai berikut.\nHampir semua kasus femisida yang terjadi di Indonesia (S) adalah (P) femisida intim (femisida yang dilakukan oleh laki-laki yang mempunyai hubungan yang intim dengan korban, seperti suami, pacar, atau mantannya) (Pel).\nSementara itu, pilihan jawaban A, B, D, dan E tidak tepat karena kalimat-kalimatnya sudah efektif dengan rincian struktur sebagai berikut.\n(7) Menurut Komnas Perempuan (K), femisida (S) merupakan (P) produk budaya patriarkis atau misoginis (O) dan (Konj) hal ini (S) bisa terjadi (P) baik di ranah privat, komunitas, maupun negara (K).\n(8) Oleh sebab itulah (Konj), Komnas Perempuan (S), dalam Siaran Pers Komnas Perempuan tentang Femisida pada tahun 2020 (K), menyatakan (P) bahwa femisida berbeda dari pembunuhan biasa (O) karena tindakan ini mengandung aspek ketidaksetaraan gender, dominasi, agresi, atau opresi (K). \n(10) Hal ini (S) menjadi (P) sebuah ironi (Pel) karena umumnya, perempuan seharusnya bisa merasa aman dengan orang-orang tersebut (K), terutama  suami atau pacarnya (K. Tambahan). \n(11) Oleh sebab itu (Konj), Komisioner Komnas Perempuan (S), Siti Aminah Tardi (K. Aposisi), mengharapkan (P) negara (O) untuk segera membangun mekanisme pencegahan (K) agar kekerasan dalam relasi personal ini tidak berakhir dengan kematian (K) dan (Konj) mengingatkan (P) bahwa relasi pernikahan dan pacaran bisa menjadi salah satu relasi yang tidak aman bagi perempuan (O).\nJadi, pilihan jawaban yang tepat adalah C.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 28,
+    "ke": 28,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) E-Meterai adalah meterai elektronik yang digunakan sebagai bukti pembayaran pajak atas dokumen digital yang memiliki nilai hukum di Indonesia. (2) Penggunaannya bertujuan untuk menggantikan materai fisik dalam transaksi dan dokumen elektronik yang membutuhkan legalitas. (3) Dengan e-meterai, proses administrasi menjadi lebih praktis, aman, dan efisien karena dapat diterapkan secara digital tanpa perlu mencetak dokumen. (4) E-meterai juga dilengkapi dengan fitur keamanan, seperti tanda tangan elektronik dan kode unik yang mencegah pemalsuan. (5) Selain itu, pemerintah mengatur penggunaannya untuk berbagai dokumen, seperti perjanjian, akta, dan transaksi keuangan tertentu. (6) Implementasi e-meterai mendukung transformasi digital dalam sektor bisnis dan pemerintahan dengan mempercepat proses legalisasi dokumen. (7) Oleh karena itu, pemanfaatan e-meterai menjadi langkah penting dalam meningkatkan efisiensi dan keamanan dalam transaksi digital.\nPenulisan kata yang TIDAK tepat terdapat pada kalimat ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "(2)",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "B",
+        "teks": "(3)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "(5)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "(6)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "(7)",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Aturan penulisan dalam bahasa Indonesia dan kebakuan kata mengacu pada Ejaan Bahasa Indonesia yang Disempurnakan Edisi V (EYD V) serta Kamus Besar Bahasa Indonesia. Terdapat kata yang salah, yaitu materai di kalimat (2). Kata tersebut tidak baku. bentuk baku dari kata materai adalah meterai. Berdasarkan penjelasan tersebut, penulisan kata yang tidak tepat terdapat pada kalimat (2), materai.\nDengan demikian, jawaban yang tepat adalah A.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 29,
+    "ke": 29,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) E-Meterai adalah meterai elektronik yang digunakan sebagai bukti pembayaran pajak atas dokumen digital yang memiliki nilai hukum di Indonesia. (2) Penggunaannya bertujuan untuk menggantikan materai fisik dalam transaksi dan dokumen elektronik yang membutuhkan legalitas. (3) Dengan e-meterai, proses administrasi menjadi lebih praktis, aman, dan efisien karena dapat diterapkan secara digital tanpa perlu mencetak dokumen. (4) E-meterai juga dilengkapi dengan fitur keamanan, seperti tanda tangan elektronik dan kode unik yang mencegah pemalsuan. (5) Selain itu, pemerintah mengatur penggunaannya untuk berbagai dokumen, seperti perjanjian, akta, dan transaksi keuangan tertentu. (6) Implementasi e-meterai mendukung transformasi digital dalam sektor bisnis dan pemerintahan dengan mempercepat proses legalisasi dokumen. (7) Oleh karena itu, pemanfaatan e-meterai menjadi langkah penting dalam meningkatkan efisiensi dan keamanan dalam transaksi digital.\nKata itu pada kalimat (5) mengacu pada ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "tanda tangan elektronik dan kode unik",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "dilengkapinya e-meterai dengan fitur keamanan",
+        "gambar": [],
+        "kunci": true
+      },
+      {
+        "label": "C",
+        "teks": "keamanan untuk mencegah adanya pemalsuan",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "kode unik yang dibuat untuk mencegah pemalsuan",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "fitur tanda tangan elektronik yang membuat e-meterai aman",
+        "gambar": [],
+        "kunci": false
+      }
+    ],
+    "pembahasan": "Kata itu terdapat pada kalimat (5), Selain itu, pemerintah mengatur penggunaannya untuk berbagai dokumen, seperti perjanjian, akta, dan transaksi keuangan tertentu. Kata itu dalam kalimat (5) merupakan kata rujukan yang digunakan untuk merujuk pada sesuatu yang dibicarakan dalam kalimat sebelumnya. Kalimat sebelum kalimat (5) membahas hal-hal apa saja yang membuat e-meterai aman, yakni adanya fitur keamanan, seperti tanda tangan elektronik dan kode unik. Sementara itu, kalimat (5) merujuk pada hal apa lagi yang mendukung keamanan e-meterai, yakni pemerintah yang juga mengatur penggunaan e-meterai.\nBerdasarkan penjelasan tersebut, kata itu di kalimat (5) merujuk fitur keamanan pada e-meterai pada kalimat sebelumnya.\nDengan demikian, jawaban yang tepat adalah B.",
+    "gambarPembahasan": []
+  },
+  {
+    "nomor": 30,
+    "ke": 30,
+    "dari": 30,
+    "soal": "Teks ini digunakan untuk menjawab soal berikut.\n(1) Anda mungkin pernah menyaksikan seseorang yang terlihat sudah tidak berdaya atau dalam kondisi kritis sekonyong-konyong tampak sehat dan bersikap seakan-akan tidak pernah sakit, misalnya bisa berbicara dengan lancar, bergerak dengan normal, bahkan makan dengan lahap. (2) Namun, beberapa saat kemudian, ia justru pergi untuk selamanya. (3) Fenomena inilah yang disebut terminal lucidity. (4) Istilah ini diperkenalkan oleh Michael Nahm, ahli biologi asal Jerman, yang mengartikan lucidity sebagai kejernihan pikiran hampir menjelang kematian. (5) Fenomena terminal lucidity adalah kondisi saat seseorang yang sedang menghadapi kematian mendadak mengalami peningkatan kesehatan dan ingatan. (6) Hal ini sering terjadi pada pasien dengan gangguan otak parah, seperti strok atau tumor otak. (7) Beberapa penelitian menunjukkan bahwa fenomena ini bisa berlangsung beberapa menit hingga berhari-hari. (8) Biar tampak sehat dan aktif seakan-akan tidak pernah sakit, kenyataannya pasien ini akan segera meninggal setelahnya. (9) Terdapat berbagai contoh kasus pasien yang mengalami terminal lucidity, seperti seorang wanita penderita alzheimer yang tiba-tiba berbicara dengan normal sebelum meninggal. (10) Sekalipun begitu, fenomena terminal lucidity sering dianggap sebagai kesempatan berharga bagi keluarga untuk menghabiskan waktu terakhir dengan orang yang mereka cintai. (11) Fenomena ini juga dapat membantu keluarga biar lebih siap menghadapi kepergian orang terkasih. (12) Momen tersebut dianggap sebagai \"hadiah terakhir\" [...].\nPenggunaan kata sambung yang TIDAK tepat terdapat pada kalimat ….",
+    "gambarSoal": [],
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "(1)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "B",
+        "teks": "(2)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "C",
+        "teks": "(8)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "D",
+        "teks": "(10)",
+        "gambar": [],
+        "kunci": false
+      },
+      {
+        "label": "E",
+        "teks": "(11)",
+        "gambar": [],
+        "kunci": true
+      }
+    ],
+    "pembahasan": "Kata sambung merupakan nama lain dari kata penghubung atau konjungsi. Penggunaan kata sambung yang tidak tepat terdapat pada kalimat (11), tepatnya pada penggunaan kata biar. Kata biar bermakna 'agar; supaya' dan 'kata penghubung untuk menyatakan hal-hal yang tidak bersyarat; meskipun; biarpun'. Pada kalimat (11), bagian lebih siap menghadapi kepergian orang terkasih merupakan tujuan dari adanya fenomena terminal lucidity bagi keluarga. Karena bagian tersebut merupakan tujuan, penggunaan biar pada kalimat (11) digunakan untuk menghubungkan bagian yang memuat tujuan. Kata biar yang bermakna 'agar; supaya' (bermakna tujuan) merupakan bentuk cakapan sehingga penggunaannya tidak tepat. Perbaikan kata biar dalam kalimat (11) adalah kata agar atau supaya.\nBerdasarkan penjelasan tersebut, penggunaan kata sambung yang TIDAK tepat terdapat pada kalimat (11).\nDengan demikian, jawaban yang tepat adalah E.",
+    "gambarPembahasan": []
+  }
+]
