@@ -1,6 +1,12 @@
 import { useCallback, useEffect, useState } from "react";
 import type { ExamAttempt, PackageSummary, TryoutPackage } from "./types/cbt";
-import { createNewAttempt, deleteAttempt, listAttempts, saveAttempt } from "./lib/db";
+import {
+  createNewAttempt,
+  deleteAttempt,
+  listAttempts,
+  saveAttempt,
+  withBackgroundElapsed,
+} from "./lib/db";
 import { calculateAttemptResult } from "./lib/scoring";
 import { HomeView } from "./components/HomeView";
 import { ExamView } from "./components/ExamView";
@@ -110,7 +116,9 @@ export function App() {
         }
         try {
           const pkg = await fetchPackage(target.packageSlug);
-          if (!isCancelled()) setView({ name: "exam", pkg, attempt: target });
+          const adjusted = withBackgroundElapsed(target);
+          await saveAttempt(adjusted);
+          if (!isCancelled()) setView({ name: "exam", pkg, attempt: adjusted });
         } catch {
           if (!isCancelled()) navigate({ name: "home" }, true);
         }
@@ -201,7 +209,9 @@ export function App() {
       try {
         setBusyMessage(`Melanjutkan ${attempt.packageTitle}...`);
         const pkg = await fetchPackage(attempt.packageSlug);
-        navigate({ name: "exam", pkg, attempt });
+        const adjusted = withBackgroundElapsed(attempt);
+        await saveAttempt(adjusted);
+        navigate({ name: "exam", pkg, attempt: adjusted });
       } catch (err) {
         window.alert(err instanceof Error ? err.message : "Gagal melanjutkan tryout");
       } finally {

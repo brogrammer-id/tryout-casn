@@ -179,6 +179,14 @@ export function ExamView({
     };
   }, [flushElapsed, handleSubmit, onSaveAttempt, persist]);
 
+  // Waktu habis saat aplikasi ditutup: langsung kumpulkan.
+  useEffect(() => {
+    if (initialAttempt.elapsedSeconds >= initialAttempt.durationSeconds) {
+      void handleSubmit();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const goToQuestion = useCallback(
     (num: number) => {
       clearAutoNext();
@@ -213,10 +221,7 @@ export function ExamView({
       });
 
       if (!isUnselecting && qNum < pkg.counts.total) {
-        autoNextTimerRef.current = window.setTimeout(() => {
-          autoNextTimerRef.current = null;
-          goToQuestion(qNum + 1);
-        }, 180);
+        goToQuestion(qNum + 1);
       }
     },
     [clearAutoNext, commitUpdate, goToQuestion, pkg.counts.total],

@@ -1,6 +1,7 @@
 import { BarChart3, Clock, Play, RotateCcw } from "lucide-react";
 import type { ExamAttempt, PackageSummary } from "../types/cbt";
 import { SKD_RULES, SKD_TOTAL_RULE } from "../lib/scoring";
+import { withBackgroundElapsed } from "../lib/db";
 import { formatClock, formatDateTime, formatDurationShort } from "../lib/format";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -170,7 +171,11 @@ export function HomeView({
                   ? Object.keys(activeSession.answers).length
                   : 0;
                 const remainingInActive = activeSession
-                  ? Math.max(0, activeSession.durationSeconds - activeSession.elapsedSeconds)
+                  ? Math.max(
+                      0,
+                      activeSession.durationSeconds -
+                        withBackgroundElapsed(activeSession).elapsedSeconds,
+                    )
                   : 0;
 
                 return (

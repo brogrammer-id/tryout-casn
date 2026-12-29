@@ -103,3 +103,20 @@ export function createNewAttempt(
     questionTimes: {},
   };
 }
+
+/**
+ * Waktu ujian tetap berjalan saat tab/aplikasi ditutup: selisih antara
+ * penyimpanan terakhir (updatedAt) dan sekarang ditambahkan ke elapsedSeconds.
+ */
+export function withBackgroundElapsed(attempt: ExamAttempt, now = Date.now()): ExamAttempt {
+  if (attempt.status !== "in_progress") return attempt;
+  const lastSeen = Date.parse(attempt.updatedAt);
+  if (Number.isNaN(lastSeen)) return attempt;
+  const gapSec = Math.floor((now - lastSeen) / 1000);
+  if (gapSec <= 0) return attempt;
+  return {
+    ...attempt,
+    elapsedSeconds: Math.min(attempt.durationSeconds, attempt.elapsedSeconds + gapSec),
+    updatedAt: new Date(now).toISOString(),
+  };
+}
