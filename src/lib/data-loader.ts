@@ -86,6 +86,7 @@ export async function loadAllNormalizedPackages(): Promise<LoadedPackageEntry[]>
       slug: raw.slug,
       dataKey: safeKey,
       title: raw.title,
+      source: raw.source,
       durationMinutes: raw.durationMinutes,
       counts: raw.counts,
     };

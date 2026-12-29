@@ -28,9 +28,15 @@ export interface PackageCounts {
   total: number;
 }
 
+export interface PackageSource {
+  name: string;
+  url?: string;
+}
+
 export interface TryoutPackage {
   slug: string;
   title: string;
+  source?: PackageSource;
   durationMinutes: number;
   counts: PackageCounts;
   questions: Question[];
@@ -40,6 +46,7 @@ export interface PackageSummary {
   slug: string;
   dataKey?: string;
   title: string;
+  source?: PackageSource;
   durationMinutes: number;
   counts: PackageCounts;
 }

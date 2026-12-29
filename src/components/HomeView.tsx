@@ -208,6 +208,23 @@ export function HomeView({
                           <Clock className="h-3.5 w-3.5" />
                           <span className="font-num">{pkg.durationMinutes} menit</span>
                         </span>
+                        {pkg.source && (
+                          <span>
+                            Sumber:{" "}
+                            {pkg.source.url ? (
+                              <a
+                                href={pkg.source.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="font-medium text-[var(--ink)] underline underline-offset-2"
+                              >
+                                {pkg.source.name}
+                              </a>
+                            ) : (
+                              <span className="font-medium text-[var(--ink)]">{pkg.source.name}</span>
+                            )}
+                          </span>
+                        )}
                       </div>
 
                       {activeSession && (
