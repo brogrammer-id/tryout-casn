@@ -19,7 +19,7 @@ const checkImage = (rel: string) => {
   return rel;
 };
 
-const questions = [];
+const questions: unknown[] = [];
 const counts: Record<string, number> = {};
 let number = 0;
 

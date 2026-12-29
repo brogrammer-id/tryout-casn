@@ -1,7 +1,10 @@
 {
   "slug": "road-to-cpns-2026",
   "title": "Road to CPNS 2026",
-  "source": { "name": "rekrutmencpns.id", "url": "http://rekrutmencpns.id" },
+  "source": {
+    "name": "rekrutmencpns.id",
+    "url": "http://rekrutmencpns.id"
+  },
   "durationMinutes": 100,
   "counts": {
     "TWK": 30,
@@ -1326,7 +1329,7 @@
       "number": 33,
       "subtest": "TIU",
       "orderInSubtest": 3,
-      "text": "Wortel: Orange=Kesumba:..",
+      "text": "Wortel: Orange = Kesumba:..",
       "images": [],
       "options": [
         {
@@ -1460,7 +1463,7 @@
         },
         {
           "label": "B",
-          "text": "Semua yang memakai kemeja hitam tidak mempunyai mobil .",
+          "text": "Semua yang memakai kemeja hitam tidak mempunyai mobil.",
           "images": [],
           "point": 0
         },
@@ -1490,36 +1493,36 @@
       "number": 37,
       "subtest": "TIU",
       "orderInSubtest": 7,
-      "text": "Jika 42=16, maka 30=1. Jika 30=1, maka 4·2=8. Kesimpulan yang tepat adalah ...",
+      "text": "Jika 42 = 16, maka 30 = 1. Jika 30 = 1, maka 4·2 = 8. Kesimpulan yang tepat adalah ...",
       "images": [],
       "options": [
         {
           "label": "A",
-          "text": "Jika 4·2≥8, maka 42<16",
+          "text": "Jika 4·2≥8, maka 42 < 16",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "Jika 42>16, maka 4·2>12",
+          "text": "Jika 42 > 16, maka 4·2 > 12",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "Jika 42<16, maka 4·2>12",
+          "text": "Jika 42 < 16, maka 4·2 > 12",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "Jika 42=16, maka 4·2=8",
+          "text": "Jika 42 = 16, maka 4·2 = 8",
           "images": [],
           "point": 5
         },
         {
           "label": "E",
-          "text": "Semua jawaban salah",
+          "text": "Semua jawaban salah",
           "images": [],
           "point": 0
         }
@@ -1695,7 +1698,7 @@
       "number": 42,
       "subtest": "TIU",
       "orderInSubtest": 12,
-      "text": "1, 26, 51, 76, x, y . Maka nilai x+y adalah...",
+      "text": "1, 26, 51, 76, x, y. Maka nilai x + y adalah...",
       "images": [],
       "options": [
         {
@@ -1736,7 +1739,7 @@
       "number": 43,
       "subtest": "TIU",
       "orderInSubtest": 13,
-      "text": "32, 243, 64, 729, 128, 2187, 256, n. Maka nilai dari \nn\n\n\n3\n adalah",
+      "text": "32, 243, 64, 729, 128, 2187, 256, n. Maka nilai dari\nn\n\n3\nadalah",
       "images": [],
       "options": [
         {
@@ -1812,13 +1815,13 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Setiap angka merupakan selisih dua angka sebelumnya: 170−105=65, 105−65=40, 65−40=25, lalu 40−25=15."
+      "explanation": "Setiap angka merupakan selisih dua angka sebelumnya: 170−105 = 65, 105−65 = 40, 65−40 = 25, lalu 40−25 = 15."
     },
     {
       "number": 45,
       "subtest": "TIU",
       "orderInSubtest": 15,
-      "text": "1\n\n\n(4(12)-1)\n+\n1\n\n\n(4(22)-1)\n+\n1\n\n\n(4(32)-1)\n+\n1\n\n\n(4(42)-1)\n=...",
+      "text": "1\n\n(4(12) - 1) + 1\n\n(4(22) - 1) + 1\n\n(4(32) - 1) + 1\n\n(4(42) - 1)\n=...",
       "images": [],
       "options": [
         {
@@ -1829,25 +1832,25 @@
         },
         {
           "label": "B",
-          "text": "1\n\n\n2",
+          "text": "1\n\n2",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "4\n\n\n9",
+          "text": "4\n\n9",
           "images": [],
           "point": 5
         },
         {
           "label": "D",
-          "text": "6\n\n\n11",
+          "text": "6\n\n11",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "8\n\n\n3",
+          "text": "8\n\n3",
           "images": [],
           "point": 0
         }
@@ -1859,7 +1862,7 @@
       "number": 46,
       "subtest": "TIU",
       "orderInSubtest": 16,
-      "text": "Jika 5*4=10 dan 6*2=6, maka nilai dari (2*4)*10=",
+      "text": "Jika 5*4 = 10 dan 6*2 = 6, maka nilai dari (2*4)*10=",
       "images": [],
       "options": [
         {
@@ -1894,7 +1897,7 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "Operasi khususnya adalah setengah dari hasil kali: 5×4/2=10 dan 6×2/2=6. Maka (2*4)=4, lalu 4*10=20."
+      "explanation": "Operasi khususnya adalah setengah dari hasil kali: 5 × 4/2 = 10 dan 6 × 2/2 = 6. Maka (2*4) = 4, lalu 4*10 = 20."
     },
     {
       "number": 47,
@@ -1964,13 +1967,13 @@
         },
         {
           "label": "D",
-          "text": "36880",
+          "text": "36.880",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "362880",
+          "text": "362.880",
           "images": [],
           "point": 5
         }
@@ -1982,7 +1985,7 @@
       "number": 49,
       "subtest": "TIU",
       "orderInSubtest": 19,
-      "text": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 20 Km/Jam dan kembali dengan kecepatan rata-rata 80 km/jam. Jika jarak dari kota P ke kota Q adalah 160 km , berapa kecepatan rata-rata untuk seluruh perjalanan ... km/jam",
+      "text": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 20 Km/Jam dan kembali dengan kecepatan rata-rata 80 km/jam. Jika jarak dari kota P ke kota Q adalah 160 km, berapa kecepatan rata-rata untuk seluruh perjalanan ... km/jam",
       "images": [],
       "options": [
         {
@@ -2023,7 +2026,7 @@
       "number": 50,
       "subtest": "TIU",
       "orderInSubtest": 20,
-      "text": "Berapa hasil dari (0,4 x 1/2) + 0,75 + 20% ?",
+      "text": "Berapa hasil dari (0,4 x 1/2) + 0,75 + 20%?",
       "images": [],
       "options": [
         {
@@ -2058,48 +2061,48 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Hitung tiap bagian: 0,4×1/2=0,2 dan 20%=0,2; jadi 0,2+0,75+0,2=1,15."
+      "explanation": "Hitung tiap bagian: 0,4 × 1/2 = 0,2 dan 20%=0,2; jadi 0,2 + 0,75 + 0,2 = 1,15."
     },
     {
       "number": 51,
       "subtest": "TIU",
       "orderInSubtest": 21,
-      "text": "7\n1\n\n\n5\n dari \n5\n\n\n6\n = \n4\n\n\n7\n dari ...",
+      "text": "7\n1\n\n5\ndari\n5\n\n6 = 4\n\n7\ndari ...",
       "images": [],
       "options": [
         {
           "label": "A",
-          "text": "11\n\n\n2",
+          "text": "11\n\n2",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "21\n\n\n4",
+          "text": "21\n\n4",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "11\n\n\n4",
+          "text": "11\n\n4",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "21\n\n\n2",
+          "text": "21\n\n2",
           "images": [],
           "point": 5
         },
         {
           "label": "E",
-          "text": "21\n\n\n11",
+          "text": "21\n\n11",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "D",
-      "explanation": "7 1/5 dari 5/6 bernilai 6. Jika 4/7 dari suatu bilangan = 6, bilangan itu 6×7/4 = 21/2."
+      "explanation": "7 1/5 dari 5/6 bernilai 6. Jika 4/7 dari suatu bilangan = 6, bilangan itu 6 × 7/4 = 21/2."
     },
     {
       "number": 52,
@@ -2146,18 +2149,18 @@
       "number": 53,
       "subtest": "TIU",
       "orderInSubtest": 23,
-      "text": "Jika \na\n\n\n8a\n+\n3c\n\n\n12a\n=15 dan \nd\n\n\n3b\n+\n4c\n\n\n6a\n=3, maka 3\na\n\n\nd\n=...",
+      "text": "Jika\na\n\n8a + 3c\n\n12a = 15 dan\nd\n\n3b + 4c\n\n6a = 3, maka 3\na\n\nd\n=...",
       "images": [],
       "options": [
         {
           "label": "A",
-          "text": "3\n\n\n40",
+          "text": "3\n\n40",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "40\n\n\n3",
+          "text": "40\n\n3",
           "images": [],
           "point": 5
         },
@@ -2169,13 +2172,13 @@
         },
         {
           "label": "D",
-          "text": "80\n\n\n3",
+          "text": "80\n\n3",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "80\n\n\n9",
+          "text": "80\n\n9",
           "images": [],
           "point": 0
         }
@@ -2222,7 +2225,7 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "Barisan kelipatan lima dari 20 sampai 60 adalah aritmetika; rata-ratanya sama dengan rata-rata suku pertama dan terakhir: (20+60)/2 = 40."
+      "explanation": "Barisan kelipatan lima dari 20 sampai 60 adalah aritmetika; rata-ratanya sama dengan rata-rata suku pertama dan terakhir: (20 + 60)/2 = 40."
     },
     {
       "number": 55,
@@ -2304,7 +2307,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Jumlah pekerjaan tetap, maka pekerja×hari tetap: 5×12 = 8×t, sehingga t = 7,5 hari."
+      "explanation": "Jumlah pekerjaan tetap, maka pekerja × hari tetap: 5 × 12 = 8 × t, sehingga t = 7,5 hari."
     },
     {
       "number": 57,
@@ -2345,7 +2348,7 @@
         }
       ],
       "correctLabel": "A",
-      "explanation": "Pola bergantian +3 dan ×2: 45×2=90, lalu 90+3=93."
+      "explanation": "Pola bergantian + 3 dan × 2: 45 × 2 = 90, lalu 90 + 3 = 93."
     },
     {
       "number": 58,
@@ -2386,7 +2389,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Harga jual = harga beli + 30% keuntungan = Rp12.000.000×1,3 = Rp15.600.000."
+      "explanation": "Harga jual = harga beli + 30% keuntungan = Rp12.000.000 × 1,3 = Rp15.600.000."
     },
     {
       "number": 59,

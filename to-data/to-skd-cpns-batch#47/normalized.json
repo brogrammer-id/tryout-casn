@@ -1,7 +1,10 @@
 {
   "slug": "to-skd-cpns-batch#47",
   "title": "Tryout SKD CPNS Batch #47",
-  "source": { "name": "rekrutmencpns.id", "url": "http://rekrutmencpns.id" },
+  "source": {
+    "name": "rekrutmencpns.id",
+    "url": "http://rekrutmencpns.id"
+  },
   "durationMinutes": 100,
   "counts": {
     "TWK": 30,
@@ -1490,7 +1493,7 @@
       "number": 37,
       "subtest": "TIU",
       "orderInSubtest": 7,
-      "text": "Sebuah dinas kesehatan mencoba dua bentuk dukungan di empat posyandu dengan jumlah sasaran yang relatif sama. Hasilnya sebagai berikut:\n\nPosyandu\tAplikasi pengingat\tKunjungan kader\tPerubahan kehadiran\nA\tYa\tTidak\tNaik 5%\nB\tTidak\tYa\tNaik 22%\nC\tYa\tYa\tNaik 36%\nD\tTidak\tTidak\tNaik 2%\n\nPelajaran yang paling kuat didukung oleh data tersebut adalah ...",
+      "text": "Sebuah dinas kesehatan mencoba dua bentuk dukungan di empat posyandu dengan jumlah sasaran yang relatif sama. Hasilnya sebagai berikut:\n\n| Posyandu | Aplikasi pengingat | Kunjungan kader | Perubahan kehadiran |\n| --- | --- | --- | --- |\n| A | Ya | Tidak | Naik 5% |\n| B | Tidak | Ya | Naik 22% |\n| C | Ya | Ya | Naik 36% |\n| D | Tidak | Tidak | Naik 2% |\n\nPelajaran yang paling kuat didukung oleh data tersebut adalah ...",
       "images": [],
       "options": [
         {
@@ -1695,7 +1698,7 @@
       "number": 42,
       "subtest": "TIU",
       "orderInSubtest": 12,
-      "text": "Sebuah dinas akan memberangkatkan 190 peserta. Kendaraan yang tersedia memiliki kapasitas dan biaya sewa berikut:\n\nJenis kendaraan\tKapasitas\tBiaya sewa/unit\nBus besar\t55 orang\tRp1.800.000\nBus sedang\t35 orang\tRp1.200.000\nMikrobus\t18 orang\tRp750.000\n\nSetiap kendaraan memerlukan satu pengemudi dan hanya tersedia lima pengemudi. Rombongan wajib menyertakan sedikitnya satu mikrobus untuk peserta lanjut usia. Kombinasi dengan biaya paling rendah yang memenuhi seluruh ketentuan adalah ...",
+      "text": "Sebuah dinas akan memberangkatkan 190 peserta. Kendaraan yang tersedia memiliki kapasitas dan biaya sewa berikut:\n\n| Jenis kendaraan | Kapasitas | Biaya sewa/unit |\n| --- | --- | --- |\n| Bus besar | 55 orang | Rp1.800.000 |\n| Bus sedang | 35 orang | Rp1.200.000 |\n| Mikrobus | 18 orang | Rp750.000 |\n\nSetiap kendaraan memerlukan satu pengemudi dan hanya tersedia lima pengemudi. Rombongan wajib menyertakan sedikitnya satu mikrobus untuk peserta lanjut usia. Kombinasi dengan biaya paling rendah yang memenuhi seluruh ketentuan adalah ...",
       "images": [],
       "options": [
         {
@@ -1771,13 +1774,13 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Untuk x=1,2,3,4, nilai P−Q berturut-turut 1, 0, 1, 4; jadi P selalu lebih besar atau sama dengan Q."
+      "explanation": "Untuk x = 1,2,3,4, nilai P−Q berturut-turut 1, 0, 1, 4; jadi P selalu lebih besar atau sama dengan Q."
     },
     {
       "number": 44,
       "subtest": "TIU",
       "orderInSubtest": 14,
-      "text": "Sebuah koperasi membutuhkan sedikitnya 130 kg bahan. Pemasok menawarkan paket berikut:\n\nUkuran paket\tHarga/paket\tStok\n40 kg\tRp1.440.000\t2 paket\n25 kg\tRp925.000\tTidak terbatas\n10 kg\tRp390.000\tTidak terbatas\n\nKoperasi harus membeli paket utuh. Kombinasi yang memenuhi kebutuhan dengan biaya paling rendah adalah ...",
+      "text": "Sebuah koperasi membutuhkan sedikitnya 130 kg bahan. Pemasok menawarkan paket berikut:\n\n| Ukuran paket | Harga/paket | Stok |\n| --- | --- | --- |\n| 40 kg | Rp1.440.000 | 2 paket |\n| 25 kg | Rp925.000 | Tidak terbatas |\n| 10 kg | Rp390.000 | Tidak terbatas |\n\nKoperasi harus membeli paket utuh. Kombinasi yang memenuhi kebutuhan dengan biaya paling rendah adalah ...",
       "images": [],
       "options": [
         {
@@ -1818,7 +1821,7 @@
       "number": 45,
       "subtest": "TIU",
       "orderInSubtest": 15,
-      "text": "Lima unit kerja memproduksi barang dengan data harian berikut. Mesin berhenti selama waktu istirahat, dan barang cacat tidak dihitung sebagai barang layak.\n\nUnit\tJumlah mesin\tProduksi/mesin/jam\tJam kerja\tIstirahat\tBarang cacat\nA\t8\t15 buah\t8,5 jam\t60 menit\t8%\nB\t6\t20 buah\t8 jam\t60 menit\t2,5%\nC\t10\t12 buah\t8 jam\t30 menit\t10%\nD\t5\t25 buah\t9 jam\t60 menit\t18%\nE\t10\t11 buah\t9 jam\t60 menit\t5%\n\nUnit yang menghasilkan barang layak terbanyak per hari adalah ...",
+      "text": "Lima unit kerja memproduksi barang dengan data harian berikut. Mesin berhenti selama waktu istirahat, dan barang cacat tidak dihitung sebagai barang layak.\n\n| Unit | Jumlah mesin | Produksi/mesin/jam | Jam kerja | Istirahat | Barang cacat |\n| --- | --- | --- | --- | --- | --- |\n| A | 8 | 15 buah | 8,5 jam | 60 menit | 8% |\n| B | 6 | 20 buah | 8 jam | 60 menit | 2,5% |\n| C | 10 | 12 buah | 8 jam | 30 menit | 10% |\n| D | 5 | 25 buah | 9 jam | 60 menit | 18% |\n| E | 10 | 11 buah | 9 jam | 60 menit | 5% |\n\nUnit yang menghasilkan barang layak terbanyak per hari adalah ...",
       "images": [],
       "options": [
         {
@@ -1894,13 +1897,13 @@
         }
       ],
       "correctLabel": "A",
-      "explanation": "Pernyataan (1) membuat 3n+5 genap, sehingga n ganjil. Pernyataan (2) benar untuk setiap bilangan bulat dan tidak menentukan ganjil-genap."
+      "explanation": "Pernyataan (1) membuat 3n + 5 genap, sehingga n ganjil. Pernyataan (2) benar untuk setiap bilangan bulat dan tidak menentukan ganjil-genap."
     },
     {
       "number": 47,
       "subtest": "TIU",
       "orderInSubtest": 17,
-      "text": "Sebuah museum menjual tiket dengan rincian berikut:\n\nJenis tiket\tHarga normal\tTerjual\tPotongan\nPelajar\tRp30.000\t150\t20%\nUmum\tRp60.000\t90\t10%\nPaket keluarga\tRp140.000\t40\t15%\n\nDari pendapatan setelah potongan harga, museum menyetorkan 10% untuk dana pelestarian. Pendapatan yang tersisa bagi museum adalah ...",
+      "text": "Sebuah museum menjual tiket dengan rincian berikut:\n\n| Jenis tiket | Harga normal | Terjual | Potongan |\n| --- | --- | --- | --- |\n| Pelajar | Rp30.000 | 150 | 20% |\n| Umum | Rp60.000 | 90 | 10% |\n| Paket keluarga | Rp140.000 | 40 | 15% |\n\nDari pendapatan setelah potongan harga, museum menyetorkan 10% untuk dana pelestarian. Pendapatan yang tersisa bagi museum adalah ...",
       "images": [],
       "options": [
         {
@@ -1935,7 +1938,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Pendapatan bersih: 150×24.000 + 90×54.000 + 40×119.000 = Rp11.898.000."
+      "explanation": "Pendapatan bersih: 150 × 24.000 + 90 × 54.000 + 40 × 119.000 = Rp11.898.000."
     },
     {
       "number": 48,
@@ -2023,7 +2026,7 @@
       "number": 50,
       "subtest": "TIU",
       "orderInSubtest": 20,
-      "text": "Perhatikan data perjalanan lima bus berikut. Waktu total sudah termasuk waktu berhenti, sedangkan kecepatan rata-rata dihitung hanya saat bus bergerak.\n\nBus\tWaktu total\tWaktu berhenti\tKecepatan rata-rata\nP\t3 jam\t20 menit\t75 km/jam\nQ\t2 jam 45 menit\t15 menit\t82 km/jam\nR\t3 jam 15 menit\t30 menit\t72 km/jam\nS\t2 jam 50 menit\t30 menit\t87 km/jam\nT\t3 jam 10 menit\t10 menit\t68 km/jam\n\nBus yang menempuh jarak paling jauh adalah ...",
+      "text": "Perhatikan data perjalanan lima bus berikut. Waktu total sudah termasuk waktu berhenti, sedangkan kecepatan rata-rata dihitung hanya saat bus bergerak.\n\n| Bus | Waktu total | Waktu berhenti | Kecepatan rata-rata |\n| --- | --- | --- | --- |\n| P | 3 jam | 20 menit | 75 km/jam |\n| Q | 2 jam 45 menit | 15 menit | 82 km/jam |\n| R | 3 jam 15 menit | 30 menit | 72 km/jam |\n| S | 2 jam 50 menit | 30 menit | 87 km/jam |\n| T | 3 jam 10 menit | 10 menit | 68 km/jam |\n\nBus yang menempuh jarak paling jauh adalah ...",
       "images": [],
       "options": [
         {
@@ -2064,7 +2067,7 @@
       "number": 51,
       "subtest": "TIU",
       "orderInSubtest": 21,
-      "text": "Tiga larutan dicampur dalam satu wadah. Setelah tercampur rata, 300 ml campuran diambil dan diganti dengan 300 ml air. Data awal larutan adalah:\n\nLarutan\tVolume\tKadar gula\nA\t600 ml\t15%\nB\t400 ml\t30%\nC\t500 ml\t18%\n\nKadar gula dalam campuran akhir adalah ...",
+      "text": "Tiga larutan dicampur dalam satu wadah. Setelah tercampur rata, 300 ml campuran diambil dan diganti dengan 300 ml air. Data awal larutan adalah:\n\n| Larutan | Volume | Kadar gula |\n| --- | --- | --- |\n| A | 600 ml | 15% |\n| B | 400 ml | 30% |\n| C | 500 ml | 18% |\n\nKadar gula dalam campuran akhir adalah ...",
       "images": [],
       "options": [
         {
@@ -2105,7 +2108,7 @@
       "number": 52,
       "subtest": "TIU",
       "orderInSubtest": 22,
-      "text": "Perhatikan hubungan antara urutan suku dan nilainya berikut:\n\nUrutan suku\t1\t2\t3\t4\nNilai\t5\t12\t25\t44\n\nJika pola selisih berlanjut secara konsisten, nilai suku ke-7 adalah ...",
+      "text": "Perhatikan hubungan antara urutan suku dan nilainya berikut:\n\n| Urutan suku | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| Nilai | 5 | 12 | 25 | 44 |\n\nJika pola selisih berlanjut secara konsisten, nilai suku ke-7 adalah ...",
       "images": [],
       "options": [
         {
@@ -2181,13 +2184,13 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Polanya bergantian ×2 dan ×3: suku ke-6 360 dan suku ke-8 2.160; selisihnya 1.800."
+      "explanation": "Polanya bergantian × 2 dan × 3: suku ke-6 360 dan suku ke-8 2.160; selisihnya 1.800."
     },
     {
       "number": 54,
       "subtest": "TIU",
       "orderInSubtest": 24,
-      "text": "Perhatikan hubungan dua bilangan dengan hasil berikut:\n\nBilangan pertama\tBilangan kedua\tHasil\n2\t5\t17\n3\t7\t31\n4\t6\t34\n5\t9\t59\n7\t8\t?\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ...",
+      "text": "Perhatikan hubungan dua bilangan dengan hasil berikut:\n\n| Bilangan pertama | Bilangan kedua | Hasil |\n| --- | --- | --- |\n| 2 | 5 | 17 |\n| 3 | 7 | 31 |\n| 4 | 6 | 34 |\n| 5 | 9 | 59 |\n| 7 | 8 |? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ...",
       "images": [],
       "options": [
         {
@@ -2222,7 +2225,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Polanya adalah hasil kali kedua bilangan ditambah jumlah keduanya: 7×8 + 7 + 8 = 71."
+      "explanation": "Polanya adalah hasil kali kedua bilangan ditambah jumlah keduanya: 7 × 8 + 7 + 8 = 71."
     },
     {
       "number": 55,
@@ -2345,13 +2348,13 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Rute tercepat melalui B-D-E-T memerlukan 5+3+2+3 = 13 milidetik."
+      "explanation": "Rute tercepat melalui B-D-E-T memerlukan 5 + 3 + 2 + 3 = 13 milidetik."
     },
     {
       "number": 58,
       "subtest": "TIU",
       "orderInSubtest": 28,
-      "text": "Jumlah pengaduan yang masuk ke lima kelurahan selama tiga tahun tercatat sebagai berikut:\n\nKelurahan\tTahun 1\tTahun 2\tTahun 3\nAnggrek\t450\t480\t351\nKenanga\t280\t300\t210\nDahlia\t175\t160\t126\nCempaka\t360\t330\t270\nTulip\t500\t520\t365\n\nKelurahan yang mengalami persentase penurunan pengaduan terbesar dari Tahun 1 ke Tahun 3 adalah ...",
+      "text": "Jumlah pengaduan yang masuk ke lima kelurahan selama tiga tahun tercatat sebagai berikut:\n\n| Kelurahan | Tahun 1 | Tahun 2 | Tahun 3 |\n| --- | --- | --- | --- |\n| Anggrek | 450 | 480 | 351 |\n| Kenanga | 280 | 300 | 210 |\n| Dahlia | 175 | 160 | 126 |\n| Cempaka | 360 | 330 | 270 |\n| Tulip | 500 | 520 | 365 |\n\nKelurahan yang mengalami persentase penurunan pengaduan terbesar dari Tahun 1 ke Tahun 3 adalah ...",
       "images": [],
       "options": [
         {
@@ -2601,7 +2604,7 @@
         }
       ],
       "correctLabel": "A",
-      "explanation": "Pilihan A melengkapi pola baris dan kolom sekaligus."
+      "explanation": "**Pilihan A** melengkapi pola baris dan kolom sekaligus."
     },
     {
       "number": 64,
@@ -2644,7 +2647,7 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "Pilihan E mempertahankan perubahan teratur pada unsur gambar di baris dan kolom."
+      "explanation": "**Pilihan E** mempertahankan perubahan teratur pada unsur gambar di baris dan kolom."
     },
     {
       "number": 65,
@@ -2687,7 +2690,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Pilihan B memenuhi hubungan visual yang berulang pada matriks."
+      "explanation": "**Pilihan B** memenuhi hubungan visual yang berulang pada matriks."
     },
     {
       "number": 66,

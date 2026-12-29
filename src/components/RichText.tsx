@@ -91,6 +91,66 @@ export function RichText({ text, onImageClick, className = "" }: RichTextProps) 
       continue;
     }
 
+    if (trimmed.startsWith("|") && trimmed.endsWith("|")) {
+      const rows: string[][] = [];
+      while (idx < lines.length) {
+        const cur = (lines[idx] ?? "").trim();
+        if (!(cur.startsWith("|") && cur.endsWith("|"))) break;
+        if (!/^\|[\s:|-]+\|$/.test(cur)) {
+          rows.push(cur.slice(1, -1).split("|").map((c) => c.trim()));
+        }
+        idx += 1;
+      }
+      const [head, ...body] = rows;
+      blocks.push(
+        <div key={`tbl-${idx}`} className="my-3 max-w-full overflow-x-auto">
+          <table className="font-num border-collapse text-sm">
+            <thead>
+              <tr>
+                {(head ?? []).map((cell, c) => (
+                  <th key={c} className="border border-[var(--line)] bg-[var(--surface-muted)] px-3 py-1.5 text-left font-semibold">
+                    {renderInline(cell, `th-${idx}-${c}`)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {body.map((row, r) => (
+                <tr key={r}>
+                  {row.map((cell, c) => (
+                    <td key={c} className="border border-[var(--line)] px-3 py-1.5">
+                      {renderInline(cell, `td-${idx}-${r}-${c}`)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
+      continue;
+    }
+
+    if (/^\d+[.)]\s/.test(trimmed)) {
+      const items: string[] = [];
+      while (idx < lines.length) {
+        const cur = (lines[idx] ?? "").trim();
+        if (!/^\d+[.)]\s/.test(cur)) break;
+        items.push(cur.replace(/^\d+[.)]\s/, ""));
+        idx += 1;
+      }
+      blocks.push(
+        <ol key={`ol-${idx}`} className="my-2 list-decimal space-y-1.5 pl-6">
+          {items.map((item, i) => (
+            <li key={`oli-${idx}-${i}`} className="leading-relaxed">
+              {renderInline(item, `ol-${idx}-${i}`)}
+            </li>
+          ))}
+        </ol>,
+      );
+      continue;
+    }
+
     if (trimmed.startsWith("- ") || trimmed.startsWith("* ")) {
       const items: string[] = [];
       while (idx < lines.length) {

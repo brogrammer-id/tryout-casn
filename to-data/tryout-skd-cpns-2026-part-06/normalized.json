@@ -1,7 +1,10 @@
 {
   "slug": "tryout-skd-cpns-2026-part-06",
   "title": "Tryout SKD CPNS 2026 Part 06",
-  "source": { "name": "jadiasn.id", "url": "https://jadiasn.id" },
+  "source": {
+    "name": "jadiasn.id",
+    "url": "https://jadiasn.id"
+  },
   "durationMinutes": 100,
   "counts": {
     "TWK": 30,
@@ -1695,7 +1698,7 @@
       "subtest": "TIU",
       "orderInSubtest": 11,
       "level": "Sedang",
-      "text": "Jika $2/3$ dari suatu bilangan adalah 18, berapa bilangan tersebut?",
+      "text": "Jika 2/3 dari suatu bilangan adalah 18, berapa bilangan tersebut?",
       "images": [],
       "options": [
         {
@@ -1742,37 +1745,37 @@
       "options": [
         {
           "label": "A",
-          "text": "$36 × 1200$ sama dengan $48 × 1400$",
+          "text": "36 × 1200 sama dengan 48 × 1400",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$28 × 1350$ sama dengan $35 × 1260$",
+          "text": "28 × 1350 sama dengan 35 × 1260",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "$44 × 1230$ sama dengan $33 × 1630$",
+          "text": "44 × 1230 sama dengan 33 × 1630",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$42 × 1600$ sama dengan $56 × 1170$",
+          "text": "42 × 1600 sama dengan 56 × 1170",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "$32 × 1470$ sama dengan $42 × 1120$",
+          "text": "32 × 1470 sama dengan 42 × 1120",
           "images": [],
           "point": 5
         }
       ],
       "correctLabel": "E",
-      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n**Eliminasi 0 secara berseberangan di setiap opsi:**\n\nYang dimaksud dengan “berseberangan” adalah pada dua hasil perkalian yang sedang dibandingkan. Hilangkan satu nol di akhir salah satu faktor pada sisi kiri dan satu nol di akhir salah satu faktor pada sisi kanan secara berpasangan. Secara matematis, langkah ini membagi kedua hasil perkalian dengan 10, sehingga kesetaraan keduanya tetap terjaga. Untuk dua pasang nol, kedua hasil dibagi dengan 100. Hanya nol di akhir bilangan yang boleh dihilangkan, dengan jumlah yang sama pada kedua sisi.\n\n**Contoh:** 32 × 1470 dibandingkan dengan 42 × 1120 dapat disederhanakan menjadi 32 × 147 dibandingkan dengan 42 × 112 dengan membagi kedua hasil perkalian dengan 10.\n\n**Penyederhanaan setiap opsi:**\n\nA. $36 × 1200 = 48 × 1400$ → $36 × 12 = 48 × 14$\n\nB. $28 × 1350 = 35 × 1260$ → $28 × 135 = 35 × 126$\n\nC. $44 × 1230 = 33 × 1630$ → $44 × 123 = 33 × 163$\n\nD. $42 × 1600 = 56 × 1170$ → $42 × 160 = 56 × 117$\n\nE. $32 × 1470 = 42 × 1120$ → $32 × 147 = 42 × 112$\n\n**Periksa digit terakhir dari perkalian digit terakhir.**\n\nJika hasil digit terakhirnya sama, maka lanjutkan pengerjaan. Jika tidak sama, maka lanjutkan ke opsi berikutnya.\n\nA. $36 × 12$ sama dengan $48 × 14$\n\n$36 × 12 → 6 × 2 = 12$ (Digit terakhir adalah $2$)\n\n$48 × 14 → 8 × 4 = 32$ (Digit terakhir adalah $2$)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n$36 × 12 = 432$\n\n$48 × 14 = 672$\n\nHasil berbeda. Lanjutkan ke opsi selanjutnya.\n\nB. $28 × 135$ sama dengan $35 × 126$\n\n$28 × 135 → 8 × 5 = 40$ (Digit terakhir adalah $0$)\n\n$35 × 126 → 5 × 6 = 30$ (Digit terakhir adalah $0$)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n$28 × 135 = 3780$\n\n$35 × 126 = 4410$\n\nHasil berbeda. Lanjutkan ke opsi selanjutnya.\n\nC. $44 × 123$ sama dengan $33 × 163$\n\n$44 × 123 → 4 × 3 = 12$ (Digit terakhir adalah $2$)\n\n$33 × 163 → 3 × 3 = 9$ (Digit terakhir adalah $9$)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nD. $42 × 160$ sama dengan $56 × 117$\n\n$42 × 160 → 2 × 0 = 0$ (Digit terakhir adalah $0$)\n\n$56 × 117 → 6 × 7 = 42$ (Digit terakhir adalah $2$)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nE. $32 × 147$ sama dengan $42 × 112$\n\n$32 × 147 → 2 × 7 = 14$ (Digit terakhir adalah $4$)\n\n$42 × 112 → 2 × 2 = 4$ (Digit terakhir adalah $4$)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n$32 × 147 = 4704$\n\n$42 × 112 = 4704$\n\nHasilnya sama. Jadi, jawabannya adalah E.\n\n---"
+      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n**Eliminasi 0 secara berseberangan di setiap opsi:**\n\nYang dimaksud dengan “berseberangan” adalah pada dua hasil perkalian yang sedang dibandingkan. Hilangkan satu nol di akhir salah satu faktor pada sisi kiri dan satu nol di akhir salah satu faktor pada sisi kanan secara berpasangan. Secara matematis, langkah ini membagi kedua hasil perkalian dengan 10, sehingga kesetaraan keduanya tetap terjaga. Untuk dua pasang nol, kedua hasil dibagi dengan 100. Hanya nol di akhir bilangan yang boleh dihilangkan, dengan jumlah yang sama pada kedua sisi.\n\n**Contoh:** 32 × 1470 dibandingkan dengan 42 × 1120 dapat disederhanakan menjadi 32 × 147 dibandingkan dengan 42 × 112 dengan membagi kedua hasil perkalian dengan 10.\n\n**Penyederhanaan setiap opsi:**\n\nA. 36 × 1200 = 48 × 1400 → 36 × 12 = 48 × 14\n\nB. 28 × 1350 = 35 × 1260 → 28 × 135 = 35 × 126\n\nC. 44 × 1230 = 33 × 1630 → 44 × 123 = 33 × 163\n\nD. 42 × 1600 = 56 × 1170 → 42 × 160 = 56 × 117\n\nE. 32 × 1470 = 42 × 1120 → 32 × 147 = 42 × 112\n\n**Periksa digit terakhir dari perkalian digit terakhir.**\n\nJika hasil digit terakhirnya sama, maka lanjutkan pengerjaan. Jika tidak sama, maka lanjutkan ke opsi berikutnya.\n\nA. 36 × 12 sama dengan 48 × 14\n\n36 × 12 → 6 × 2 = 12 (Digit terakhir adalah 2)\n\n48 × 14 → 8 × 4 = 32 (Digit terakhir adalah 2)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n36 × 12 = 432\n\n48 × 14 = 672\n\nHasil berbeda. Lanjutkan ke opsi selanjutnya.\n\nB. 28 × 135 sama dengan 35 × 126\n\n28 × 135 → 8 × 5 = 40 (Digit terakhir adalah 0)\n\n35 × 126 → 5 × 6 = 30 (Digit terakhir adalah 0)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n28 × 135 = 3780\n\n35 × 126 = 4410\n\nHasil berbeda. Lanjutkan ke opsi selanjutnya.\n\nC. 44 × 123 sama dengan 33 × 163\n\n44 × 123 → 4 × 3 = 12 (Digit terakhir adalah 2)\n\n33 × 163 → 3 × 3 = 9 (Digit terakhir adalah 9)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nD. 42 × 160 sama dengan 56 × 117\n\n42 × 160 → 2 × 0 = 0 (Digit terakhir adalah 0)\n\n56 × 117 → 6 × 7 = 42 (Digit terakhir adalah 2)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nE. 32 × 147 sama dengan 42 × 112\n\n32 × 147 → 2 × 7 = 14 (Digit terakhir adalah 4)\n\n42 × 112 → 2 × 2 = 4 (Digit terakhir adalah 4)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n32 × 147 = 4704\n\n42 × 112 = 4704\n\nHasilnya sama. Jadi, jawabannya adalah E.\n\n---"
     },
     {
       "number": 43,
@@ -1784,44 +1787,44 @@
       "options": [
         {
           "label": "A",
-          "text": "$2430 ÷ 35$ sama dengan $1680 ÷ 25$",
+          "text": "2430 ÷ 35 sama dengan 1680 ÷ 25",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$1800 ÷ 45$ sama dengan $1200 ÷ 30$",
+          "text": "1800 ÷ 45 sama dengan 1200 ÷ 30",
           "images": [],
           "point": 5
         },
         {
           "label": "C",
-          "text": "$1540 ÷ 28$ sama dengan $2340 ÷ 39$",
+          "text": "1540 ÷ 28 sama dengan 2340 ÷ 39",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$1890 ÷ 42$ sama dengan $1740 ÷ 36$",
+          "text": "1890 ÷ 42 sama dengan 1740 ÷ 36",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "$2160 ÷ 54$ sama dengan $2730 ÷ 63$",
+          "text": "2160 ÷ 54 sama dengan 2730 ÷ 63",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**Ubah setiap pembagian menjadi perkalian setara dengan perkalian silang:**\n\nA. $2430 ÷ 35$ sama dengan $1680 ÷ 25$\n\n$2430/35 = 1680/25$\n\n$⇔ 2430 × 25 = 1680 × 35$\n\n$→ 2430 × 25$ sama dengan $1680 × 35$\n\nB. $1800 ÷ 45$ sama dengan $1200 ÷ 30$\n\n$1800/45 = 1200/30$\n\n$⇔ 1800 × 30 = 1200 × 45$\n\n$→ 1800 × 30$ sama dengan $1200 × 45$\n\nC. $1540 ÷ 28$ sama dengan $2340 ÷ 39$\n\n$1540/28 = 2340/39$\n\n$⇔ 1540 × 39 = 2340 × 28$\n\n$→ 1540 × 39$ sama dengan $2340 × 28$\n\nD. $1890 ÷ 42$ sama dengan $1740 ÷ 36$\n\n$1890/42 = 1740/36$\n\n$⇔ 1890 × 36 = 1740 × 42$\n\n$→ 1890 × 36$ sama dengan $1740 × 42$\n\nE. $2160 ÷ 54$ sama dengan $2730 ÷ 63$\n\n$2160/54 = 2730/63$\n\n$⇔ 2160 × 63 = 2730 × 54$\n\n$→ 2160 × 63$ sama dengan $2730 × 54$\n\n**Eliminasi 0 secara berseberangan di setiap opsi:**\n\nYang dimaksud dengan “berseberangan” adalah pada dua hasil perkalian yang sedang dibandingkan. Hilangkan satu nol di akhir salah satu faktor pada sisi kiri dan satu nol di akhir salah satu faktor pada sisi kanan secara berpasangan. Secara matematis, langkah ini membagi kedua hasil perkalian dengan 10, sehingga kesetaraan keduanya tetap terjaga. Untuk dua pasang nol, kedua hasil dibagi dengan 100. Hanya nol di akhir bilangan yang boleh dihilangkan, dengan jumlah yang sama pada kedua sisi.\n\n**Contoh setelah perkalian silang:** 1800 × 30 dibandingkan dengan 1200 × 45 menjadi 18 × 30 dibandingkan dengan 12 × 45; kedua hasil perkalian dibagi dengan 100.\n\nPada soal pembagian, penyederhanaan ini dilakukan terhadap hasil perkalian silang yang sudah dibentuk di atas.\n\n**Penyederhanaan setiap opsi:**\n\nA. $2430 × 25 = 1680 × 35$ → $243 × 25 = 168 × 35$\n\nB. $1800 × 30 = 1200 × 45$ → $18 × 30 = 12 × 45$\n\nC. $1540 × 39 = 2340 × 28$ → $154 × 39 = 234 × 28$\n\nD. $1890 × 36 = 1740 × 42$ → $189 × 36 = 174 × 42$\n\nE. $2160 × 63 = 2730 × 54$ → $216 × 63 = 273 × 54$\n\n**Periksa digit terakhir dari perkalian digit terakhir.**\n\nJika hasil digit terakhirnya sama, maka lanjutkan pengerjaan. Jika tidak sama, maka lanjutkan ke opsi berikutnya.\n\nA. $243 × 25$ sama dengan $168 × 35$\n\n$243 × 25 → 3 × 5 = 15$ (Digit terakhir adalah $5$)\n\n$168 × 35 → 8 × 5 = 40$ (Digit terakhir adalah $0$)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nB. $18 × 30$ sama dengan $12 × 45$\n\n$18 × 30 → 8 × 0 = 0$ (Digit terakhir adalah $0$)\n\n$12 × 45 → 2 × 5 = 10$ (Digit terakhir adalah $0$)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n$18 × 30 = 540$\n\n$12 × 45 = 540$\n\nHasilnya sama. Jadi, jawabannya adalah B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**Ubah setiap pembagian menjadi perkalian setara dengan perkalian silang:**\n\nA. 2430 ÷ 35 sama dengan 1680 ÷ 25\n\n2430/35 = 1680/25\n\n⇔ 2430 × 25 = 1680 × 35\n\n→ 2430 × 25 sama dengan 1680 × 35\n\nB. 1800 ÷ 45 sama dengan 1200 ÷ 30\n\n1800/45 = 1200/30\n\n⇔ 1800 × 30 = 1200 × 45\n\n→ 1800 × 30 sama dengan 1200 × 45\n\nC. 1540 ÷ 28 sama dengan 2340 ÷ 39\n\n1540/28 = 2340/39\n\n⇔ 1540 × 39 = 2340 × 28\n\n→ 1540 × 39 sama dengan 2340 × 28\n\nD. 1890 ÷ 42 sama dengan 1740 ÷ 36\n\n1890/42 = 1740/36\n\n⇔ 1890 × 36 = 1740 × 42\n\n→ 1890 × 36 sama dengan 1740 × 42\n\nE. 2160 ÷ 54 sama dengan 2730 ÷ 63\n\n2160/54 = 2730/63\n\n⇔ 2160 × 63 = 2730 × 54\n\n→ 2160 × 63 sama dengan 2730 × 54\n\n**Eliminasi 0 secara berseberangan di setiap opsi:**\n\nYang dimaksud dengan “berseberangan” adalah pada dua hasil perkalian yang sedang dibandingkan. Hilangkan satu nol di akhir salah satu faktor pada sisi kiri dan satu nol di akhir salah satu faktor pada sisi kanan secara berpasangan. Secara matematis, langkah ini membagi kedua hasil perkalian dengan 10, sehingga kesetaraan keduanya tetap terjaga. Untuk dua pasang nol, kedua hasil dibagi dengan 100. Hanya nol di akhir bilangan yang boleh dihilangkan, dengan jumlah yang sama pada kedua sisi.\n\n**Contoh setelah perkalian silang:** 1800 × 30 dibandingkan dengan 1200 × 45 menjadi 18 × 30 dibandingkan dengan 12 × 45; kedua hasil perkalian dibagi dengan 100.\n\nPada soal pembagian, penyederhanaan ini dilakukan terhadap hasil perkalian silang yang sudah dibentuk di atas.\n\n**Penyederhanaan setiap opsi:**\n\nA. 2430 × 25 = 1680 × 35 → 243 × 25 = 168 × 35\n\nB. 1800 × 30 = 1200 × 45 → 18 × 30 = 12 × 45\n\nC. 1540 × 39 = 2340 × 28 → 154 × 39 = 234 × 28\n\nD. 1890 × 36 = 1740 × 42 → 189 × 36 = 174 × 42\n\nE. 2160 × 63 = 2730 × 54 → 216 × 63 = 273 × 54\n\n**Periksa digit terakhir dari perkalian digit terakhir.**\n\nJika hasil digit terakhirnya sama, maka lanjutkan pengerjaan. Jika tidak sama, maka lanjutkan ke opsi berikutnya.\n\nA. 243 × 25 sama dengan 168 × 35\n\n243 × 25 → 3 × 5 = 15 (Digit terakhir adalah 5)\n\n168 × 35 → 8 × 5 = 40 (Digit terakhir adalah 0)\n\nKarena digit terakhirnya berbeda, maka lanjutkan ke opsi selanjutnya.\n\nB. 18 × 30 sama dengan 12 × 45\n\n18 × 30 → 8 × 0 = 0 (Digit terakhir adalah 0)\n\n12 × 45 → 2 × 5 = 10 (Digit terakhir adalah 0)\n\nKarena digit terakhirnya sama, maka lakukan perkalian penuhnya.\n\n18 × 30 = 540\n\n12 × 45 = 540\n\nHasilnya sama. Jadi, jawabannya adalah B.\n\n---"
     },
     {
       "number": 44,
       "subtest": "TIU",
       "orderInSubtest": 14,
       "level": "Mudah",
-      "text": "Bilangan real x memenuhi $x² = 49$. Berapa x?\n\n(1) $x < 9$.\n\n(2) $x > 0$.",
+      "text": "Bilangan real x memenuhi x² = 49. Berapa x?\n\n(1) x < 9.\n\n(2) x > 0.",
       "images": [],
       "options": [
         {
@@ -1856,14 +1859,14 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nPersamaan $x² = 49$ mempunyai dua nilai real yang memenuhi, yaitu $x = 7$ atau\n\n$x = - 7$\n\nData dinyatakan cukup jika memilih tepat satu di antara keduanya.\n\n**2. Uji pernyataan (1) saja**\n\nTentukan dahulu kedua nilai yang memenuhi persamaan awal.\n\n$x² = 49$\n\n$x = ± √49$\n\n$x = - 7 atau x = 7$\n\nPernyataan (1) menyatakan x lebih kecil daripada 9. Baik −7 maupun 7 lebih kecil daripada 9.\n\nJadi, syarat tersebut tidak memilih salah satu nilai. Nilai x masih dapat −7 atau 7, sehingga pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nDari persamaan awal, x hanya dapat bernilai −7 atau 7. Pernyataan (2) menyatakan x positif.\n\nNilai −7 tidak memenuhi syarat positif, sedangkan 7 memenuhi. Dengan demikian, nilai x pasti 7.\n\nPernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nPersamaan x² = 49 mempunyai dua nilai real yang memenuhi, yaitu x = 7 atau\n\nx = - 7\n\nData dinyatakan cukup jika memilih tepat satu di antara keduanya.\n\n**2. Uji pernyataan (1) saja**\n\nTentukan dahulu kedua nilai yang memenuhi persamaan awal.\n\nx² = 49\n\nx = ± √49\n\nx = - 7 atau x = 7\n\nPernyataan (1) menyatakan x lebih kecil daripada 9. Baik −7 maupun 7 lebih kecil daripada 9.\n\nJadi, syarat tersebut tidak memilih salah satu nilai. Nilai x masih dapat −7 atau 7, sehingga pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nDari persamaan awal, x hanya dapat bernilai −7 atau 7. Pernyataan (2) menyatakan x positif.\n\nNilai −7 tidak memenuhi syarat positif, sedangkan 7 memenuhi. Dengan demikian, nilai x pasti 7.\n\nPernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
     },
     {
       "number": 45,
       "subtest": "TIU",
       "orderInSubtest": 15,
       "level": "Mudah",
-      "text": "Bilangan real $x$ memenuhi $|x - 4| = 6$. Berapa nilai $x$?\n\n(1) x bilangan genap.\n\n(2) $x < 4$.",
+      "text": "Bilangan real x memenuhi |x - 4| = 6. Berapa nilai x?\n\n(1) x bilangan genap.\n\n(2) x < 4.",
       "images": [],
       "options": [
         {
@@ -1898,14 +1901,14 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nDari $|x - 4| = 6$, terdapat dua kemungkinan, yaitu $x - 4 = 6$ atau\n\n$x - 4 = - 6$\n\nMaka kandidat awal adalah $x = 10$ dan\n\n$x = - 2$\n\nUji apakah setiap pernyataan menyisakan satu kandidat.\n\n**2. Uji pernyataan (1) saja**\n\nPersamaan nilai mutlak berarti selisih x dan 4 dapat sebesar 6 atau −6.\n\n$x - 4 = 6 atau x - 4 = - 6$\n\n$x = 4 + 6 atau x = 4 - 6$\n\n$x = 10 atau x = - 2$\n\nPernyataan (1) mengharuskan x genap. Nilai 10 maupun −2 sama-sama genap, sehingga keduanya tetap memenuhi syarat.\n\nNilai x belum dapat dipilih secara tunggal. Pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nPernyataan (2) mengharuskan x lebih kecil daripada 4. Dari dua nilai yang memenuhi persamaan awal, 10 tidak memenuhi batas tersebut, sedangkan −2 memenuhi.\n\nPeriksa kembali nilai yang tersisa:\n\n$| - 2 - 4 | = | - 6 | = 6$\n\nJadi, nilai x pasti −2 dan memenuhi persamaan awal. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nDari |x - 4| = 6, terdapat dua kemungkinan, yaitu x - 4 = 6 atau\n\nx - 4 = - 6\n\nMaka kandidat awal adalah x = 10 dan\n\nx = - 2\n\nUji apakah setiap pernyataan menyisakan satu kandidat.\n\n**2. Uji pernyataan (1) saja**\n\nPersamaan nilai mutlak berarti selisih x dan 4 dapat sebesar 6 atau −6.\n\nx - 4 = 6 atau x - 4 = - 6\n\nx = 4 + 6 atau x = 4 - 6\n\nx = 10 atau x = - 2\n\nPernyataan (1) mengharuskan x genap. Nilai 10 maupun −2 sama-sama genap, sehingga keduanya tetap memenuhi syarat.\n\nNilai x belum dapat dipilih secara tunggal. Pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nPernyataan (2) mengharuskan x lebih kecil daripada 4. Dari dua nilai yang memenuhi persamaan awal, 10 tidak memenuhi batas tersebut, sedangkan −2 memenuhi.\n\nPeriksa kembali nilai yang tersisa:\n\n| - 2 - 4 | = | - 6 | = 6\n\nJadi, nilai x pasti −2 dan memenuhi persamaan awal. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
     },
     {
       "number": 46,
       "subtest": "TIU",
       "orderInSubtest": 16,
       "level": "Sulit",
-      "text": "Diketahui $a$ dan $b$ merupakan bilangan bulat positif. Berapakah nilai $a + b$?\n\nTentukan apakah informasi pada pernyataan (1) dan (2) cukup untuk menjawab pertanyaan tersebut.\n\n(1) FPB dari $a$ dan $b$ adalah 6.\n\n(2) KPK dari $a$ dan $b$ adalah 72.",
+      "text": "Diketahui a dan b merupakan bilangan bulat positif. Berapakah nilai a + b?\n\nTentukan apakah informasi pada pernyataan (1) dan (2) cukup untuk menjawab pertanyaan tersebut.\n\n(1) FPB dari a dan b adalah 6.\n\n(2) KPK dari a dan b adalah 72.",
       "images": [],
       "options": [
         {
@@ -1940,14 +1943,14 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n**1. Diketahui dan Ditanyakan**\n\nFPB adalah faktor bersama terbesar, sedangkan KPK adalah kelipatan bersama positif terkecil. Mengetahui keduanya belum otomatis berarti jumlah kedua bilangan pasti.\n\n**2. Uji Pernyataan (1)**\n\nFPB 6 mengharuskan kedua bilangan kelipatan 6, tetapi belum menentukan besar masing-masing. Pasangan 6 dan 12 memiliki FPB 6 dengan jumlah 18; pasangan 6 dan 18 juga memiliki FPB 6 dengan jumlah 24. Pernyataan (1) tidak cukup.\n\n**3. Uji Pernyataan (2)**\n\nKPK 72 mengharuskan kedua bilangan membagi 72, tetapi belum menentukan pasangan yang digunakan. Pasangan 8 dan 9 memiliki KPK 72: faktor prima 8 hanya 2, sedangkan faktor prima 9 hanya 3, sehingga kelipatan bersama terkecilnya adalah 8 dikalikan 9. Jumlah kedua bilangan itu 17. Pasangan 6 dan 72 juga memiliki KPK 72 karena 72 merupakan kelipatan 6, tetapi jumlahnya 78. Pernyataan (2) tidak cukup.\n\n**4. Uji Gabungan Pernyataan (1) dan (2)**\n\nPeriksa dua pasangan berikut terhadap kedua syarat.\n\nPasangan pertama: $a = 6$ dan $b = 72$. Karena 72 kelipatan 6, FPB-nya 6 dan KPK-nya 72.\n\n$a + b = 6 + 72$\n\n$a + b = 78$\n\nPasangan kedua: $a = 18$ dan $b = 24$.\n\n$18 = 2 × 3²$\n\n$24 = 2³ × 3$\n\nUntuk FPB, gunakan faktor bersama dengan pangkat yang lebih kecil. Untuk KPK, gunakan semua faktor dengan pangkat yang lebih besar.\n\n$FPB (18,24) = 2 × 3$\n\n$FPB (18,24) = 6$\n\n$KPK (18,24) = 2³ × 3²$\n\n$KPK (18,24) = 72$\n\n$a + b = 18 + 24$\n\n$a + b = 42$\n\nKedua pasangan mempunyai FPB dan KPK yang sama, tetapi jumlahnya 78 atau 42. Jadi, jumlah $a + b$ belum dapat dipastikan. Gabungan tidak cukup.\n\n**5. Kesimpulan**\n\nMasing-masing pernyataan saja tidak cukup, dan gabungannya tetap tidak cukup. Jadi, jawabannya E.\n\n---"
+      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n**1. Diketahui dan Ditanyakan**\n\nFPB adalah faktor bersama terbesar, sedangkan KPK adalah kelipatan bersama positif terkecil. Mengetahui keduanya belum otomatis berarti jumlah kedua bilangan pasti.\n\n**2. Uji Pernyataan (1)**\n\nFPB 6 mengharuskan kedua bilangan kelipatan 6, tetapi belum menentukan besar masing-masing. Pasangan 6 dan 12 memiliki FPB 6 dengan jumlah 18; pasangan 6 dan 18 juga memiliki FPB 6 dengan jumlah 24. Pernyataan (1) tidak cukup.\n\n**3. Uji Pernyataan (2)**\n\nKPK 72 mengharuskan kedua bilangan membagi 72, tetapi belum menentukan pasangan yang digunakan. Pasangan 8 dan 9 memiliki KPK 72: faktor prima 8 hanya 2, sedangkan faktor prima 9 hanya 3, sehingga kelipatan bersama terkecilnya adalah 8 dikalikan 9. Jumlah kedua bilangan itu 17. Pasangan 6 dan 72 juga memiliki KPK 72 karena 72 merupakan kelipatan 6, tetapi jumlahnya 78. Pernyataan (2) tidak cukup.\n\n**4. Uji Gabungan Pernyataan (1) dan (2)**\n\nPeriksa dua pasangan berikut terhadap kedua syarat.\n\nPasangan pertama: a = 6 dan b = 72. Karena 72 kelipatan 6, FPB-nya 6 dan KPK-nya 72.\n\na + b = 6 + 72\n\na + b = 78\n\nPasangan kedua: a = 18 dan b = 24.\n\n18 = 2 × 3²\n\n24 = 2³ × 3\n\nUntuk FPB, gunakan faktor bersama dengan pangkat yang lebih kecil. Untuk KPK, gunakan semua faktor dengan pangkat yang lebih besar.\n\nFPB (18,24) = 2 × 3\n\nFPB (18,24) = 6\n\nKPK (18,24) = 2³ × 3²\n\nKPK (18,24) = 72\n\na + b = 18 + 24\n\na + b = 42\n\nKedua pasangan mempunyai FPB dan KPK yang sama, tetapi jumlahnya 78 atau 42. Jadi, jumlah a + b belum dapat dipastikan. Gabungan tidak cukup.\n\n**5. Kesimpulan**\n\nMasing-masing pernyataan saja tidak cukup, dan gabungannya tetap tidak cukup. Jadi, jawabannya E.\n\n---"
     },
     {
       "number": 47,
       "subtest": "TIU",
       "orderInSubtest": 17,
       "level": "Sulit",
-      "text": "Diketahui $n$ merupakan bilangan bulat positif. Apakah FPB dari $n$ dan 30 adalah 6?\n\nTentukan apakah informasi pada pernyataan (1) dan (2) cukup untuk menjawab pertanyaan tersebut.\n\n(1) $n$ merupakan faktor dari 36.\n\n(2) $n$ merupakan kelipatan 6.",
+      "text": "Diketahui n merupakan bilangan bulat positif. Apakah FPB dari n dan 30 adalah 6?\n\nTentukan apakah informasi pada pernyataan (1) dan (2) cukup untuk menjawab pertanyaan tersebut.\n\n(1) n merupakan faktor dari 36.\n\n(2) n merupakan kelipatan 6.",
       "images": [],
       "options": [
         {
@@ -1982,7 +1985,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "**Jawaban: C**\n\n**Pembahasan:**\n\n**1. Diketahui dan Ditanyakan**\n\nFaktorkan bilangan yang dibandingkan dengan $n$.\n\n$30 = 2 × 3 × 5$\n\nAgar FPB-nya tepat 6, faktor bersama harus 2 dan 3, sedangkan faktor 5 tidak boleh ikut menjadi faktor bersama. Jadi, $n$ harus memiliki faktor 2 dan 3, tetapi tidak boleh memiliki faktor 5.\n\n**2. Uji Pernyataan (1)**\n\nFaktor 36 tidak semuanya mempunyai FPB 6 dengan 30. Nilai $n = 1$ memberi FPB 1, sedangkan $n = 6$ memberi FPB 6. Pernyataan (1) tidak cukup.\n\n**3. Uji Pernyataan (2)**\n\nKelipatan 6 memastikan faktor 2 dan 3, tetapi masih dapat memiliki faktor 5. Jika $n = 6$, FPB dengan 30 adalah 6; jika $n = 30$, FPB-nya 30. Pernyataan (2) tidak cukup.\n\n**4. Uji Gabungan Pernyataan (1) dan (2)**\n\nDari (1), $n$ membagi 36.\n\n$36 = 2² × 3²$\n\nJadi, $n$ tidak mempunyai faktor 5: jika faktor 5 ada pada pembagi $n$, bilangan 36 juga harus memiliki faktor 5, padahal faktorisasi 36 hanya memuat 2 dan 3. Dari (2), $n$ mempunyai faktor 2 dan 3 karena merupakan kelipatan 6.\n\n$30 = 2 × 3 × 5$\n\nFaktor prima bersama $n$ dan 30 tepat 2 dan 3. Maka:\n\n$FPB (n , 30) = 2 × 3$\n\n$FPB (n , 30) = 6$\n\nJawaban selalu ya. Data konsisten, misalnya $n = 6$. Gabungan cukup.\n\n**5. Kesimpulan**\n\nMasing-masing pernyataan saja tidak cukup, tetapi gabungannya cukup. Jadi, jawabannya C.\n\n---"
+      "explanation": "**Jawaban: C**\n\n**Pembahasan:**\n\n**1. Diketahui dan Ditanyakan**\n\nFaktorkan bilangan yang dibandingkan dengan n.\n\n30 = 2 × 3 × 5\n\nAgar FPB-nya tepat 6, faktor bersama harus 2 dan 3, sedangkan faktor 5 tidak boleh ikut menjadi faktor bersama. Jadi, n harus memiliki faktor 2 dan 3, tetapi tidak boleh memiliki faktor 5.\n\n**2. Uji Pernyataan (1)**\n\nFaktor 36 tidak semuanya mempunyai FPB 6 dengan 30. Nilai n = 1 memberi FPB 1, sedangkan n = 6 memberi FPB 6. Pernyataan (1) tidak cukup.\n\n**3. Uji Pernyataan (2)**\n\nKelipatan 6 memastikan faktor 2 dan 3, tetapi masih dapat memiliki faktor 5. Jika n = 6, FPB dengan 30 adalah 6; jika n = 30, FPB-nya 30. Pernyataan (2) tidak cukup.\n\n**4. Uji Gabungan Pernyataan (1) dan (2)**\n\nDari (1), n membagi 36.\n\n36 = 2² × 3²\n\nJadi, n tidak mempunyai faktor 5: jika faktor 5 ada pada pembagi n, bilangan 36 juga harus memiliki faktor 5, padahal faktorisasi 36 hanya memuat 2 dan 3. Dari (2), n mempunyai faktor 2 dan 3 karena merupakan kelipatan 6.\n\n30 = 2 × 3 × 5\n\nFaktor prima bersama n dan 30 tepat 2 dan 3. Maka:\n\nFPB (n, 30) = 2 × 3\n\nFPB (n, 30) = 6\n\nJawaban selalu ya. Data konsisten, misalnya n = 6. Gabungan cukup.\n\n**5. Kesimpulan**\n\nMasing-masing pernyataan saja tidak cukup, tetapi gabungannya cukup. Jadi, jawabannya C.\n\n---"
     },
     {
       "number": 48,
@@ -2024,7 +2027,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nGunakan hubungan jarak\n\n$s = v t$\n\nLajunya $48$ km/jam, sehingga waktu harus dikonversi ke jam sebelum dikalikan.\n\n**2. Uji pernyataan (1) saja**\n\nPilih durasi 75 dan 90 menit karena keduanya lebih dari satu jam.\n\nKonversinya $75 / 60 = 1,25$ dan\n\n$90 / 60 = 1,5 jam$\n\nPada laju 48 km/jam, jaraknya $48 (1,25) = 60$ dan\n\n$48 (1,5) = 72 km$\n\nDurasi sama-sama lebih dari satu jam, tetapi jarak yang ditempuh dapat 60 km atau 72 km. Pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nKonversi durasi ke jam, yaitu\n\n$75 / 60 = 1,25 jam$\n\nKarena lajunya 48 km/jam tanpa berhenti, jaraknya\n\n$48 (1,25) = 60 km$\n\nJarak yang ditempuh pasti 60 km. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nGunakan hubungan jarak\n\ns = v t\n\nLajunya 48 km/jam, sehingga waktu harus dikonversi ke jam sebelum dikalikan.\n\n**2. Uji pernyataan (1) saja**\n\nPilih durasi 75 dan 90 menit karena keduanya lebih dari satu jam.\n\nKonversinya 75 / 60 = 1,25 dan\n\n90 / 60 = 1,5 jam\n\nPada laju 48 km/jam, jaraknya 48 (1,25) = 60 dan\n\n48 (1,5) = 72 km\n\nDurasi sama-sama lebih dari satu jam, tetapi jarak yang ditempuh dapat 60 km atau 72 km. Pernyataan (1) tidak cukup.\n\n**3. Uji pernyataan (2) saja**\n\nKonversi durasi ke jam, yaitu\n\n75 / 60 = 1,25 jam\n\nKarena lajunya 48 km/jam tanpa berhenti, jaraknya\n\n48 (1,25) = 60 km\n\nJarak yang ditempuh pasti 60 km. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja tidak cukup, sedangkan pernyataan (2) saja cukup. Jadi, jawabannya B.\n\n---"
     },
     {
       "number": 49,
@@ -2066,7 +2069,7 @@
         }
       ],
       "correctLabel": "A",
-      "explanation": "**Jawaban: A**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nDua pelari berlawanan arah bertemu lagi ketika jumlah jarak mereka sama dengan satu keliling lintasan.\n\nLaju gabungan $5 + 3 = 8$ $m / s$.\n\nJika kelilingnya $L$, waktu pertama\n\n$t = L / 8 detik$\n\n**2. Uji pernyataan (1) saja**\n\nKarena berlawanan arah, laju menutup satu keliling adalah\n\n$5 + 3 = 8 m/s$\n\nPertemuan pertama terjadi setelah menutup 400 m.\n\nWaktunya\n\n$400 / 8 = 50 detik$\n\nWaktu pertemuan pertama pasti 50 detik. Pernyataan (1) cukup.\n\n**3. Uji pernyataan (2) saja**\n\nBelum disebutkan pelari mana yang menempuh 250 m.\n\n**Contoh 1**\n\nJika pelari cepat, waktunya $250 / 5 = 50$ detik dan keliling yang sesuai\n\n$8 (50) = 400 m$\n\n**Contoh 2**\n\nJika pelari lambat, waktunya $250 / 3$ detik dan kelilingnya\n\n$8 (250 / 3) = 2000 / 3 m$\n\nKedua keliling mungkin karena panjang lintasan pada (1) tidak dipakai.\n\nJika pelari cepat yang menempuh 250 m, waktu pertemuannya 50 detik. Jika pelari lambat yang menempuh 250 m, waktunya 250/3 detik, yaitu 83⅓ detik. Karena identitas pelari belum ditentukan, waktu pertemuan belum pasti. Pernyataan (2) tidak cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup. Jadi, jawabannya A.\n\n---"
+      "explanation": "**Jawaban: A**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nDua pelari berlawanan arah bertemu lagi ketika jumlah jarak mereka sama dengan satu keliling lintasan.\n\nLaju gabungan 5 + 3 = 8 m / s.\n\nJika kelilingnya L, waktu pertama\n\nt = L / 8 detik\n\n**2. Uji pernyataan (1) saja**\n\nKarena berlawanan arah, laju menutup satu keliling adalah\n\n5 + 3 = 8 m/s\n\nPertemuan pertama terjadi setelah menutup 400 m.\n\nWaktunya\n\n400 / 8 = 50 detik\n\nWaktu pertemuan pertama pasti 50 detik. Pernyataan (1) cukup.\n\n**3. Uji pernyataan (2) saja**\n\nBelum disebutkan pelari mana yang menempuh 250 m.\n\n**Contoh 1**\n\nJika pelari cepat, waktunya 250 / 5 = 50 detik dan keliling yang sesuai\n\n8 (50) = 400 m\n\n**Contoh 2**\n\nJika pelari lambat, waktunya 250 / 3 detik dan kelilingnya\n\n8 (250 / 3) = 2000 / 3 m\n\nKedua keliling mungkin karena panjang lintasan pada (1) tidak dipakai.\n\nJika pelari cepat yang menempuh 250 m, waktu pertemuannya 50 detik. Jika pelari lambat yang menempuh 250 m, waktunya 250/3 detik, yaitu 83⅓ detik. Karena identitas pelari belum ditentukan, waktu pertemuan belum pasti. Pernyataan (2) tidak cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup. Jadi, jawabannya A.\n\n---"
     },
     {
       "number": 50,
@@ -2108,7 +2111,7 @@
         }
       ],
       "correctLabel": "D",
-      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nKurir belakang menutup jarak awal dengan laju relatif\n\n$54 - 36 = 18 km/jam$\n\nJika jarak awal $d$ km, waktu menyusul\n\n$t = d / 18 jam$\n\n**2. Uji pernyataan (1) saja**\n\nKurir belakang memperkecil jarak dengan laju relatif\n\n$54 - 36 = 18 km/jam$\n\nUntuk menutup 9 km diperlukan $9 / 18 = 1 / 2$ jam atau\n\n$60 / 2 = 30 menit$\n\nWaktu yang diperlukan kurir belakang untuk menyusul pasti 30 menit. Pernyataan (1) cukup.\n\n**3. Uji pernyataan (2) saja**\n\nWaktu bergerak kedua kurir sama karena mulai bersama.\n\nKurir depan menempuh 18 km dengan laju 36 km/jam, sehingga waktu hingga tersusul $18 / 36 = 1 / 2$ jam atau 30 menit.\n\nWaktu sampai kurir depan tersusul pasti 30 menit. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja cukup dan pernyataan (2) saja juga cukup. Keduanya berhasil ketika diuji secara terpisah. Jadi, jawabannya D.\n\n---"
+      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n**1. Pahami informasi awal dan target**\n\nKurir belakang menutup jarak awal dengan laju relatif\n\n54 - 36 = 18 km/jam\n\nJika jarak awal d km, waktu menyusul\n\nt = d / 18 jam\n\n**2. Uji pernyataan (1) saja**\n\nKurir belakang memperkecil jarak dengan laju relatif\n\n54 - 36 = 18 km/jam\n\nUntuk menutup 9 km diperlukan 9 / 18 = 1 / 2 jam atau\n\n60 / 2 = 30 menit\n\nWaktu yang diperlukan kurir belakang untuk menyusul pasti 30 menit. Pernyataan (1) cukup.\n\n**3. Uji pernyataan (2) saja**\n\nWaktu bergerak kedua kurir sama karena mulai bersama.\n\nKurir depan menempuh 18 km dengan laju 36 km/jam, sehingga waktu hingga tersusul 18 / 36 = 1 / 2 jam atau 30 menit.\n\nWaktu sampai kurir depan tersusul pasti 30 menit. Pernyataan (2) cukup.\n\n**4. Tentukan pilihan jawaban**\n\nPernyataan (1) saja cukup dan pernyataan (2) saja juga cukup. Keduanya berhasil ketika diuji secara terpisah. Jadi, jawabannya D.\n\n---"
     },
     {
       "number": 51,
@@ -2150,7 +2153,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n(1) RW 01: $18 + 9 + 11 + 7 = 45$ orang.\n\nRW 02: $15 + 12 + 8 + 10 = 45$ orang. Kedua total sama, benar.\n\n(2) Daur ulang: $11 + 8 + 9 = 28$ orang, benar.\n\n(3) Kebun warga: $14 > 12 > 9$; RW 03 terbanyak, benar.\n\n(4) RW 03: $12 + 14 + 9 + 9 = 44$ orang.\n\nSelisih: $45 - 44 = 1 ≠ 2$ orang, salah; coret C, D, dan E.\n\nBenar: 1, 2, dan 3. Opsi A tidak memuat pernyataan (3), sehingga kombinasi lengkap terdapat pada opsi B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n(1) RW 01: 18 + 9 + 11 + 7 = 45 orang.\n\nRW 02: 15 + 12 + 8 + 10 = 45 orang. Kedua total sama, benar.\n\n(2) Daur ulang: 11 + 8 + 9 = 28 orang, benar.\n\n(3) Kebun warga: 14 > 12 > 9; RW 03 terbanyak, benar.\n\n(4) RW 03: 12 + 14 + 9 + 9 = 44 orang.\n\nSelisih: 45 - 44 = 1 ≠ 2 orang, salah; coret C, D, dan E.\n\nBenar: 1, 2, dan 3. Opsi A tidak memuat pernyataan (3), sehingga kombinasi lengkap terdapat pada opsi B.\n\n---"
     },
     {
       "number": 52,
@@ -2192,49 +2195,49 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\nHarga per kursi: A $900.000 ÷ 20 = 45.000$; B $1.330.000 ÷ 35 = 38.000$; C $1.800.000 ÷ 50 = 36.000$.\n\nPeriksa kapasitas dan biaya setiap kombinasi.\n\nA. Kapasitas: $7 (20) = 140$ kursi.\n\nBiaya: $7 (900.000) = 6.300.000$ rupiah.\n\nB. Kapasitas: $4 (35) = 140$ kursi.\n\nBiaya: $4 (1.330.000) = 5.320.000$ rupiah.\n\nC. Kapasitas: $4 (20) + 1 (50) = 130$ kursi.\n\nBiaya: $4 (900.000) + 1 (1.800.000) = 5.400.000$ rupiah.\n\nD. Kapasitas: $3 (50) = 150$ kursi.\n\nBiaya: $3 (1.800.000) = 5.400.000$ rupiah.\n\nE. Kapasitas: $1 (35) + 2 (50) = 135$ kursi.\n\nBiaya: $1 (1.330.000) + 2 (1.800.000) = 4.930.000$ rupiah.\n\nSeluruh pilihan memiliki kapasitas yang cukup. Biaya terendah adalah Rp4.930.000 untuk 1 bus B dan 2 bus C, dengan kapasitas 135 kursi. Jadi, pilihan paling hemat adalah opsi E.\n\n---"
+      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\nHarga per kursi: A 900.000 ÷ 20 = 45.000; B 1.330.000 ÷ 35 = 38.000; C 1.800.000 ÷ 50 = 36.000.\n\nPeriksa kapasitas dan biaya setiap kombinasi.\n\nA. Kapasitas: 7 (20) = 140 kursi.\n\nBiaya: 7 (900.000) = 6.300.000 rupiah.\n\nB. Kapasitas: 4 (35) = 140 kursi.\n\nBiaya: 4 (1.330.000) = 5.320.000 rupiah.\n\nC. Kapasitas: 4 (20) + 1 (50) = 130 kursi.\n\nBiaya: 4 (900.000) + 1 (1.800.000) = 5.400.000 rupiah.\n\nD. Kapasitas: 3 (50) = 150 kursi.\n\nBiaya: 3 (1.800.000) = 5.400.000 rupiah.\n\nE. Kapasitas: 1 (35) + 2 (50) = 135 kursi.\n\nBiaya: 1 (1.330.000) + 2 (1.800.000) = 4.930.000 rupiah.\n\nSeluruh pilihan memiliki kapasitas yang cukup. Biaya terendah adalah Rp4.930.000 untuk 1 bus B dan 2 bus C, dengan kapasitas 135 kursi. Jadi, pilihan paling hemat adalah opsi E.\n\n---"
     },
     {
       "number": 53,
       "subtest": "TIU",
       "orderInSubtest": 23,
       "level": "Sedang",
-      "text": "$24,19,28,23,32,27 , . . . , . . .$",
+      "text": "24,19,28,23,32,27, . . ., . . .",
       "images": [],
       "options": [
         {
           "label": "A",
-          "text": "$31,36$",
+          "text": "31,36",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$36,35$",
+          "text": "36,35",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "$32,31$",
+          "text": "32,31",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$36,31$",
+          "text": "36,31",
           "images": [],
           "point": 5
         },
         {
           "label": "E",
-          "text": "$40,35$",
+          "text": "40,35",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "D",
-      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n![image1.png](images/fbae84e4e2cca5b2401d8991784343e0.webp)\n\n↓ ↑ ↓ artinya 2 towew\n\nPola yang terlihat:\n\n![image2.png](images/35ca27dabd8c264b7c5138b6baa00c1f.webp)\n\nPada larik ganjil, suku berikutnya adalah $32 + 4 = 36$.\n\nPada larik genap, suku berikutnya adalah $27 + 4 = 31$.\n\nJadi, dua bilangan berikutnya adalah 36 dan 31. Jawaban yang benar adalah D.\n\n---"
+      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n![image1.png](images/fbae84e4e2cca5b2401d8991784343e0.webp)\n\n↓ ↑ ↓ artinya 2 towew\n\nPola yang terlihat:\n\n![image2.png](images/35ca27dabd8c264b7c5138b6baa00c1f.webp)\n\nPada larik ganjil, suku berikutnya adalah 32 + 4 = 36.\n\nPada larik genap, suku berikutnya adalah 27 + 4 = 31.\n\nJadi, dua bilangan berikutnya adalah 36 dan 31. Jawaban yang benar adalah D.\n\n---"
     },
     {
       "number": 54,
@@ -2246,37 +2249,37 @@
       "options": [
         {
           "label": "A",
-          "text": "$44$",
+          "text": "44",
           "images": [],
           "point": 5
         },
         {
           "label": "B",
-          "text": "$41$",
+          "text": "41",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "$43$",
+          "text": "43",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$46$",
+          "text": "46",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "$48$",
+          "text": "48",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "A",
-      "explanation": "**Jawaban: A**\n\n**Pembahasan:**\n\n![matriks-12.png](images/a6b94cbffe2ca45c5df597a5e6918380.webp)\n\nBaca dari kiri atas mengikuti spiral searah jarum jam menuju pusat. Urutannya $14,19,24,29,34,39 , x , 49,54$.\n\nSetiap langkah menambah $5$, sehingga $x = 39 + 5 = 44$.\n\nPenyelesaian x berdasarkan pola:\n\n$39 + 5 = x$\n\n$x = 44$\n\nJadi, jawaban yang benar adalah A.\n\n---"
+      "explanation": "**Jawaban: A**\n\n**Pembahasan:**\n\n![matriks-12.png](images/a6b94cbffe2ca45c5df597a5e6918380.webp)\n\nBaca dari kiri atas mengikuti spiral searah jarum jam menuju pusat. Urutannya 14,19,24,29,34,39, x, 49,54.\n\nSetiap langkah menambah 5, sehingga x = 39 + 5 = 44.\n\nPenyelesaian x berdasarkan pola:\n\n39 + 5 = x\n\nx = 44\n\nJadi, jawaban yang benar adalah A.\n\n---"
     },
     {
       "number": 55,
@@ -2288,37 +2291,37 @@
       "options": [
         {
           "label": "A",
-          "text": "$36$",
+          "text": "36",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$39$",
+          "text": "39",
           "images": [],
           "point": 5
         },
         {
           "label": "C",
-          "text": "$38$",
+          "text": "38",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$41$",
+          "text": "41",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "$43$",
+          "text": "43",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "B",
-      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n![image11.png](images/1a8b005d6a93cb524e10b74194ddf10e.webp)\n\nPola yang digunakan adalah operasi antarbaris. B menyatakan Baris. Semua operasi berlaku pada angka yang posisinya bersesuaian, bukan pada jumlah seluruh isi baris.\n\nHubungan: $B_{1}³ + B_{2} = B_{3}$.\n\nPosisi 1 pada setiap baris: $(2)³ + (8) = 16$.\n\nPosisi 2 pada setiap baris: $(5)³ + (6) = 131$.\n\nPosisi 3 pada setiap baris: $(3)³ + (12) = x$.\n\nPenyelesaian x berdasarkan pola:\n\n$3³ + 12 = x$\n\n$27 + 12 = x$\n\n$x = 39$\n\nJadi, jawaban yang benar adalah B.\n\n---"
+      "explanation": "**Jawaban: B**\n\n**Pembahasan:**\n\n![image11.png](images/1a8b005d6a93cb524e10b74194ddf10e.webp)\n\nPola yang digunakan adalah operasi antarbaris. B menyatakan Baris. Semua operasi berlaku pada angka yang posisinya bersesuaian, bukan pada jumlah seluruh isi baris.\n\nHubungan: B_{1}³ + B_{2} = B_{3}.\n\nPosisi 1 pada setiap baris: (2)³ + (8) = 16.\n\nPosisi 2 pada setiap baris: (5)³ + (6) = 131.\n\nPosisi 3 pada setiap baris: (3)³ + (12) = x.\n\nPenyelesaian x berdasarkan pola:\n\n3³ + 12 = x\n\n27 + 12 = x\n\nx = 39\n\nJadi, jawaban yang benar adalah B.\n\n---"
     },
     {
       "number": 56,
@@ -2330,37 +2333,37 @@
       "options": [
         {
           "label": "A",
-          "text": "$3$",
+          "text": "3",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$5$",
+          "text": "5",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "$8$",
+          "text": "8",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$10$",
+          "text": "10",
           "images": [],
           "point": 0
         },
         {
           "label": "E",
-          "text": "$6$",
+          "text": "6",
           "images": [],
           "point": 5
         }
       ],
       "correctLabel": "E",
-      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n![image32.png](images/39b673677e8070e004365d44c835e523.webp)\n\nMisalkan Urutan adalah $u$ dan Nilai adalah $y$. Bandingkan perubahan nilai dengan perubahan urutan.\n\nDua pasangan pembanding memberi pengali $(68 - 74)/(3 - 1) = -3$. Substitusi pasangan pertama memberi konstanta $74 - (-3 × 1) = 77$. Jadi $y = -3 × u + 77$.\n\nPemeriksaan semua pasangan diketahui dengan rumus tersebut. $1 → 74 , 3 → 68 , 9 → 50 , 11 → 44 , 12 → 41 , 14 → 35 , 18 → 23$.\n\nPenyelesaian x berdasarkan pola.\n\n$- 3 × x + 77 = 59$\n\n$x = (59 - 77)/(-3)$\n\n$x = 6$\n\nSubstitusi $u = 6$ menghasilkan $y = 59$ dan letaknya sesuai urutan tabel.\n\nJadi, jawaban yang benar adalah E.\n\n---"
+      "explanation": "**Jawaban: E**\n\n**Pembahasan:**\n\n![image32.png](images/39b673677e8070e004365d44c835e523.webp)\n\nMisalkan Urutan adalah u dan Nilai adalah y. Bandingkan perubahan nilai dengan perubahan urutan.\n\nDua pasangan pembanding memberi pengali (68 - 74)/(3 - 1) = -3. Substitusi pasangan pertama memberi konstanta 74 - (-3 × 1) = 77. Jadi y = -3 × u + 77.\n\nPemeriksaan semua pasangan diketahui dengan rumus tersebut. 1 → 74, 3 → 68, 9 → 50, 11 → 44, 12 → 41, 14 → 35, 18 → 23.\n\nPenyelesaian x berdasarkan pola.\n\n- 3 × x + 77 = 59\n\nx = (59 - 77)/(-3)\n\nx = 6\n\nSubstitusi u = 6 menghasilkan y = 59 dan letaknya sesuai urutan tabel.\n\nJadi, jawaban yang benar adalah E.\n\n---"
     },
     {
       "number": 57,
@@ -2372,37 +2375,37 @@
       "options": [
         {
           "label": "A",
-          "text": "$14$",
+          "text": "14",
           "images": [],
           "point": 0
         },
         {
           "label": "B",
-          "text": "$16$",
+          "text": "16",
           "images": [],
           "point": 0
         },
         {
           "label": "C",
-          "text": "$19$",
+          "text": "19",
           "images": [],
           "point": 0
         },
         {
           "label": "D",
-          "text": "$17$",
+          "text": "17",
           "images": [],
           "point": 5
         },
         {
           "label": "E",
-          "text": "$21$",
+          "text": "21",
           "images": [],
           "point": 0
         }
       ],
       "correctLabel": "D",
-      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n![image31.png](images/7684bf0227a667291ef038a2baba9a2e.webp)\n\nMisalkan Urutan adalah $u$ dan Nilai adalah $y$. Bandingkan perubahan nilai dengan perubahan urutan.\n\nDua pasangan pembanding memberi pengali $(45 - 10)/(6 - 1) = 7$. Substitusi pasangan pertama memberi konstanta $10 - (7 × 1) = 3$. Jadi $y = 7 × u + 3$.\n\nPemeriksaan semua pasangan diketahui dengan rumus tersebut. $1 → 10 , 6 → 45 , 8 → 59 , 12 → 87 , 17 → 122 , 19 → 136$.\n\nPenyelesaian x berdasarkan pola.\n\n$x = 7 × (2) + 3$\n\n$x = 7 × 2 + 3$\n\n$x = 17$\n\nJadi, jawaban yang benar adalah D.\n\n---"
+      "explanation": "**Jawaban: D**\n\n**Pembahasan:**\n\n![image31.png](images/7684bf0227a667291ef038a2baba9a2e.webp)\n\nMisalkan Urutan adalah u dan Nilai adalah y. Bandingkan perubahan nilai dengan perubahan urutan.\n\nDua pasangan pembanding memberi pengali (45 - 10)/(6 - 1) = 7. Substitusi pasangan pertama memberi konstanta 10 - (7 × 1) = 3. Jadi y = 7 × u + 3.\n\nPemeriksaan semua pasangan diketahui dengan rumus tersebut. 1 → 10, 6 → 45, 8 → 59, 12 → 87, 17 → 122, 19 → 136.\n\nPenyelesaian x berdasarkan pola.\n\nx = 7 × (2) + 3\n\nx = 7 × 2 + 3\n\nx = 17\n\nJadi, jawaban yang benar adalah D.\n\n---"
     },
     {
       "number": 58,

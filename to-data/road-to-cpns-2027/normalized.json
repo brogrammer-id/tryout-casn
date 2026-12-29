@@ -1,7 +1,10 @@
 {
   "slug": "road-to-cpns-2027",
   "title": "Road to CPNS 2027",
-  "source": { "name": "rekrutmencpns.id", "url": "http://rekrutmencpns.id" },
+  "source": {
+    "name": "rekrutmencpns.id",
+    "url": "http://rekrutmencpns.id"
+  },
   "durationMinutes": 100,
   "counts": {
     "TWK": 30,
@@ -1566,7 +1569,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "1596÷38 ≈ 42; 42×47 = 1974, sehingga hasil yang paling dekat adalah sekitar 1.950."
+      "explanation": "1596 ÷ 38 ≈ 42; 42 × 47 = 1974, sehingga hasil yang paling dekat adalah sekitar 1.950."
     },
     {
       "number": 39,
@@ -1607,7 +1610,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "2926÷77 = 38 dan 1748÷46 = 38, jadi kedua hasil pembagian sama persis."
+      "explanation": "2926 ÷ 77 = 38 dan 1748 ÷ 46 = 38, jadi kedua hasil pembagian sama persis."
     },
     {
       "number": 40,
@@ -1648,7 +1651,7 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "1350÷30 = 45 dan 1620÷36 = 45; jumlah barang per kendaraan sama."
+      "explanation": "1350 ÷ 30 = 45 dan 1620 ÷ 36 = 45; jumlah barang per kendaraan sama."
     },
     {
       "number": 41,
@@ -1689,13 +1692,13 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "28×45 = 1260 dan 1260÷1 = 1260, jadi kedua kartu menghasilkan nilai yang sama."
+      "explanation": "28 × 45 = 1260 dan 1260 ÷ 1 = 1260, jadi kedua kartu menghasilkan nilai yang sama."
     },
     {
       "number": 42,
       "subtest": "TIU",
       "orderInSubtest": 12,
-      "text": "Sebuah dinas akan memberangkatkan 200 peserta kegiatan bimbingan teknis ke lokasi pelatihan. Tersedia tiga jenis kendaraan sewaan berikut.\n\nJenis Kendaraan\tKapasitas\tBiaya Sewa per Unit\nBus Besar\t45 orang\tRp2.100.000\nBus Sedang\t32 orang\tRp1.500.000\nElf\t16 orang\tRp780.000\n\nPengemudi yang tersedia hanya 5 orang, dan setiap kendaraan wajib dikemudikan oleh satu pengemudi. Jika seluruh peserta harus terangkut dalam satu kali keberangkatan, kombinasi kendaraan manakah yang menghasilkan biaya sewa paling hemat?",
+      "text": "Sebuah dinas akan memberangkatkan 200 peserta kegiatan bimbingan teknis ke lokasi pelatihan. Tersedia tiga jenis kendaraan sewaan berikut.\n\n| Jenis Kendaraan | Kapasitas | Biaya Sewa per Unit |\n| --- | --- | --- |\n| Bus Besar | 45 orang | Rp2.100.000 |\n| Bus Sedang | 32 orang | Rp1.500.000 |\n| Elf | 16 orang | Rp780.000 |\n\nPengemudi yang tersedia hanya 5 orang, dan setiap kendaraan wajib dikemudikan oleh satu pengemudi. Jika seluruh peserta harus terangkut dalam satu kali keberangkatan, kombinasi kendaraan manakah yang menghasilkan biaya sewa paling hemat?",
       "images": [],
       "options": [
         {
@@ -1730,7 +1733,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Empat bus besar dan satu bus sedang menyediakan 4×45+32 = 212 kursi dengan lima pengemudi; dibanding kombinasi yang memenuhi kapasitas, biayanya paling rendah."
+      "explanation": "Empat bus besar dan satu bus sedang menyediakan 4 × 45 + 32 = 212 kursi dengan lima pengemudi; dibanding kombinasi yang memenuhi kapasitas, biayanya paling rendah."
     },
     {
       "number": 43,
@@ -1771,13 +1774,13 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "Dari p²=49, p bernilai −7 atau 7; dari q³=−343, q=−7. Pada kedua kemungkinan, P≥Q."
+      "explanation": "Dari p² = 49, p bernilai −7 atau 7; dari q³=−343, q=−7. Pada kedua kemungkinan, P≥Q."
     },
     {
       "number": 44,
       "subtest": "TIU",
       "orderInSubtest": 14,
-      "text": "Sebuah puskesmas membutuhkan sedikitnya 265 liter cairan disinfektan. Distributor menawarkan tiga ukuran kemasan berikut.\n\nUkuran Jeriken\tHarga per Jeriken\n20 liter\tRp185.000\n10 liter\tRp97.000\n5 liter\tRp52.000\n\nDistributor juga memberikan promo: setiap pembelian 4 jeriken 20 liter mendapat gratis 1 jeriken 5 liter (berlaku kelipatan). Pembelian manakah yang paling hemat dan tetap memenuhi kebutuhan?",
+      "text": "Sebuah puskesmas membutuhkan sedikitnya 265 liter cairan disinfektan. Distributor menawarkan tiga ukuran kemasan berikut.\n\n| Ukuran Jeriken | Harga per Jeriken |\n| --- | --- |\n| 20 liter | Rp185.000 |\n| 10 liter | Rp97.000 |\n| 5 liter | Rp52.000 |\n\nDistributor juga memberikan promo: setiap pembelian 4 jeriken 20 liter mendapat gratis 1 jeriken 5 liter (berlaku kelipatan). Pembelian manakah yang paling hemat dan tetap memenuhi kebutuhan?",
       "images": [],
       "options": [
         {
@@ -1818,7 +1821,7 @@
       "number": 45,
       "subtest": "TIU",
       "orderInSubtest": 15,
-      "text": "Perhatikan data kapasitas mesin cetak berikut.\n\nMesin\tJumlah Unit\tOutput per Unit per Jam\tJam Operasi\nP1\t4\t35 lembar\t6 jam\nP2\t6\t22 lembar\t7 jam\nP3\t5\t30 lembar\t6 jam\nP4\t3\t48 lembar\t6,5 jam\nP5\t7\t18 lembar\t7,5 jam\n\nMesin manakah yang menghasilkan jumlah cetakan paling banyak dalam satu hari?",
+      "text": "Perhatikan data kapasitas mesin cetak berikut.\n\n| Mesin | Jumlah Unit | Output per Unit per Jam | Jam Operasi |\n| --- | --- | --- | --- |\n| P1 | 4 | 35 lembar | 6 jam |\n| P2 | 6 | 22 lembar | 7 jam |\n| P3 | 5 | 30 lembar | 6 jam |\n| P4 | 3 | 48 lembar | 6,5 jam |\n| P5 | 7 | 18 lembar | 7,5 jam |\n\nMesin manakah yang menghasilkan jumlah cetakan paling banyak dalam satu hari?",
       "images": [],
       "options": [
         {
@@ -1853,7 +1856,7 @@
         }
       ],
       "correctLabel": "E",
-      "explanation": "Output harian adalah unit×lembar per jam×jam operasi. P5 menghasilkan 7×18×7,5 = 945 lembar, paling banyak di antara mesin."
+      "explanation": "Output harian adalah unit × lembar per jam × jam operasi. P5 menghasilkan 7 × 18 × 7,5 = 945 lembar, paling banyak di antara mesin."
     },
     {
       "number": 46,
@@ -1894,13 +1897,13 @@
         }
       ],
       "correctLabel": "D",
-      "explanation": "Pernyataan (1), dengan x dan y positif, memberi x=2y; pernyataan (2) juga menyederhana menjadi x=2y. Masing-masing menentukan x÷y=2."
+      "explanation": "Pernyataan (1), dengan x dan y positif, memberi x = 2y; pernyataan (2) juga menyederhana menjadi x = 2y. Masing-masing menentukan x ÷ y = 2."
     },
     {
       "number": 47,
       "subtest": "TIU",
       "orderInSubtest": 17,
-      "text": "Sebuah penyedia pelatihan menjual tiga jenis paket dengan potongan harga seperti pada tabel berikut.\n\nJenis Paket\tHarga Normal\tJumlah Terjual\tPotongan Harga\nBasic\tRp45.000\t40\t0%\nPlus\tRp70.000\t30\t10%\nPro\tRp95.000\t20\t20%\n\nBerapakah total pendapatan dari ketiga paket tersebut?",
+      "text": "Sebuah penyedia pelatihan menjual tiga jenis paket dengan potongan harga seperti pada tabel berikut.\n\n| Jenis Paket | Harga Normal | Jumlah Terjual | Potongan Harga |\n| --- | --- | --- | --- |\n| Basic | Rp45.000 | 40 | 0% |\n| Plus | Rp70.000 | 30 | 10% |\n| Pro | Rp95.000 | 20 | 20% |\n\nBerapakah total pendapatan dari ketiga paket tersebut?",
       "images": [],
       "options": [
         {
@@ -2017,13 +2020,13 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Keliling 40 memberi p+l=20, sedangkan selisih 4 memberi p−l=4. Bersama-sama diperoleh sisi 12 dan 8, luas 96 cm²; masing-masing info sendiri belum cukup."
+      "explanation": "Keliling 40 memberi p + l = 20, sedangkan selisih 4 memberi p−l = 4. Bersama-sama diperoleh sisi 12 dan 8, luas 96 cm²; masing-masing info sendiri belum cukup."
     },
     {
       "number": 50,
       "subtest": "TIU",
       "orderInSubtest": 20,
-      "text": "Perhatikan data perjalanan lima truk berikut.\n\nKendaraan\tWaktu Tempuh\tKecepatan Rata-rata\nTruk P\t150 menit\t64 km/jam\nTruk Q\t135 menit\t72 km/jam\nTruk R\t1 jam 45 menit\t90 km/jam\nTruk S\t160 menit\t60 km/jam\nTruk T\t2 jam\t79 km/jam\n\nTruk manakah yang menempuh jarak paling jauh?",
+      "text": "Perhatikan data perjalanan lima truk berikut.\n\n| Kendaraan | Waktu Tempuh | Kecepatan Rata-rata |\n| --- | --- | --- |\n| Truk P | 150 menit | 64 km/jam |\n| Truk Q | 135 menit | 72 km/jam |\n| Truk R | 1 jam 45 menit | 90 km/jam |\n| Truk S | 160 menit | 60 km/jam |\n| Truk T | 2 jam | 79 km/jam |\n\nTruk manakah yang menempuh jarak paling jauh?",
       "images": [],
       "options": [
         {
@@ -2058,13 +2061,13 @@
         }
       ],
       "correctLabel": "B",
-      "explanation": "Ubah waktu menjadi jam lalu hitung jarak: P=160 km, Q=162 km, R=157,5 km, S=160 km, T=158 km. Truk Q paling jauh."
+      "explanation": "Ubah waktu menjadi jam lalu hitung jarak: P = 160 km, Q = 162 km, R = 157,5 km, S = 160 km, T = 158 km. Truk Q paling jauh."
     },
     {
       "number": 51,
       "subtest": "TIU",
       "orderInSubtest": 21,
-      "text": "Sebuah laboratorium mencampur tiga batch larutan dengan komposisi berikut ke dalam satu wadah.\n\nBatch\tVolume Larutan\tKadar Konsentrat\nA\t600 ml\t10%\nB\t900 ml\t20%\nC\t500 ml\t16%\n\nBerapakah kadar konsentrat larutan hasil pencampuran?",
+      "text": "Sebuah laboratorium mencampur tiga batch larutan dengan komposisi berikut ke dalam satu wadah.\n\n| Batch | Volume Larutan | Kadar Konsentrat |\n| --- | --- | --- |\n| A | 600 ml | 10% |\n| B | 900 ml | 20% |\n| C | 500 ml | 16% |\n\nBerapakah kadar konsentrat larutan hasil pencampuran?",
       "images": [],
       "options": [
         {
@@ -2099,13 +2102,13 @@
         }
       ],
       "correctLabel": "D",
-      "explanation": "Konsentrat total = 600×10% + 900×20% + 500×16% = 320 ml dari 2.000 ml, sehingga kadarnya 16%."
+      "explanation": "Konsentrat total = 600 × 10% + 900 × 20% + 500 × 16% = 320 ml dari 2.000 ml, sehingga kadarnya 16%."
     },
     {
       "number": 52,
       "subtest": "TIU",
       "orderInSubtest": 22,
-      "text": "Perhatikan pola bilangan berikut.\n\nUrutan ke-\tNilai\n3\t20\n4\t29\n5\t40\n6\t53\n\nBerapakah nilai pada urutan ke-10?",
+      "text": "Perhatikan pola bilangan berikut.\n\n| Urutan ke- | Nilai |\n| --- | --- |\n| 3 | 20 |\n| 4 | 29 |\n| 5 | 40 |\n| 6 | 53 |\n\nBerapakah nilai pada urutan ke-10?",
       "images": [],
       "options": [
         {
@@ -2146,7 +2149,7 @@
       "number": 53,
       "subtest": "TIU",
       "orderInSubtest": 23,
-      "text": "Perhatikan tabel pola bilangan berikut.\n\nSuku ke-\tNilai\n1\t3\n2\t7\n3\t15\n4\t31\n\nBerapakah selisih suku ke-7 dan suku ke-5?",
+      "text": "Perhatikan tabel pola bilangan berikut.\n\n| Suku ke- | Nilai |\n| --- | --- |\n| 1 | 3 |\n| 2 | 7 |\n| 3 | 15 |\n| 4 | 31 |\n\nBerapakah selisih suku ke-7 dan suku ke-5?",
       "images": [],
       "options": [
         {
@@ -2187,7 +2190,7 @@
       "number": 54,
       "subtest": "TIU",
       "orderInSubtest": 24,
-      "text": "Cermati pola hubungan tiga bilangan dalam tabel berikut.\n\nBilangan pertama\tBilangan kedua\tHasil\n2\t3\t13\n3\t4\t25\n4\t5\t41\n5\t6\t?\n\nBilangan yang tepat untuk mengganti tanda tanya adalah ...",
+      "text": "Cermati pola hubungan tiga bilangan dalam tabel berikut.\n\n| Bilangan pertama | Bilangan kedua | Hasil |\n| --- | --- | --- |\n| 2 | 3 | 13 |\n| 3 | 4 | 25 |\n| 4 | 5 | 41 |\n| 5 | 6 |? |\n\nBilangan yang tepat untuk mengganti tanda tanya adalah ...",
       "images": [],
       "options": [
         {
@@ -2222,7 +2225,7 @@
         }
       ],
       "correctLabel": "C",
-      "explanation": "Hasil merupakan jumlah kuadrat dua bilangan: 2²+3²=13, 3²+4²=25, dan seterusnya. Maka 5²+6²=61."
+      "explanation": "Hasil merupakan jumlah kuadrat dua bilangan: 2² + 3² = 13, 3² + 4² = 25, dan seterusnya. Maka 5² + 6² = 61."
     },
     {
       "number": 55,
@@ -2351,7 +2354,7 @@
       "number": 58,
       "subtest": "TIU",
       "orderInSubtest": 28,
-      "text": "Tabel berikut memuat nilai lima peserta pada dua tahap simulasi.\n\nPeserta\tTahap I\tTahap II\nKiran\t60\t75\nLesti\t72\t88\nNanda\t50\t64\nOki\t80\t96\nPrita\t64\t79\n\nPeserta manakah yang mengalami persentase peningkatan nilai paling tinggi?",
+      "text": "Tabel berikut memuat nilai lima peserta pada dua tahap simulasi.\n\n| Peserta | Tahap I | Tahap II |\n| --- | --- | --- |\n| Kiran | 60 | 75 |\n| Lesti | 72 | 88 |\n| Nanda | 50 | 64 |\n| Oki | 80 | 96 |\n| Prita | 64 | 79 |\n\nPeserta manakah yang mengalami persentase peningkatan nilai paling tinggi?",
       "images": [],
       "options": [
         {
